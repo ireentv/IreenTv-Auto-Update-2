@@ -4,8 +4,8 @@
 # Developer       : MD ANAMUL HOQUE
 # Telegram Channel: https://t.me/ireentv
 # Website         : https://anamul.pages.dev
-# Total Channels  : 17
-# Last Updated    : 2026-11-29 02:29:14 PM
+# Total Channels  : 35
+# Last Updated    : 2026-11-29 11:33:11 PM
 # =====================================================
 
 #EXTINF:-1 tvg-name="IreenTV Promo" tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla" ,IreenTV Promo
@@ -13,29 +13,65 @@ https://ireentvlive.pages.dev/promo/master.m3u8
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
 <!doctype html>
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<html lang="en">
+<html lang="bn" class="dark scroll-smooth">
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
 <head>
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
 <meta charset="UTF-8" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<title>IreenTV</title>
+<meta name="theme-color" content="#ff1f3d" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<meta name="description" content="IreenTV - একটি আধুনিক এবং দৃষ্টিনন্দন লাইভ টিভি ওয়েবসাইট যা অটো-আপডেটেড চ্যানেল প্লেলিস্ট সমর্থন করে।" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<meta property="og:title" content="IreenTV" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<meta property="og:description" content="IreenTV - একটি আধুনিক এবং দৃষ্টিনন্দন লাইভ টিভি ওয়েবসাইট যা অটো-আপডেটেড চ্যানেল প্লেলিস্ট সমর্থন করে।" />
+<link rel="shortcut icon" href="/favicon.ico" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<script type="module" crossorigin src="/assets/index-CoHa7AGu.js"></script>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<link rel="stylesheet" crossorigin href="/assets/index-Bb54VLOU.css">
+<title>IreenTV - ১০০০% ফ্রি লাইভ টিভি, সিনেমা ও স্পোর্টস প্ল্যাটফর্ম
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta name="description" content="IreenTV - সম্পূর্ণ বিনামূল্যে লাইভ টিভি, স্পোর্টস, ও নাটক দেখুন। কোনো সাবস্ক্রিপশন ফি বা অ্যাড নেই। ডাউনলোড করুন এন্ড্রয়েড মোবাইল ও স্মার্ট টিভি অ্যাপ।" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<link rel="canonical" href="https://ireentv.pages.dev/" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<!-- Open Graph / Facebook -->
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="og:type" content="website" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="og:url" content="https://ireentv.pages.dev/" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="og:title" content="IreenTV - সম্পূর্ণ ফ্রি লাইভ টিভি, সিনেমা ও স্পোর্টস" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="og:description" content="সম্পূর্ণ বিনামূল্যে লাইভ টিভি, স্পোর্টস, ও নাটক দেখুন। কোনো সাবস্ক্রিপশন ফি বা অ্যাড নেই।" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<!-- Twitter -->
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="twitter:card" content="summary_large_image" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="twitter:url" content="https://ireentv.pages.dev/" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="twitter:title" content="IreenTV - Live Free TV & Movies" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<meta property="twitter:description" content="সম্পূর্ণ বিনামূল্যে লাইভ টিভি, স্পোর্টস, ও নাটক দেখুন।" />
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<link rel="preconnect" href="https://fonts.googleapis.com">
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<link rel="preconnect" href="https://ireentv.pages.dev">
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<script type="module" crossorigin src="/assets/index-C7RNH7ep.js"></script>
+#EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
+<link rel="stylesheet" crossorigin href="/assets/index-PJ-vyAdk.css">
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
 </head>
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
-<body>
+<body class="bg-black text-neutral-100 font-['Hind_Siliguri',sans-serif] antialiased selection:bg-rose-600 selection:text-white">
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel
 <div id="root"></div>
 #EXTINF:-1 tvg-name="Unnamed Channel" tvg-logo="" group-title="General" ,Unnamed Channel

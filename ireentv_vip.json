@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 17,
-    "last_update": "2026-11-29 02:29:14 PM",
+    "channels_amount": 35,
+    "last_update": "2026-11-29 11:33:11 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -28,7 +28,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<html lang=\"en\">",
+            "url": "<html lang=\"bn\" class=\"dark scroll-smooth\">",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -55,7 +55,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+            "url": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -64,7 +64,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<title>IreenTV</title>",
+            "url": "<meta name=\"theme-color\" content=\"#ff1f3d\" />",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -73,7 +73,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<meta name=\"description\" content=\"IreenTV - একটি আধুনিক এবং দৃষ্টিনন্দন লাইভ টিভি ওয়েবসাইট যা অটো-আপডেটেড চ্যানেল প্লেলিস্ট সমর্থন করে।\" />",
+            "url": "<link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\" />",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -82,7 +82,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<meta property=\"og:title\" content=\"IreenTV\" />",
+            "url": "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/favicon-32x32.png\" />",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -91,7 +91,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<meta property=\"og:description\" content=\"IreenTV - একটি আধুনিক এবং দৃষ্টিনন্দন লাইভ টিভি ওয়েবসাইট যা অটো-আপডেটেড চ্যানেল প্লেলিস্ট সমর্থন করে।\" />",
+            "url": "<link rel=\"shortcut icon\" href=\"/favicon.ico\" />",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -100,7 +100,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<script type=\"module\" crossorigin src=\"/assets/index-CoHa7AGu.js\"></script>",
+            "url": "<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"/apple-touch-icon.png\" />",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -109,7 +109,169 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<link rel=\"stylesheet\" crossorigin href=\"/assets/index-Bb54VLOU.css\">",
+            "url": "<title>IreenTV - ১০০০% ফ্রি লাইভ টিভি, সিনেমা ও স্পোর্টস প্ল্যাটফর্ম",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta name=\"description\" content=\"IreenTV - সম্পূর্ণ বিনামূল্যে লাইভ টিভি, স্পোর্টস, ও নাটক দেখুন। কোনো সাবস্ক্রিপশন ফি বা অ্যাড নেই। ডাউনলোড করুন এন্ড্রয়েড মোবাইল ও স্মার্ট টিভি অ্যাপ।\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<link rel=\"canonical\" href=\"https://ireentv.pages.dev/\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<!-- Open Graph / Facebook -->",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"og:type\" content=\"website\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"og:url\" content=\"https://ireentv.pages.dev/\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"og:title\" content=\"IreenTV - সম্পূর্ণ ফ্রি লাইভ টিভি, সিনেমা ও স্পোর্টস\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"og:description\" content=\"সম্পূর্ণ বিনামূল্যে লাইভ টিভি, স্পোর্টস, ও নাটক দেখুন। কোনো সাবস্ক্রিপশন ফি বা অ্যাড নেই।\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<!-- Twitter -->",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"twitter:card\" content=\"summary_large_image\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"twitter:url\" content=\"https://ireentv.pages.dev/\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"twitter:title\" content=\"IreenTV - Live Free TV & Movies\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<meta property=\"twitter:description\" content=\"সম্পূর্ণ বিনামূল্যে লাইভ টিভি, স্পোর্টস, ও নাটক দেখুন।\" />",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<link rel=\"preconnect\" href=\"https://ireentv.pages.dev\">",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<link href=\"https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap\" rel=\"stylesheet\">",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<script type=\"module\" crossorigin src=\"/assets/index-C7RNH7ep.js\"></script>",
+            "headers": {},
+            "drm": {},
+            "kodi_props": {}
+        },
+        {
+            "name": "Unnamed Channel",
+            "logo": "",
+            "group": "General",
+            "url": "<link rel=\"stylesheet\" crossorigin href=\"/assets/index-PJ-vyAdk.css\">",
             "headers": {},
             "drm": {},
             "kodi_props": {}
@@ -127,7 +289,7 @@
             "name": "Unnamed Channel",
             "logo": "",
             "group": "General",
-            "url": "<body>",
+            "url": "<body class=\"bg-black text-neutral-100 font-['Hind_Siliguri',sans-serif] antialiased selection:bg-rose-600 selection:text-white\">",
             "headers": {},
             "drm": {},
             "kodi_props": {}
