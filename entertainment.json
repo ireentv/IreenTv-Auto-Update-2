@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 921,
-    "last_update": "2026-11-29 06:19:06 AM",
+    "channels_amount": 924,
+    "last_update": "2026-11-29 02:29:14 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -428,7 +428,7 @@
             "tvg_id": "AlternaTV.ar@SD",
             "logo": "https://tv.alterna.ar/alternatv.png",
             "group": "Culture;Documentary;Entertainment;General;Movies;Music",
-            "url": "https://tv.alterna.ar/stream/hls/live.m3u8",
+            "url": "https://tv.alterna.ar/web/live.m3u8",
             "headers": {}
         },
         {
@@ -1520,6 +1520,14 @@
             "headers": {}
         },
         {
+            "name": "Citi Channel Online (720p)",
+            "tvg_id": "CitiChannelOnline.in@SD",
+            "logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+            "group": "Entertainment",
+            "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "City Channel HD (1080p)",
             "tvg_id": "CityChannelHD.in@SD",
             "logo": "https://play-lh.googleusercontent.com/jVbypmZKBHnQD2xcN_p_6CitA-oxAzm_iU5HePN8mmAppOwH5BJaV5taGNdbsIpUyqM",
@@ -1869,6 +1877,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
             "group": "Entertainment",
             "url": "https://lb.iptvnetwork.net/ls28/10015/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Discovery Channel (Poland)",
+            "tvg_id": "DiscoveryChannel.pl@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+            "group": "Entertainment",
+            "url": "http://46.149.222.219:18002/discoverychannel",
             "headers": {}
         },
         {
@@ -4205,6 +4221,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
             "group": "Entertainment",
             "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F8342374230cdd9e7b7646",
+            "headers": {}
+        },
+        {
+            "name": "MTV (Poland)",
+            "tvg_id": "MTV.pl@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+            "group": "Entertainment",
+            "url": "http://46.149.222.219:18002/mtvpolskahd",
             "headers": {}
         },
         {

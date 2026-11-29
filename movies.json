@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 786,
-    "last_update": "2026-11-29 06:19:06 AM",
+    "last_update": "2026-11-29 02:29:14 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -204,7 +204,7 @@
             "tvg_id": "AlternaTV.ar@SD",
             "logo": "https://tv.alterna.ar/alternatv.png",
             "group": "Culture;Documentary;Entertainment;General;Movies;Music",
-            "url": "https://tv.alterna.ar/stream/hls/live.m3u8",
+            "url": "https://tv.alterna.ar/web/live.m3u8",
             "headers": {}
         },
         {
@@ -413,6 +413,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
             "group": "Movies;Series",
             "url": "http://125.227.210.55:4050/VideoInput/play.ts",
+            "headers": {}
+        },
+        {
+            "name": "AXN Asia Thailand",
+            "tvg_id": "AXNAsia.sg@Thailand",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+            "group": "Movies;Series",
+            "url": "http://103.253.74.210:7070/stream/89/index.m3u8",
             "headers": {}
         },
         {
@@ -1797,14 +1805,6 @@
             "logo": "https://i.imgur.com/crhsomk.png",
             "group": "Movies",
             "url": "http://205.237.104.26:8080/stream/340/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Film Mania Romania (576i)",
-            "tvg_id": "FilmMania.hu@Romania",
-            "logo": "https://i.imgur.com/crhsomk.png",
-            "group": "Movies",
-            "url": "https://dokagents.site/live/filmmania/mono.m3u8",
             "headers": {}
         },
         {

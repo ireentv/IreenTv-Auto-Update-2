@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 466,
-    "last_update": "2026-11-29 06:19:06 AM",
+    "last_update": "2026-11-29 02:29:14 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -384,19 +384,19 @@
             "headers": {}
         },
         {
+            "name": "Boom (576p)",
+            "tvg_id": "Boom.th@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png",
+            "group": "Kids",
+            "url": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Boomerang (France) HD (720p)",
             "tvg_id": "Boomerang.fr@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
             "group": "Kids",
             "url": "http://41.205.93.154/BOOMERANG/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Boomerang (Thailand)",
-            "tvg_id": "Boomerang.th@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
-            "group": "Kids",
-            "url": "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8",
             "headers": {}
         },
         {
@@ -568,8 +568,8 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Network Asia (720p)",
-            "tvg_id": "CartoonNetworkAsia.sg@SD",
+            "name": "Cartoon Network Asia HD (720p)",
+            "tvg_id": "CartoonNetworkAsia.sg@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
             "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
@@ -712,8 +712,8 @@
             "headers": {}
         },
         {
-            "name": "Cartoonito Asia (720p)",
-            "tvg_id": "CartoonitoAsia.sg@SD",
+            "name": "Cartoonito Asia HD (720p)",
+            "tvg_id": "CartoonitoAsia.sg@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
             "group": "Animation;Kids",
             "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
