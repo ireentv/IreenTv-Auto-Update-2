@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 786,
-    "last_update": "2026-11-30 05:52:26 AM",
+    "last_update": "2026-11-30 01:26:38 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -56,11 +56,11 @@
             "headers": {}
         },
         {
-            "name": "4 Fun TV",
+            "name": "4 Fun TV (288p) [Not 24/7]",
             "tvg_id": "4FunTV.pl@SD",
             "logo": "https://i.imgur.com/rI1wo2l.png",
             "group": "Music",
-            "url": "https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8",
+            "url": "https://stream.4fun.tv:8888/hls/4f.m3u8",
             "headers": {}
         },
         {
@@ -6172,7 +6172,7 @@
             "tvg_id": "WOXTV.us@SD",
             "logo": "https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png",
             "group": "Music",
-            "url": "https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8",
+            "url": "https://www.woxtv.net/senal/woxtv.m3u8",
             "headers": {}
         },
         {

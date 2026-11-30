@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 924,
-    "last_update": "2026-11-30 05:52:26 AM",
+    "channels_amount": 928,
+    "last_update": "2026-11-30 01:26:38 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1240,11 +1240,11 @@
             "headers": {}
         },
         {
-            "name": "Canal+",
+            "name": "Canal+ (1080p)",
             "tvg_id": "CanalPlus.fr@SD",
             "logo": "https://i.imgur.com/5HcyMnW.png",
             "group": "Entertainment",
-            "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de",
+            "url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
             "headers": {}
         },
         {
@@ -3120,6 +3120,14 @@
             "headers": {}
         },
         {
+            "name": "ITN (576p) [Geo-blocked]",
+            "tvg_id": "ITN.lk@SD",
+            "logo": "https://i.imgur.com/NLu3guG.png",
+            "group": "Entertainment",
+            "url": "https://str001.peotv.lk/ndrm/live/itn/master.m3u8",
+            "headers": {}
+        },
+        {
             "name": "ITV Deportes (720p)",
             "tvg_id": "ITVDeportes.mx@SD",
             "logo": "https://iili.io/J1kV1Bn.png",
@@ -3781,6 +3789,14 @@
             "logo": "https://makrodigitaltelevision.com/logo.jpg",
             "group": "Entertainment",
             "url": "http://205.235.6.29:8000/play/a0wp/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Malabar Channel Live (720p)",
+            "tvg_id": "MalabarChannelLive.in@SD",
+            "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+            "group": "Entertainment",
+            "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8",
             "headers": {}
         },
         {
@@ -4584,6 +4600,14 @@
             "headers": {}
         },
         {
+            "name": "Nattuvartha (1080p)",
+            "tvg_id": "Nattuvartha.in@SD",
+            "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+            "group": "Entertainment",
+            "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8",
+            "headers": {}
+        },
+        {
             "name": "NBC LX Home (1080p)",
             "tvg_id": "NBCLXHome.us@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg",
@@ -5325,6 +5349,14 @@
             "logo": "https://i.imgur.com/Vji81jB.png",
             "group": "Entertainment",
             "url": "http://cdn27.live247stream.com/primecanada/247/primecanada/stream1/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Primired (1080p) [Not 24/7]",
+            "tvg_id": "Primired.ar@HD",
+            "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+            "group": "Entertainment;Movies;Series",
+            "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
             "headers": {}
         },
         {

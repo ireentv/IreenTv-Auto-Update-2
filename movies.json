@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 786,
-    "last_update": "2026-11-30 05:52:26 AM",
+    "channels_amount": 787,
+    "last_update": "2026-11-30 01:26:38 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -4776,6 +4776,14 @@
             "headers": {}
         },
         {
+            "name": "Primired (1080p) [Not 24/7]",
+            "tvg_id": "Primired.ar@HD",
+            "logo": "https://primired.vercel.app/imgs/primired-logo.png",
+            "group": "Entertainment;Movies;Series",
+            "url": "https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Pro Cinema (1080p)",
             "tvg_id": "ProCinema.ro@SD",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
@@ -6090,7 +6098,7 @@
         {
             "name": "Viasat Serial",
             "tvg_id": "ViasatSerial.ua@HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Viasat_Serial.svg",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/b/b3/Viasat_Serial_2026.svg/revision/latest?cb=20261128155213",
             "group": "Movies;Series",
             "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=599&source=aHR0cDovLzE3Ni4xMjIuMTAzLjI0MTo3MDAwL2NoNDUvdHJhY2tzLXYyYTEvbW9uby5tM3U4P2xpdmU9MSZpcD0xNzguMTM2LjQyLjIyMCZpZD05NDg4NjUmc2VjcmV0PW4xdTd1aTA2JnNzbD0xJjIxeW89MCZlPTE3OTA2MDExNzAmc3Q9VS12czVHQmhOdF9WQXJ4bHVYVzR2dw==",
             "headers": {}
