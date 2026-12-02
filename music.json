@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 786,
-    "last_update": "2026-12-01 04:31:06 PM",
+    "last_update": "2026-12-02 02:36:32 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -3792,14 +3792,6 @@
             "headers": {}
         },
         {
-            "name": "Punjabi Beats HD (576p)",
-            "tvg_id": "PunjabiBeatsHD.in@HD",
-            "logo": "https://i.imgur.com/1Za9gNQ.jpg",
-            "group": "Music",
-            "url": "https://mumt01.tangotv.in/O5aw8Zn3STVHARYANANEWS/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Punjabi Hits (1080p)",
             "tvg_id": "PunjabiHits.in@SD",
             "logo": "https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540",
@@ -5877,6 +5869,14 @@
             "logo": "https://i.imgur.com/CD1PffA.png",
             "group": "Music",
             "url": "https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Vantage Base (720p)",
+            "tvg_id": "VantageBase.ee@SD",
+            "logo": "https://vantagetv.eu/vantage_base.png",
+            "group": "Music",
+            "url": "https://hls.lulzy.eu/vbase_1080/index.m3u8",
             "headers": {}
         },
         {

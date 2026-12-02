@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 928,
-    "last_update": "2026-12-01 04:31:06 PM",
+    "channels_amount": 916,
+    "last_update": "2026-12-02 02:36:32 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -192,22 +192,6 @@
             "headers": {}
         },
         {
-            "name": "¡OPA! (720p)",
-            "tvg_id": "OPA.cr@SD",
-            "logo": "https://i.imgur.com/300c1ZH.png",
-            "group": "Entertainment",
-            "url": "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "+MaisUm (720p)",
-            "tvg_id": "PlusMaisUm.br@HD",
-            "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
-            "group": "Entertainment;General;Movies;Music",
-            "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-            "headers": {}
-        },
-        {
             "name": ".black (576p)",
             "tvg_id": "black.ru@SD",
             "logo": "https://i.imgur.com/Q4A6ci4.png",
@@ -229,6 +213,22 @@
             "logo": "https://i.imgur.com/GET9Qut.png",
             "group": "Entertainment",
             "url": "http://178.134.1.158:8081/red/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "¡OPA! (720p)",
+            "tvg_id": "OPA.cr@SD",
+            "logo": "https://i.imgur.com/300c1ZH.png",
+            "group": "Entertainment",
+            "url": "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "+MaisUm (720p)",
+            "tvg_id": "PlusMaisUm.br@HD",
+            "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+            "group": "Entertainment;General;Movies;Music",
+            "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
             "headers": {}
         },
         {
@@ -533,14 +533,6 @@
             "logo": "https://i.imgur.com/2KAObBt.png",
             "group": "Entertainment",
             "url": "http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "ANT1 Satellite",
-            "tvg_id": "ANT1Satellite.gr@SD",
-            "logo": "https://i.imgur.com/ayJ2ABV.png",
-            "group": "Entertainment",
-            "url": "http://194.156.236.36/stream/13/index.m3u8",
             "headers": {}
         },
         {
@@ -1360,14 +1352,6 @@
             "headers": {}
         },
         {
-            "name": "CCTV Kunnamkulam (720p)",
-            "tvg_id": "CCTVKunnamkulam.in@SD",
-            "logo": "https://i.ibb.co/ndPywxZ/cctv-logo.jpg",
-            "group": "Entertainment",
-            "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "CCTV-3 (720p)",
             "tvg_id": "CCTV3.cn@SD",
             "logo": "https://i.imgur.com/iFlkIuw.png",
@@ -1576,14 +1560,6 @@
             "headers": {}
         },
         {
-            "name": "Colors Bangla (1080p)",
-            "tvg_id": "ColorsBangla.in@SD",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png",
-            "group": "Entertainment",
-            "url": "http://103.16.24.4:8083/12.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Colors Gujarati (396p)",
             "tvg_id": "ColorsGujarati.in@SD",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_GUJARATI/images/LOGO_HD/image.png",
@@ -1656,7 +1632,7 @@
             "headers": {}
         },
         {
-            "name": "Crime + Investigation (720p)",
+            "name": "Crime + Investigation (United States) (720p)",
             "tvg_id": "CrimePlusInvestigation.us@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Crime_%2B_Investigation_Logo_10.2019.svg",
             "group": "Entertainment",
@@ -1756,7 +1732,7 @@
             "tvg_id": "DDNational.in@SD",
             "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20National.png",
             "group": "Entertainment",
-            "url": "http://163.61.226.31:9981/stream/channelid/1991369999?profile=pass",
+            "url": "https://cdn.pishow.tv/ott/live/11/master.m3u8",
             "headers": {}
         },
         {
@@ -2213,14 +2189,6 @@
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_EPIC/images/LOGO_HD/image.png",
             "group": "Entertainment",
             "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/master.m3u8?ads.ads_cdn=cf&ads.cdn=cf",
-            "headers": {}
-        },
-        {
-            "name": "ERT3 (1080p)",
-            "tvg_id": "ERT3.gr@SD",
-            "logo": "https://i.imgur.com/f2l9bDR.png",
-            "group": "Entertainment",
-            "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8",
             "headers": {}
         },
         {
@@ -3312,27 +3280,11 @@
             "headers": {}
         },
         {
-            "name": "Kasargod Vision (576p)",
-            "tvg_id": "KasargodVision.in@SD",
-            "logo": "https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg",
-            "group": "Entertainment",
-            "url": "https://live.skystream.in/live/kasaragodvsn/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "KC2 (720p) [Not 24/7]",
             "tvg_id": "KC2.rw@SD",
             "logo": "https://i.imgur.com/PsYPzNc.png",
             "group": "Entertainment",
             "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "KCL TV (720p)",
-            "tvg_id": "KCLTV.in@SD",
-            "logo": "https://i.imgur.com/bkp9dIm.png",
-            "group": "Entertainment",
-            "url": "https://kcltv.livebox.co.in/kclhls/live.m3u8",
             "headers": {}
         },
         {
@@ -4208,14 +4160,6 @@
             "headers": {}
         },
         {
-            "name": "MTV (India) HD (396p)",
-            "tvg_id": "MTV.in@HD",
-            "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d0/MTV_India_HD_2022_II.svg/revision/latest?cb=20220404071038",
-            "group": "Entertainment",
-            "url": "https://maamusic.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "MTV (India) International (576p)",
             "tvg_id": "MTV.in@International",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a5/MTV_India_2022.svg/revision/latest?cb=20250206154414",
@@ -4648,14 +4592,6 @@
             "headers": {}
         },
         {
-            "name": "Netmax TV (720p)",
-            "tvg_id": "NetmaxTV.gr@SD",
-            "logo": "https://i.imgur.com/dLvRD4k.png",
-            "group": "Entertainment",
-            "url": "https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Network Payyanur (576p)",
             "tvg_id": "NetworkPayyanur.in@SD",
             "logo": "https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0",
@@ -4725,14 +4661,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Nitro_Logo.svg/960px-Nitro_Logo.svg.png",
             "group": "Entertainment",
             "url": "https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "NM Media Channel HD (1080p)",
-            "tvg_id": "NMMediaChannelHD.in@SD",
-            "logo": "https://play-lh.googleusercontent.com/bS6HNpsLqv-Irw64TaPYqk3o8AlMiA96GJjD8qUfIzgtoeC23CCLrGW5iReGh1jMlP7djBZhxsJ_2wFLWpHB",
-            "group": "Entertainment",
-            "url": "https://live.skystream.in/live/newmedia2924/index.m3u8",
             "headers": {}
         },
         {
@@ -5436,7 +5364,7 @@
             "tvg_id": "QTV.in@SD",
             "logo": "https://www.theq.tv/wp-content/uploads/2023/10/The-Q-new-Logo.png",
             "group": "Entertainment",
-            "url": "http://163.61.226.31:9981/stream/channelid/359164420?profile=pass",
+            "url": "https://fta.ektv.in/live/25/master.m3u8",
             "headers": {}
         },
         {
@@ -6000,14 +5928,6 @@
             "headers": {}
         },
         {
-            "name": "Sony Pal (576p)",
-            "tvg_id": "SonyPal.in@SD",
-            "logo": "https://dtil.tmsimg.com/assets/s157973_ld_h15_aa.png?lock=720x540",
-            "group": "Entertainment",
-            "url": "http://163.61.226.31:9981/stream/channelid/1571254341?profile=pass",
-            "headers": {}
-        },
-        {
             "name": "Sooriyan TV (1080p)",
             "tvg_id": "SooriyanTV.ca@SD",
             "logo": "https://i.ibb.co/LSyydKj/Sooriyan-TV-Tamil.jpg",
@@ -6141,14 +6061,6 @@
             "logo": "https://i.imgur.com/ZT0u7AK.png",
             "group": "Entertainment",
             "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Star Utsav (576p)",
-            "tvg_id": "StarUtsav.in@SD",
-            "logo": "https://i.imgur.com/H1jhHDl.png",
-            "group": "Entertainment",
-            "url": "http://163.61.226.31:9981/stream/channelid/894286890?profile=pass",
             "headers": {}
         },
         {
@@ -6544,6 +6456,14 @@
             "headers": {}
         },
         {
+            "name": "TL+ (1080p)",
+            "tvg_id": "TLPlus.sv@HD",
+            "logo": "https://tlmas.elektamedia.com/assets/imgs/logo.png",
+            "group": "Animation;Entertainment;Series",
+            "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8",
+            "headers": {}
+        },
+        {
             "name": "TMZ (1080p) [Geo-blocked]",
             "tvg_id": "TMZ.us@SD",
             "logo": "https://i.imgur.com/eLIe7Va.png",
@@ -6653,6 +6573,14 @@
             "logo": "https://i.imgur.com/Tm8hj45.png",
             "group": "Entertainment;Lifestyle",
             "url": "http://stream.mcquack.net/373/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "TV7 Kharkiv (576p)",
+            "tvg_id": "TV7Kharkiv.ua@SD",
+            "logo": "https://images.seeklogo.com/logo-png/43/1/channel-7-kharkiv-logo-png_seeklogo-439929.png",
+            "group": "Entertainment",
+            "url": "https://twitch.n4ri.xyz/tv7kharkov/index.m3u8",
             "headers": {}
         },
         {
@@ -6948,7 +6876,7 @@
             "tvg_id": "UniqueTV.in@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
             "group": "Entertainment;Kids",
-            "url": "http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass",
+            "url": "https://fta.ektv.in/live/688/master.m3u8",
             "headers": {}
         },
         {
@@ -7288,14 +7216,6 @@
             "headers": {}
         },
         {
-            "name": "Zee Bangla (1080p)",
-            "tvg_id": "ZeeBangla.in@SD",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA_HD/images/LOGO_HD/LOGO_HD_image.png",
-            "group": "Entertainment",
-            "url": "http://103.16.24.4:8083/10.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Zee Bangla HD (720p)",
             "tvg_id": "ZeeBangla.in@HD",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_BANGLA/images/LOGO_HD/LOGO_HD_image.png",
@@ -7360,27 +7280,11 @@
             "headers": {}
         },
         {
-            "name": "Zee Tamil (576p) [Geo-blocked]",
-            "tvg_id": "ZeeTamil.in@SD",
-            "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022S29Y.png?lock=720x540",
-            "group": "Entertainment",
-            "url": "https://ev-eu-hw-fast-mpd.starzplayarabia.com/Zee_Tamil/dash/drm/index.mpd",
-            "headers": {}
-        },
-        {
-            "name": "Zee Tamil HD (720p)",
-            "tvg_id": "ZeeTamil.in@HD",
-            "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00233WCL.png?lock=720x540",
-            "group": "Entertainment",
-            "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:zeetamil1.smil/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Zee Telugu HD (720p)",
+            "name": "Zee Telugu HD (576p)",
             "tvg_id": "ZeeTelugu.in@HD",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TELUGU/images/LOGO_HD/LOGO_HD_image.png",
             "group": "Entertainment",
-            "url": "https://listas-m3u8.github.io/iptv/128.19.173.10:8888/ZEETELUGUHD.m3u8",
+            "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeTeluguHD.m3u8",
             "headers": {}
         },
         {

@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 466,
-    "last_update": "2026-12-01 04:31:06 PM",
+    "last_update": "2026-12-02 02:36:32 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1341,6 +1341,14 @@
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png",
             "group": "Kids",
             "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "ERT Kids (1080p) [Geo-blocked]",
+            "tvg_id": "ERTKids.gr@HD",
+            "logo": "https://i.imgur.com/XkSR66q.png",
+            "group": "Animation;Kids",
+            "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd",
             "headers": {}
         },
         {
@@ -3152,14 +3160,6 @@
             "headers": {}
         },
         {
-            "name": "Sony Yay! (1080p)",
-            "tvg_id": "SonyYay.in@SD",
-            "logo": "https://dtil.tmsimg.com/assets/s159100_ld_h15_aa.png?lock=720x540",
-            "group": "Animation;Kids",
-            "url": "https://r2.amml.in/sony-yay/live.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Spacetoon Arabic (576p)",
             "tvg_id": "SpacetoonArabic.ae@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",
@@ -3620,7 +3620,7 @@
             "tvg_id": "UniqueTV.in@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
             "group": "Entertainment;Kids",
-            "url": "http://163.61.226.31:9981/stream/channelid/1687023184?profile=pass",
+            "url": "https://fta.ektv.in/live/688/master.m3u8",
             "headers": {}
         },
         {
