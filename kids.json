@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 466,
-    "last_update": "2026-12-02 02:36:32 PM",
+    "channels_amount": 456,
+    "last_update": "2026-12-03 05:07:41 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -216,14 +216,6 @@
             "headers": {}
         },
         {
-            "name": "BabyFirst Brazil",
-            "tvg_id": "BabyFirst.us@Brazil",
-            "logo": "https://i.imgur.com/WxLHBwu.png",
-            "group": "Kids",
-            "url": "https://jmp2.uk/plu-5f4fb4cf605ddf000748e16f.m3u8",
-            "headers": {}
-        },
-        {
             "name": "BabyFirst Spanish (1080p)",
             "tvg_id": "BabyFirst.us@Spanish",
             "logo": "https://i.imgur.com/WxLHBwu.png",
@@ -277,14 +269,6 @@
             "logo": "https://i.imgur.com/aH0PCPy.png",
             "group": "Animation;General;Kids",
             "url": "http://193.46.58.239:8080/CbeebiesHD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "BBC Kids (720p)",
-            "tvg_id": "BBCKids.us@SD",
-            "logo": "https://i.imgur.com/vKUD64a.png",
-            "group": "Kids",
-            "url": "https://dmr1h4skdal9h.cloudfront.net/playlist.m3u8",
             "headers": {}
         },
         {
@@ -360,11 +344,11 @@
             "headers": {}
         },
         {
-            "name": "Boing (Spain) (1080p)",
+            "name": "Boing (Spain)",
             "tvg_id": "Boing.es@SD",
             "logo": "https://i.imgur.com/nUYuCAP.png",
             "group": "Kids",
-            "url": "http://90.170.214.40:9700/stream/avatel/boing/master.m3u8",
+            "url": "http://digisat.ddns.net:4022/udp/239.0.5.177:8208",
             "headers": {}
         },
         {
@@ -1024,22 +1008,6 @@
             "headers": {}
         },
         {
-            "name": "Disney Channel (Germany) (576p)",
-            "tvg_id": "DisneyChannel.de@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-            "group": "Kids",
-            "url": "https://s6.hopslan.com/disneyX/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Disney Channel (Germany) HD",
-            "tvg_id": "DisneyChannel.de@HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-            "group": "Kids",
-            "url": "http://109.85.181.77:9981/stream/channelid/652495718?profile=pass",
-            "headers": {}
-        },
-        {
             "name": "Disney Channel (Hungary)",
             "tvg_id": "DisneyChannel.hu@SD",
             "logo": "https://i.imgur.com/aOa73uT.png",
@@ -1216,19 +1184,19 @@
             "headers": {}
         },
         {
-            "name": "Disney XD (Poland) (576p)",
+            "name": "Disney TV (576p)",
+            "tvg_id": "DisneyTV.de@SD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217",
+            "group": "Kids",
+            "url": "https://s6.hopslan.com/disneyX/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Disney XD (576p)",
             "tvg_id": "DisneyXD.pl@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2015_Disney_XD_logo.svg",
             "group": "Kids",
             "url": "http://185.227.34.179:8080/disney-xd/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Disney XD (United States) (720p)",
-            "tvg_id": "DisneyXD.us@East",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
-            "group": "Kids",
-            "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672",
             "headers": {}
         },
         {
@@ -1644,7 +1612,7 @@
             "tvg_id": "KetchupTV.us@SD",
             "logo": "https://i.imgur.com/XRGioQX.png",
             "group": "Kids",
-            "url": "https://d24p9tv2w5yorn.cloudfront.net/vod.m3u8",
+            "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
             "headers": {}
         },
         {
@@ -2285,22 +2253,6 @@
             "logo": "https://i.imgur.com/w8iE8dV.png",
             "group": "Kids",
             "url": "http://s7.merlive.am/Nickelodeon/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nickelodeon (Spain)",
-            "tvg_id": "Nickelodeon.es@SD",
-            "logo": "https://i.imgur.com/E84jnP8.png",
-            "group": "Kids",
-            "url": "http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nickelodeon (Spain) HD (1080p)",
-            "tvg_id": "Nickelodeon.es@HD",
-            "logo": "https://i.imgur.com/E84jnP8.png",
-            "group": "Kids",
-            "url": "http://90.170.214.40:9700/stream/avatel/nickelodeonhd/master.m3u8",
             "headers": {}
         },
         {
@@ -3488,22 +3440,6 @@
             "headers": {}
         },
         {
-            "name": "Transformers TV (720p)",
-            "tvg_id": "TransformersTV.us@SD",
-            "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-            "group": "Kids",
-            "url": "https://jmp2.uk/plu-60fb053712f22a0007ff14d2.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Transformers TV CA",
-            "tvg_id": "TransformersTV.us@CA",
-            "logo": "https://images.pluto.tv/channels/63da36dea995710008727d4d/colorLogoPNG.png",
-            "group": "Kids",
-            "url": "https://jmp2.uk/plu-63da36dea995710008727d4d.m3u8",
-            "headers": {}
-        },
-        {
             "name": "TRT Cocuk (1440p)",
             "tvg_id": "TRTCocuk.tr@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
@@ -3632,14 +3568,6 @@
             "headers": {}
         },
         {
-            "name": "Veronica / Disney Jr. (360p)",
-            "tvg_id": "VeronicaDisneyJr.nl@SD",
-            "logo": "https://i.imgur.com/5L5TcYz.png",
-            "group": "Entertainment;Kids",
-            "url": "https://lb.iptvnetwork.net/ls28/10011/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "VTV (Indonesia) (720p)",
             "tvg_id": "VTV.id@SD",
             "logo": "https://i.postimg.cc/cJRJr3BR/2560px-VTV-Indonesia-White-2023-svg.png",
@@ -3693,14 +3621,6 @@
             "logo": "https://i.imgur.com/X2d8y4e.png",
             "group": "Animation;Kids",
             "url": "https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "YAAAS! (720p) [Geo-blocked]",
-            "tvg_id": "YAAAS.uk@HD",
-            "logo": "https://www.freeview.co.uk/sites/default/files/styles/255_wide/public/2019-12/yaas-logo250x144.png",
-            "group": "Kids",
-            "url": "https://d3knqoaufvjug3.cloudfront.net/yas.m3u8",
             "headers": {}
         },
         {

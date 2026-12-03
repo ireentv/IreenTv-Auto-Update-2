@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 786,
-    "last_update": "2026-12-02 02:36:32 PM",
+    "channels_amount": 782,
+    "last_update": "2026-12-03 05:07:41 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -988,7 +988,7 @@
             "tvg_id": "ConcertChannel.us@SD",
             "logo": "https://i.imgur.com/u2irADf.png",
             "group": "Music",
-            "url": "https://jmp2.uk/plu-6868152657543d1f8be4ece3.m3u8",
+            "url": "http://45.167.1.138:8000/play/a04i",
             "headers": {}
         },
         {
@@ -1405,14 +1405,6 @@
             "logo": "https://i.imgur.com/GLc4qrc.png",
             "group": "Music",
             "url": "http://31.148.48.15/Europa_Plus_HD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Europa Plus TV Belarus (576p)",
-            "tvg_id": "EuropaPlusTV.ru@Belarus",
-            "logo": "https://i.imgur.com/GLc4qrc.png",
-            "group": "Music",
-            "url": "http://46.53.200.153:7777/play/EuropaPlus/index.m3u8",
             "headers": {}
         },
         {
@@ -2365,14 +2357,6 @@
             "logo": "https://i.imgur.com/U43UrQT.png",
             "group": "Music",
             "url": "https://media.streambrothers.com:1936/8014/8014/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Live Music Channel HD (1080p)",
-            "tvg_id": "LiveMusicChannel.ru@HD",
-            "logo": "https://i.imgur.com/9qJkxV9.png",
-            "group": "Music",
-            "url": "http://46.53.200.153:7777/play/Live_music_channel/index.m3u8",
             "headers": {}
         },
         {
@@ -3608,14 +3592,6 @@
             "headers": {}
         },
         {
-            "name": "Picosa TV (720p)",
-            "tvg_id": "PicosaTV.hn@SD",
-            "logo": "https://i.imgur.com/AGFeu7r.png",
-            "group": "Music",
-            "url": "http://45.167.2.101:8000/play/a0sd/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Pindin TV",
             "tvg_id": "PindinTV.pa@SD",
             "logo": "https://i.imgur.com/UaQC0l8.jpeg",
@@ -3645,22 +3621,6 @@
             "logo": "https://i.imgur.com/JWFOYuD.png",
             "group": "Music",
             "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Pluto TV Karaoke por Stingray (720p)",
-            "tvg_id": "PlutoTVKaraokeporStingray.us@BR",
-            "logo": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-            "group": "Music",
-            "url": "https://jmp2.uk/plu-604b99d633a72b00078e05ad.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Pluto TV Karaoke por Stingray LatAm (720p)",
-            "tvg_id": "PlutoTVKaraokeporStingray.us@LatAm",
-            "logo": "https://images.pluto.tv/channels/5f85cf621d6d2200079f1de0/colorLogoPNG.png",
-            "group": "Music",
-            "url": "https://jmp2.uk/plu-5f85cf621d6d2200079f1de0.m3u8",
             "headers": {}
         },
         {
@@ -4668,7 +4628,7 @@
             "tvg_id": "ShansonTV.ru@SD",
             "logo": "https://i.imgur.com/Fk4sd8t.png",
             "group": "Music",
-            "url": "http://46.53.200.153:7777/play/Shanson_TV/index.m3u8",
+            "url": "http://catchup.videoline.ru/shanson/index.m3u8",
             "headers": {}
         },
         {
@@ -5656,11 +5616,11 @@
             "headers": {}
         },
         {
-            "name": "TRT Muzik (1080p)",
+            "name": "TRT Muzik (720p)",
             "tvg_id": "TRTMuzik.tr@SD",
             "logo": "https://i.imgur.com/JgUzRH8.png",
             "group": "Music",
-            "url": "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
+            "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
             "headers": {}
         },
         {
@@ -5920,6 +5880,14 @@
             "headers": {}
         },
         {
+            "name": "Vantage Xmas",
+            "tvg_id": "VantageXmas.ee@SD",
+            "logo": "https://vantagetv.eu/vantage_christmas.png",
+            "group": "Music",
+            "url": "https://hls.lulzy.eu/vxmas_1080/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Venus Media (1080p)",
             "tvg_id": "VenusMedia.py@SD",
             "logo": "https://i.imgur.com/XwmUbfp.png",
@@ -5940,7 +5908,7 @@
             "tvg_id": "Vevo2K.us@SD",
             "logo": "https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg",
             "group": "Music",
-            "url": "https://d1s6jz7jeei17.cloudfront.net/playlist/amg00056-vevotv-vevo2kau-samsungau/playlist.m3u8",
+            "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8",
             "headers": {}
         },
         {
@@ -5948,7 +5916,7 @@
             "tvg_id": "Vevo70s.us@SD",
             "logo": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
             "group": "Music",
-            "url": "https://amg00056-vevotv-vevo70saunz-samsungau-xzszd.amagi.tv/playlist/amg00056-vevotv-vevo70saunz-samsungau/playlist.m3u8",
+            "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8",
             "headers": {}
         },
         {
@@ -5956,7 +5924,7 @@
             "tvg_id": "Vevo80s.us@SD",
             "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
             "group": "Music",
-            "url": "https://amg00056-vevotv-vevo80saunz-samsungau-rp5e3.amagi.tv/playlist/amg00056-vevotv-vevo80saunz-samsungau/playlist.m3u8",
+            "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8",
             "headers": {}
         },
         {
@@ -5964,15 +5932,15 @@
             "tvg_id": "Vevo90s.us@SD",
             "logo": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
             "group": "Music",
-            "url": "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8",
+            "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8",
             "headers": {}
         },
         {
-            "name": "Vevo Country (1080p)",
+            "name": "Vevo Country",
             "tvg_id": "VevoCountry.us@SD",
             "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
             "group": "Music",
-            "url": "https://amg00056-vevotv-vevocountryau-samsungau-ktmqm.amagi.tv/playlist/amg00056-vevotv-vevocountryau-samsungau/playlist.m3u8",
+            "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8",
             "headers": {}
         },
         {
@@ -5996,7 +5964,7 @@
             "tvg_id": "VevoPop.us@SD",
             "logo": "https://i.imgur.com/dZHktKR.png",
             "group": "Music",
-            "url": "https://d128y56w6v2kax.cloudfront.net/playlist/amg00056-vevotv-vevopopau-samsungau/playlist.m3u8",
+            "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
             "headers": {}
         },
         {
@@ -6012,7 +5980,7 @@
             "tvg_id": "VevoRetroRock.us@SD",
             "logo": "https://i.imgur.com/H1Aap4E.png",
             "group": "Music",
-            "url": "https://d2lyea6if8kkz9.cloudfront.net/playlist/amg00056-vevotv-vevoretrorockau-samsungau/playlist.m3u8",
+            "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8",
             "headers": {}
         },
         {

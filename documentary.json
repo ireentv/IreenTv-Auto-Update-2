@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 257,
-    "last_update": "2026-12-02 02:36:32 PM",
+    "channels_amount": 246,
+    "last_update": "2026-12-03 05:07:41 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -77,14 +77,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary",
             "url": "http://stream.mcquack.net/114/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Animal Planet (United Kingdom)",
-            "tvg_id": "AnimalPlanet.uk@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-            "group": "Documentary",
-            "url": "http://37.49.224.5/stream/10/index.m3u8",
             "headers": {}
         },
         {
@@ -248,14 +240,6 @@
             "headers": {}
         },
         {
-            "name": "Cazador de Homicidas",
-            "tvg_id": "CazadordeHomicidas.us@Spain",
-            "logo": "https://i.imgur.com/hy6FJLe.png",
-            "group": "Documentary",
-            "url": "https://jmp2.uk/plu-60ed5fb9c4716d0007d180c5.m3u8",
-            "headers": {}
-        },
-        {
             "name": "CCTV-9 (576i)",
             "tvg_id": "CCTV9.cn@SD",
             "logo": "https://i.imgur.com/3tivvMm.png",
@@ -288,6 +272,14 @@
             "headers": {}
         },
         {
+            "name": "China en Vivo (1080p)",
+            "tvg_id": "ChinaenVivo.cn@SD",
+            "logo": "https://i.imgur.com/xN3thUv.png",
+            "group": "Culture;Documentary",
+            "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "China Travel (1080p)",
             "tvg_id": "ChinaTravel.cn@SD",
             "logo": "https://i.imgur.com/vSgY3CD.png",
@@ -296,11 +288,27 @@
             "headers": {}
         },
         {
+            "name": "Chine Merveille (1080p)",
+            "tvg_id": "ChineMerveille.cn@SD",
+            "logo": "https://i.imgur.com/FlbLRC4.png",
+            "group": "Culture;Documentary",
+            "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "City Eden KinoDok [Not 24/7]",
             "tvg_id": "CityEdenKinoDok.ru@HD",
             "logo": "https://i.imgur.com/itRbMX3.png",
             "group": "Documentary;Series",
             "url": "https://cityeden.catcast.tv/content/38354/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Close-Up China (1080p)",
+            "tvg_id": "CloseUpChina.cn@SD",
+            "logo": "https://i.imgur.com/Erol9gj.png",
+            "group": "Culture;Documentary",
+            "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
             "headers": {}
         },
         {
@@ -408,14 +416,6 @@
             "headers": {}
         },
         {
-            "name": "Discovery History",
-            "tvg_id": "DiscoveryHistory.uk@SD",
-            "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2407.png",
-            "group": "Documentary",
-            "url": "http://37.49.224.5/stream/12/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "DocuBay TV (1080p)",
             "tvg_id": "DocuBayTV.in@SD",
             "logo": "https://i.imgur.com/OGyeLLR.png",
@@ -453,14 +453,6 @@
             "logo": "https://i.imgur.com/x57klfS.png",
             "group": "Documentary",
             "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Documentary+ International (1080p)",
-            "tvg_id": "DocumentaryPlus.us@International",
-            "logo": "https://i.imgur.com/x57klfS.png",
-            "group": "Documentary",
-            "url": "https://1d153317c8db4250b3789601274e2402.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-887-DOCUMENTARYINTERNATIONAL-DOCUMENTARYPLUS/mt/documentaryplus/887/hls/master/playlist.m3u8",
             "headers": {}
         },
         {
@@ -576,14 +568,6 @@
             "headers": {}
         },
         {
-            "name": "H2 HD",
-            "tvg_id": "H2HD.si@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",
-            "group": "Documentary",
-            "url": "https://lb.dstvmultimedia.com/HistoryChannel2/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Histoire TV (720p)",
             "tvg_id": "HistoireTV.fr@SD",
             "logo": "https://i.imgur.com/hxuJXll.png",
@@ -653,14 +637,6 @@
             "logo": "https://i.imgur.com/OWIK7FJ.png",
             "group": "Documentary",
             "url": "http://88.212.7.14/live/history_hun/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "History (Netherlands) (360p)",
-            "tvg_id": "History.nl@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
-            "group": "Documentary",
-            "url": "https://lb.iptvnetwork.net/ls28/10022/playlist.m3u8",
             "headers": {}
         },
         {
@@ -1040,14 +1016,6 @@
             "headers": {}
         },
         {
-            "name": "National Geographic (Netherlands) (360p)",
-            "tvg_id": "NationalGeographic.nl@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-            "group": "Documentary",
-            "url": "https://lb.iptvnetwork.net/ls28/10016/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "National Geographic (Netherlands) HD (1080p)",
             "tvg_id": "NationalGeographic.nl@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
@@ -1077,14 +1045,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary",
             "url": "http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "National Geographic (United Kingdom)",
-            "tvg_id": "NationalGeographic.uk@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-            "group": "Documentary",
-            "url": "http://82.47.42.44/stream/405/index.m3u8",
             "headers": {}
         },
         {
@@ -1448,14 +1408,6 @@
             "headers": {}
         },
         {
-            "name": "Pluto TV Mi Obsesion Favorita",
-            "tvg_id": "PlutoTVMiObsesionFavorita.us@LatAm",
-            "logo": "https://images.pluto.tv/channels/6109ab25b84d6a0007504886/colorLogoPNG.png",
-            "group": "Documentary",
-            "url": "https://jmp2.uk/plu-6109ab25b84d6a0007504886.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Pluto TV Mystery",
             "tvg_id": "PlutoTVMystery.de@DACH",
             "logo": "https://images.pluto.tv/channels/617aad99b68ef100072608cd/colorLogoPNG.png",
@@ -1525,14 +1477,6 @@
             "logo": "https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png",
             "group": "Documentary",
             "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Pluto TV Reportagen",
-            "tvg_id": "PlutoTVReportagen.de@DACH",
-            "logo": "https://images.pluto.tv/channels/68ada3edf84960586ad31c7d/colorLogoPNG_1760078189640.png",
-            "group": "Documentary",
-            "url": "https://jmp2.uk/plu-68ada3edf84960586ad31c7d.m3u8",
             "headers": {}
         },
         {
@@ -1800,14 +1744,6 @@
             "headers": {}
         },
         {
-            "name": "Terra Mater WILD English (1080p)",
-            "tvg_id": "TerraMaterWILD.de@English",
-            "logo": "https://i.imgur.com/EbMK3Ph.png",
-            "group": "Documentary",
-            "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "The Explorers (1080p)",
             "tvg_id": "TheExplorers.ru@SD",
             "logo": "https://www.oreol.tv/img/news/Logo_The_Explorers_Bleu.png",
@@ -1904,14 +1840,6 @@
             "headers": {}
         },
         {
-            "name": "Viasat Explore (Slovenia)",
-            "tvg_id": "ViasatExplore.si@HD",
-            "logo": "https://i.imgur.com/jboGcoY.png",
-            "group": "Documentary",
-            "url": "https://lb.dstvmultimedia.com/ViasatExplore/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Viasat History (Bulgaria) (1080p)",
             "tvg_id": "ViasatHistory.bg@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
@@ -1941,14 +1869,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Viasat_History_2026.svg",
             "group": "Documentary",
             "url": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/vhis/usergenrnd4v6g8eigt.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Viasat History (Slovenia)",
-            "tvg_id": "ViasatHistory.si@HD",
-            "logo": "https://i.imgur.com/qCkCGqa.png",
-            "group": "Documentary",
-            "url": "https://lb.dstvmultimedia.com/ViasatHistory/index.m3u8",
             "headers": {}
         },
         {
@@ -2000,19 +1920,11 @@
             "headers": {}
         },
         {
-            "name": "Viasat Nature (Slovenia)",
-            "tvg_id": "ViasatNature.si@SD",
-            "logo": "https://i.imgur.com/gxlZZ91.png",
-            "group": "Documentary",
-            "url": "https://lb.dstvmultimedia.com/ViasatNature/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "viju Explore (576p)",
             "tvg_id": "vijuExplore.ru@SD",
             "logo": "https://i.imgur.com/EGIpLPu.png",
             "group": "Documentary",
-            "url": "http://46.53.200.153:7777/play/a01i/index.m3u8",
+            "url": "http://stream.mcquack.net/239/index.m3u8",
             "headers": {}
         },
         {
@@ -2020,7 +1932,7 @@
             "tvg_id": "vijuHistory.ru@SD",
             "logo": "https://i.imgur.com/FqWkeXb.png",
             "group": "Documentary",
-            "url": "http://46.53.200.153:7777/play/a01j/index.m3u8",
+            "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
             "headers": {}
         },
         {
