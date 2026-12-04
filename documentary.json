@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 245,
-    "last_update": "2026-12-04 01:39:39 PM",
+    "last_update": "2026-12-04 10:45:33 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -96,11 +96,11 @@
             "headers": {}
         },
         {
-            "name": "Animal Planet Latin America HD (720p) [Geo-blocked]",
+            "name": "Animal Planet Latin America HD (1080p)",
             "tvg_id": "AnimalPlanetLatinAmerica.us@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary",
-            "url": "http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8",
+            "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
             "headers": {}
         },
         {

@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 902,
-    "last_update": "2026-12-04 01:39:39 PM",
+    "channels_amount": 904,
+    "last_update": "2026-12-04 10:45:33 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -3232,6 +3232,14 @@
             "headers": {}
         },
         {
+            "name": "Kasargod Vision (576p) [Not 24/7]",
+            "tvg_id": "KasargodVision.in@SD",
+            "logo": "https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg",
+            "group": "Entertainment",
+            "url": "https://live.skystream.in/live/kasaragodvsn/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "KC2 (720p) [Not 24/7]",
             "tvg_id": "KC2.rw@SD",
             "logo": "https://i.imgur.com/PsYPzNc.png",
@@ -6352,6 +6360,14 @@
             "headers": {}
         },
         {
+            "name": "TL+ Santa Ana (720p) [Not 24/7]",
+            "tvg_id": "TLPlusSantaAna.sv@HD",
+            "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
+            "group": "Animation;Entertainment;Family;General;Series",
+            "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+            "headers": {}
+        },
+        {
             "name": "TMZ (1080p) [Geo-blocked]",
             "tvg_id": "TMZ.us@SD",
             "logo": "https://i.imgur.com/eLIe7Va.png",
@@ -6688,11 +6704,11 @@
             "headers": {}
         },
         {
-            "name": "TVMax (720p)",
+            "name": "TVMax (1080p)",
             "tvg_id": "TVMax.pa@SD",
             "logo": "https://i.imgur.com/XcrkfGh.png",
             "group": "Entertainment",
-            "url": "https://bcovlive-a.akamaihd.net/74f665e9ff8447639d4de4b8b458d8ae/us-east-1/6058004209001/playlist_dvr.m3u8",
+            "url": "http://186.33.57.100:8000/play/a27a/index.m3u8",
             "headers": {}
         },
         {

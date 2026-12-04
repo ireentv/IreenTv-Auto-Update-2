@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 455,
-    "last_update": "2026-12-04 01:39:39 PM",
+    "channels_amount": 452,
+    "last_update": "2026-12-04 10:45:33 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -624,14 +624,6 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Network CEE Russia (576p)",
-            "tvg_id": "CartoonNetworkCEE.uk@Russia",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
-            "group": "Animation;Kids",
-            "url": "http://s7.merlive.am/CartoonNetwork/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Cartoon Network CEE Ukraine (576p)",
             "tvg_id": "CartoonNetworkCEE.uk@Ukraine",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
@@ -672,11 +664,11 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Network Latin America South Pacific (576p)",
+            "name": "Cartoon Network Latin America South Pacific (1080p)",
             "tvg_id": "CartoonNetworkLatinAmerica.us@SouthPacific",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
-            "url": "http://45.167.1.138:8000/play/a00w",
+            "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
             "headers": {}
         },
         {
@@ -909,14 +901,6 @@
             "logo": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
             "group": "Animation;Kids",
             "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Detski mir (576p)",
-            "tvg_id": "Detskimir.ru@SD",
-            "logo": "https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/logo/51.png",
-            "group": "Kids",
-            "url": "http://s7.merlive.am/DetskiMir/index.m3u8",
             "headers": {}
         },
         {
@@ -1928,14 +1912,6 @@
             "headers": {}
         },
         {
-            "name": "Mult HD (576p)",
-            "tvg_id": "Mult.ru@HD",
-            "logo": "https://i.imgur.com/xi351Fx.png",
-            "group": "Kids",
-            "url": "http://s7.merlive.am/Mult/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Mult International (576p)",
             "tvg_id": "Mult.ru@International",
             "logo": "https://i.imgur.com/xi351Fx.png",
@@ -2244,7 +2220,7 @@
             "tvg_id": "Nickelodeon.ru@SD",
             "logo": "https://i.imgur.com/w8iE8dV.png",
             "group": "Kids",
-            "url": "http://s7.merlive.am/Nickelodeon/index.m3u8",
+            "url": "http://stream.mcquack.net/443/index.m3u8",
             "headers": {}
         },
         {
