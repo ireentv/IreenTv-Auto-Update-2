@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 782,
-    "last_update": "2026-12-03 05:07:41 PM",
+    "channels_amount": 785,
+    "last_update": "2026-12-04 01:39:39 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -317,6 +317,14 @@
             "logo": "https://i.imgur.com/o6HSfNg.png",
             "group": "Music",
             "url": "https://cdn.streamlane.tv/hls/aghanitv/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Air Connect TV (576p)",
+            "tvg_id": "AirConnectTV.fr@SD",
+            "logo": "https://airconnectradio.com/img/ac-grand-rouge.png",
+            "group": "Music",
+            "url": "https://tv.airconnectradio.com/live.m3u8",
             "headers": {}
         },
         {
@@ -2832,11 +2840,27 @@
             "headers": {}
         },
         {
-            "name": "Mooz Dance HD (1080i) [Geo-blocked]",
+            "name": "Mooz Dance HD",
             "tvg_id": "MoozDance.ro@HD",
             "logo": "https://i.imgur.com/aX70RD2.png",
             "group": "Music",
-            "url": "https://meta.vcdn.biz/bb45aeed3156b62f01b6ca222920d46b_megogo/live/hls/b/700_2500/u_sid/0/o/183161921/rsid/20877e0c-fb47-4c47-a29d-19fadadbccb7/u_uid/2260062697/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/81.196.174.41*asn/u_srvc/109126/u_did/web_c02d0d195494991ada83b5ae2a2f87d6041c11b1b8f79fc86ae5b7b557894fa0/type.live/playlist.m3u8",
+            "url": "http://91.235.165.117:8001/play/a07s/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Mooz Hits",
+            "tvg_id": "MoozHits.ro@SD",
+            "logo": "https://i.imgur.com/GwATd3Y.png",
+            "group": "Music",
+            "url": "http://91.235.165.117:8001/play/a06g/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Mooz Ro!",
+            "tvg_id": "MoozRo.ro@SD",
+            "logo": "https://i.imgur.com/Ft24x5T.png",
+            "group": "Music",
+            "url": "http://91.235.165.117:8001/play/a06f/index.m3u8",
             "headers": {}
         },
         {
@@ -4096,19 +4120,19 @@
             "headers": {}
         },
         {
-            "name": "Radio Romania Iasi (576i) [Not 24/7]",
+            "name": "Radio Romania Iasi (576p)",
             "tvg_id": "RadioRomaniaIasi.ro@SD",
             "logo": "https://www.radioiasi.ro/wp-content/themes/radioiasi/images/custom/logo-iasi.svg",
             "group": "General;Music",
-            "url": "https://stream3.srr.ro/live/radio-iasi/chunklist_w1565024915.m3u8",
+            "url": "https://stream3.srr.ro/live/radio-iasi/playlist.m3u8",
             "headers": {}
         },
         {
-            "name": "Radio Romania Oltenia-Craiova (576p) [Not 24/7]",
+            "name": "Radio Romania Oltenia-Craiova (576p)",
             "tvg_id": "RadioRomaniaOlteniaCraiova.ro@SD",
             "logo": "https://www.rador.ro/wp-content/uploads/2017/06/logo-radio-oltenia-craiova.png",
             "group": "General;Music",
-            "url": "https://stream3.srr.ro/live/Radio-Oltenia/chunklist_w1200239883.m3u8",
+            "url": "https://stream3.srr.ro/live/Radio-Oltenia/playlist.m3u8",
             "headers": {}
         },
         {
@@ -4124,7 +4148,7 @@
             "tvg_id": "RadioRomaniaTarguMures.ro@SD",
             "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg",
             "group": "General;Music",
-            "url": "https://stream3.srr.ro/live/radio-muresr/chunklist_w1731505049.m3u8",
+            "url": "https://stream3.srr.ro/live/radio-muresr/playlist.m3u8",
             "headers": {}
         },
         {

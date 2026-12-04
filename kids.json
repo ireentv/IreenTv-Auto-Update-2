@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 456,
-    "last_update": "2026-12-03 05:07:41 PM",
+    "channels_amount": 455,
+    "last_update": "2026-12-04 01:39:39 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -840,14 +840,6 @@
             "headers": {}
         },
         {
-            "name": "Cine+ Kids (576p)",
-            "tvg_id": "CinePlusKids.ua@SD",
-            "logo": "https://i.imgur.com/lmfc2u4.png",
-            "group": "Kids",
-            "url": "http://dtv.vol.net.ua/Cine_plus_Kids_HD/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Clan (1080p)",
             "tvg_id": "Clan.es@SD",
             "logo": "https://i.ibb.co/vv3FC2Nv/clan.png",
@@ -1056,6 +1048,14 @@
             "headers": {}
         },
         {
+            "name": "Disney Channel EMEA (576p)",
+            "tvg_id": "DisneyChannelEMEA.uk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+            "group": "Kids",
+            "url": "http://5.57.74.130/Disney/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Disney Channel Latin America (1080p)",
             "tvg_id": "DisneyChannelLatinAmerica.ar@Panregional",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
@@ -1205,14 +1205,6 @@
             "logo": "https://i.imgur.com/zJuSbmU.png",
             "group": "Kids",
             "url": "https://jmp2.uk/plu-62e951258a26d40007b3034c.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Doraemon (720p)",
-            "tvg_id": "Doraemon.us@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/0/01/Doraemon_Merch_EN_Logo.svg",
-            "group": "Animation;Kids",
-            "url": "https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8",
             "headers": {}
         },
         {

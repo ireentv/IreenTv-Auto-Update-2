@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 902,
-    "last_update": "2026-12-03 05:07:41 PM",
+    "last_update": "2026-12-04 01:39:39 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -2744,6 +2744,14 @@
             "headers": {}
         },
         {
+            "name": "Guinee TV1 (1080p)",
+            "tvg_id": "GuineeTV1.gn@SD",
+            "logo": "https://i.imgur.com/X1AUjHr.png",
+            "group": "Entertainment",
+            "url": "https://playtv4k.live/live/gtv1/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Happy Channel HD (1080i)",
             "tvg_id": "HappyChannel.ro@HD",
             "logo": "https://i.imgur.com/kpFaiku.png",
@@ -3336,14 +3344,6 @@
             "headers": {}
         },
         {
-            "name": "La5 [Geo-blocked]",
-            "tvg_id": "La5.it@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/La5_Mediaset.svg/960px-La5_Mediaset.svg.png",
-            "group": "Entertainment",
-            "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(ka)/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "La Melinkana TV (720p)",
             "tvg_id": "LaMelinkanaTV.cl@SD",
             "logo": "https://i.imgur.com/I0nzI1y.png",
@@ -3637,6 +3637,14 @@
             "logo": "https://i.imgur.com/sWcwIte.png",
             "group": "Entertainment",
             "url": "https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Magica Tv (1080p)",
+            "tvg_id": "MagicaTv.ec@SD",
+            "logo": "https://i.imgur.com/h4FQuIz.jpg",
+            "group": "Entertainment",
+            "url": "https://magicatv.4pu.com/hls/stream.m3u8",
             "headers": {}
         },
         {
@@ -5805,14 +5813,6 @@
             "logo": "https://i.imgur.com/MrkQLTp.png",
             "group": "Entertainment",
             "url": "https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Sonce+",
-            "tvg_id": "SoncePlus.ua@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sonce%2B_%28logo%29_2024.png",
-            "group": "Entertainment",
-            "url": "http://777905.live.tvstitch.com/playlist.m3u8?master=1103&source=aHR0cDovLzE3Ni4xMjIuMTI1LjIzOjcwMDAvY2g0My90cmFja3MtdjFhMS9tb25vLm0zdTg/bGl2ZT0xJmlwPTU3LjEyOC4yMzYuMjIzJmlkPTk0ODg2NSZzZWNyZXQ9bjF1N3VpMDYmc3NsPTEmMjF5bz0wJmU9MTc5MDc1NTE0NiZzdD02SC1HSlEtemw4X1NCQjMzRjVLTUpn",
             "headers": {}
         },
         {
