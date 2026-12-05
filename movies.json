@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 740,
-    "last_update": "2026-12-05 05:42:37 AM",
+    "last_update": "2026-12-05 12:59:48 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -213,14 +213,6 @@
             "logo": "https://tv.alterna.ar/alternatv.png",
             "group": "Culture;Documentary;Entertainment;General;Movies;Music",
             "url": "https://tv.alterna.ar/web/live.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "AMC (United States) (1080p) [Geo-blocked]",
-            "tvg_id": "AMC.us@EastHD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-            "group": "Movies",
-            "url": "http://41.205.93.154/AMC/index.m3u8",
             "headers": {}
         },
         {
@@ -664,11 +656,11 @@
             "headers": {}
         },
         {
-            "name": "Bollywood HD (576p)",
+            "name": "Bollywood HD (1080p)",
             "tvg_id": "Bollywood.ru@HD",
             "logo": "https://i.imgur.com/YLQRnXt.png",
             "group": "Movies",
-            "url": "http://176.118.197.101/Bollywood_HD/index.m3u8",
+            "url": "http://185.121.1.163:8083/Bollywood/index.m3u8",
             "headers": {}
         },
         {
@@ -1173,6 +1165,14 @@
             "logo": "https://i.imgur.com/b5e9qUA.png",
             "group": "Movies",
             "url": "https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "CineMaraton",
+            "tvg_id": "CineMaraton.ro@SD",
+            "logo": "https://i.imgur.com/BY8UZa0.png",
+            "group": "Movies",
+            "url": "https://dokagents.site/live/cinemaraton/mono.m3u8",
             "headers": {}
         },
         {
@@ -5088,11 +5088,11 @@
             "headers": {}
         },
         {
-            "name": "Sony Movies Latin America (720p)",
+            "name": "Sony Movies Latin America (1080p)",
             "tvg_id": "SonyMoviesLatinAmerica.us@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
             "group": "Movies",
-            "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
+            "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
             "headers": {}
         },
         {

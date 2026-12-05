@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 786,
-    "last_update": "2026-12-05 05:42:37 AM",
+    "last_update": "2026-12-05 12:59:48 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -368,7 +368,7 @@
             "headers": {}
         },
         {
-            "name": "AMC (Afghanistan) (1080p)",
+            "name": "AMC (1080p)",
             "tvg_id": "AMC.af@SD",
             "logo": "https://i.imgur.com/yj8RNnG.png",
             "group": "Music",
@@ -2152,11 +2152,11 @@
             "headers": {}
         },
         {
-            "name": "KpopTV Play (576p)",
+            "name": "KpopTV Play (720p)",
             "tvg_id": "KpopTVPlay.br@SD",
             "logo": "https://i.imgur.com/Tf0vweF.png",
             "group": "Music",
-            "url": "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8",
+            "url": "https://live.kpoptv.top/cdn/index.m3u8",
             "headers": {}
         },
         {
@@ -2312,11 +2312,11 @@
             "headers": {}
         },
         {
-            "name": "LaPuraCrema Television",
+            "name": "LaPuraCrema Television (1080p)",
             "tvg_id": "LaPuraCremaTelevision.ve@SD",
             "logo": "https://i.imgur.com/EJf1eRt.png",
             "group": "Music",
-            "url": "https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8",
+            "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
             "headers": {}
         },
         {
