@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 907,
-    "last_update": "2026-12-06 09:51:47 AM",
+    "channels_amount": 912,
+    "last_update": "2026-12-06 07:05:30 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -109,14 +109,6 @@
             "logo": "https://i.imgur.com/utI1tJV.png",
             "group": "Entertainment",
             "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "13eme Rue",
-            "tvg_id": "13emeRue.fr@SD",
-            "logo": "https://i.imgur.com/k0DCMTL.png",
-            "group": "Entertainment",
-            "url": "http://192.99.186.30/stream/251/index.m3u8",
             "headers": {}
         },
         {
@@ -365,6 +357,38 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
             "group": "Entertainment",
             "url": "https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Adult Swim Channel 5 (1080p) [Geo-blocked]",
+            "tvg_id": "AdultSwimChannel5.us@SD",
+            "logo": "https://i.imgur.com/G9TyeCN.png",
+            "group": "Entertainment",
+            "url": "https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Adult Swim Infomercials (1080p) [Geo-blocked]",
+            "tvg_id": "AdultSwimInfomercials.us@SD",
+            "logo": "https://i.imgur.com/gu8luP0.png",
+            "group": "Entertainment",
+            "url": "https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Adult Swim Last Stream On The Left (1080p) [Geo-blocked]",
+            "tvg_id": "AdultSwimLastStreamOnTheLeft.us@SD",
+            "logo": "https://i.imgur.com/bnZCZD2.png",
+            "group": "Entertainment",
+            "url": "https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Adult Swim Metalocalypse (1080p) [Geo-blocked]",
+            "tvg_id": "AdultSwimMetalocalypse.us@SD",
+            "logo": "https://i.imgur.com/CaKq6Mt.png",
+            "group": "Entertainment",
+            "url": "https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8",
             "headers": {}
         },
         {
@@ -1960,11 +1984,11 @@
             "headers": {}
         },
         {
-            "name": "E 24 (576p)",
+            "name": "E 24 (720p)",
             "tvg_id": "E24.in@SD",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png",
             "group": "Entertainment",
-            "url": "https://fta.ektv.in/live/159/master.m3u8",
+            "url": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8",
             "headers": {}
         },
         {
@@ -3256,6 +3280,14 @@
             "headers": {}
         },
         {
+            "name": "KCM",
+            "tvg_id": "KCM.sg@SD",
+            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+            "group": "Entertainment;Movies",
+            "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "KCM India (1080p) [Geo-blocked]",
             "tvg_id": "KCM.sg@India",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
@@ -3949,6 +3981,14 @@
             "logo": "https://i.imgur.com/Udrt2eK.png",
             "group": "Entertainment",
             "url": "https://ignac16.github.io/voxel-tv-streams/mega.mpd",
+            "headers": {}
+        },
+        {
+            "name": "MegaTV Yacuiba (720p)",
+            "tvg_id": "MegaTVYacuiba.bo@SD",
+            "logo": "https://i.imgur.com/wAw2XJJ.png",
+            "group": "Entertainment",
+            "url": "https://edge.enhdtv.com/8220/index.m3u8",
             "headers": {}
         },
         {

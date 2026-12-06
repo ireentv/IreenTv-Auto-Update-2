@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 452,
-    "last_update": "2026-12-06 09:51:47 AM",
+    "channels_amount": 453,
+    "last_update": "2026-12-06 07:05:30 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -533,6 +533,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
             "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Cartoon Network (United States) HD East (1080p) [Not 24/7;Geo-blocked]",
+            "tvg_id": "CartoonNetwork.us@HDEast",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+            "group": "Animation;Kids",
+            "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8",
             "headers": {}
         },
         {

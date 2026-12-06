@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 740,
-    "last_update": "2026-12-06 09:51:47 AM",
+    "channels_amount": 747,
+    "last_update": "2026-12-06 07:05:30 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -624,11 +624,11 @@
             "headers": {}
         },
         {
-            "name": "Bhojpuri Cinema (720p)",
+            "name": "Bhojpuri Cinema (1080p)",
             "tvg_id": "BhojpuriCinema.in@SD",
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png",
             "group": "Movies",
-            "url": "https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8",
+            "url": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8",
             "headers": {}
         },
         {
@@ -2640,6 +2640,14 @@
             "headers": {}
         },
         {
+            "name": "KCM",
+            "tvg_id": "KCM.sg@SD",
+            "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+            "group": "Entertainment;Movies",
+            "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "KCM India (1080p) [Geo-blocked]",
             "tvg_id": "KCM.sg@India",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
@@ -3525,6 +3533,14 @@
             "logo": "https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png",
             "group": "Movies",
             "url": "https://hls02ns.antenaplay.ro/hls/nostalgia-hd/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Novosilky TV (720p)",
+            "tvg_id": "NovosilkyTV.ua@SD",
+            "logo": "https://i.postimg.cc/13kpSHfR/91d432dd-b9c5-40de-a711-7e8c7349abae.jpg",
+            "group": "Movies",
+            "url": "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8",
             "headers": {}
         },
         {
@@ -4672,6 +4688,14 @@
             "headers": {}
         },
         {
+            "name": "Pro Cinema (576i)",
+            "tvg_id": "ProCinema.ro@SD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521",
+            "group": "Movies",
+            "url": "https://dokagents.site/live/procinema/mono.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Prokino (360p)",
             "tvg_id": "Prokino.ua@SD",
             "logo": "https://i.imgur.com/Vm9nbi8.png",
@@ -5576,6 +5600,30 @@
             "headers": {}
         },
         {
+            "name": "Tvoye Kino Action",
+            "tvg_id": "TvoyeKinoAction.ua@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/5/51/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Action_2025.png",
+            "group": "Movies",
+            "url": "http://194.213.121.1:4321/udp/228.0.3.174:1234",
+            "headers": {}
+        },
+        {
+            "name": "Tvoye Kino Hit",
+            "tvg_id": "TvoyeKinoHit.ua@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_%D0%A5%D1%96%D1%82_2025.jpg",
+            "group": "Movies",
+            "url": "http://194.213.121.1:4321/udp/228.0.3.173:1234",
+            "headers": {}
+        },
+        {
+            "name": "Tvoye Kino Relax",
+            "tvg_id": "TvoyeKinoRelax.ua@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%D0%A2%D0%B2%D0%BE%D1%94_%D0%BA%D1%96%D0%BD%D0%BE_Relax_2025.jpg",
+            "group": "Movies",
+            "url": "http://194.213.121.1:4321/udp/228.0.3.175:1234",
+            "headers": {}
+        },
+        {
             "name": "TVS Drive In Movie (360p)",
             "tvg_id": "TVSDriveInMovie.us@SD",
             "logo": "https://i.imgur.com/OR9APjb.png",
@@ -5917,6 +5965,14 @@
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022K5ZV.png?lock=720x540",
             "group": "Movies",
             "url": "http://103.175.73.12:8080/live/270/270_0.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Zee Cinema HD (1080p)",
+            "tvg_id": "ZeeCinema.in@HD",
+            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+            "group": "Movies",
+            "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
             "headers": {}
         },
         {
