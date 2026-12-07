@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 245,
-    "last_update": "2026-12-07 09:10:11 AM",
+    "channels_amount": 249,
+    "last_update": "2026-12-07 08:55:38 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -14,6 +14,14 @@
             "headers": {},
             "drm": {},
             "kodi_props": {}
+        },
+        {
+            "name": "6'eren",
+            "tvg_id": "6eren.dk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/6%27eren_%26_Kutonen_Logo_2024.svg/960px-6%27eren_%26_Kutonen_Logo_2024.svg.png",
+            "group": "Documentary",
+            "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057",
+            "headers": {}
         },
         {
             "name": "30A Loomered TV",
@@ -618,7 +626,7 @@
         {
             "name": "History (Bulgaria)",
             "tvg_id": "History.bg@SD",
-            "logo": "",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/9/9f/History_2021_%28Flat%29.svg/revision/latest?cb=20220530070539",
             "group": "Documentary",
             "url": "http://213.91.179.28:8000/play/a0c1",
             "headers": {}
@@ -738,7 +746,7 @@
         {
             "name": "ID",
             "tvg_id": "ID.bg@SD",
-            "logo": "",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/2/21/Investigation_Discovery_%28No_Excuse_For_Abuse%29.svg/revision/latest?cb=20261123012003",
             "group": "Documentary",
             "url": "http://213.91.179.28:8000/play/a0c0",
             "headers": {}
@@ -792,11 +800,27 @@
             "headers": {}
         },
         {
+            "name": "Investigation Discovery (Sweden)",
+            "tvg_id": "InvestigationDiscovery.se@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+            "group": "Documentary",
+            "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985",
+            "headers": {}
+        },
+        {
             "name": "Investigation Discovery (United States) (1080p) [Geo-blocked]",
             "tvg_id": "InvestigationDiscovery.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
             "group": "Documentary",
             "url": "http://212.5.144.156:8080/id/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Investigation Discovery Latin America (1080p)",
+            "tvg_id": "InvestigationDiscoveryLatinAmerica.us@Panregional",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+            "group": "Documentary",
+            "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
             "headers": {}
         },
         {
@@ -989,6 +1013,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary",
             "url": "http://88.212.15.50/live/test_ngc/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "National Geographic (Denmark)",
+            "tvg_id": "NationalGeographic.dk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+            "group": "Documentary",
+            "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150",
             "headers": {}
         },
         {

@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 453,
-    "last_update": "2026-12-07 09:10:11 AM",
+    "channels_amount": 457,
+    "last_update": "2026-12-07 08:55:38 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -133,6 +133,14 @@
             "logo": "https://i.imgur.com/i2AP0hp.png",
             "group": "Kids",
             "url": "http://46.32.176.50/anitv/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "ANTENNA Kids",
+            "tvg_id": "ANTENNAKids.ru@HD",
+            "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
+            "group": "Kids",
+            "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
             "headers": {}
         },
         {
@@ -968,6 +976,14 @@
             "headers": {}
         },
         {
+            "name": "Disney Channel (Belgium)",
+            "tvg_id": "DisneyChannel.be@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+            "group": "Kids",
+            "url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass",
+            "headers": {}
+        },
+        {
             "name": "Disney Channel (Bulgaria) (576i)",
             "tvg_id": "DisneyChannel.bg@SD",
             "logo": "https://i.imgur.com/UxrAiAe.png",
@@ -1200,11 +1216,11 @@
             "headers": {}
         },
         {
-            "name": "DR Ramasjang (720p) [Geo-blocked]",
+            "name": "DR Ramasjang",
             "tvg_id": "DRRamasjang.dk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/82/DR_Ramasjang_2020.svg/960px-DR_Ramasjang_2020.svg.png",
             "group": "Kids",
-            "url": "https://drlive03hls.akamaized.net/hls/live/2014190/drlive03/master.m3u8",
+            "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834",
             "headers": {}
         },
         {
@@ -1352,6 +1368,14 @@
             "headers": {}
         },
         {
+            "name": "Fujian Children's Channel",
+            "tvg_id": "FujianChildrensChannel.cn@SD",
+            "logo": "https://i.imgur.com/0lhiBNa.png",
+            "group": "Kids",
+            "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Garfield and Friends",
             "tvg_id": "GarfieldandFriends.us@US",
             "logo": "https://i.imgur.com/evzfe9C.png",
@@ -1493,14 +1517,6 @@
             "logo": "https://i.imgur.com/l8XMKTT.png",
             "group": "Kids",
             "url": "https://northtelecom.b-cdn.net/hodhodtv.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Hop! (1080p)",
-            "tvg_id": "Hop.il@SD",
-            "logo": "https://i.imgur.com/bScuilD.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/44/index.m3u8",
             "headers": {}
         },
         {
@@ -2248,6 +2264,14 @@
             "headers": {}
         },
         {
+            "name": "Nickelodeon Asia HD (1080i)",
+            "tvg_id": "NickelodeonAsia.sg@HD",
+            "logo": "https://i.imgur.com/E84jnP8.png",
+            "group": "Kids",
+            "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Nickelodeon Asia Indonesia (720p)",
             "tvg_id": "NickelodeonAsia.sg@Indonesia",
             "logo": "https://i.imgur.com/E84jnP8.png",
@@ -2301,6 +2325,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
             "group": "Kids",
             "url": "http://93.92.17.139:9981/stream/channelid/788918401?profile=pass",
+            "headers": {}
+        },
+        {
+            "name": "Nickelodeon Global (576p)",
+            "tvg_id": "NickelodeonGlobal.uk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
+            "group": "Kids",
+            "url": "http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8",
             "headers": {}
         },
         {
