@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 457,
-    "last_update": "2026-12-08 10:09:49 AM",
+    "channels_amount": 451,
+    "last_update": "2026-12-08 10:26:21 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -400,6 +400,14 @@
             "headers": {}
         },
         {
+            "name": "Botflix Kids (1080p)",
+            "tvg_id": "BotflixKids.us@HD",
+            "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+            "group": "Animation;Kids",
+            "url": "https://hls.botflix.tv/kids/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Box Kids TV (720p)",
             "tvg_id": "BoxKidsTV.br@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/1/18/Boxkidstv.png",
@@ -460,7 +468,7 @@
             "tvg_id": "Carousel.ru@SD",
             "logo": "https://i.imgur.com/4wmnx1W.png",
             "group": "Kids",
-            "url": "http://s7.merlive.am/Karusel/index.m3u8",
+            "url": "https://stream.russian-tv.com/stream?channel=karusel",
             "headers": {}
         },
         {
@@ -1196,7 +1204,7 @@
             "tvg_id": "DisneyTV.de@SD",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217",
             "group": "Kids",
-            "url": "https://s6.hopslan.com/disneyX/index.m3u8",
+            "url": "https://wer.hopslan.com/disneyX/index.m3u8",
             "headers": {}
         },
         {
@@ -1592,11 +1600,11 @@
             "headers": {}
         },
         {
-            "name": "Kapitan Fantastika (1080p)",
+            "name": "Kapitan Fantastika (576p)",
             "tvg_id": "KapitanFantastika.ru@SD",
             "logo": "https://i.imgur.com/K3PSHiT.png",
             "group": "Kids",
-            "url": "http://stream.mcquack.net/144/index.m3u8",
+            "url": "https://stream8.cinerama.uz/1406/tracks-v1a1/mono.m3u8",
             "headers": {}
         },
         {
@@ -1685,14 +1693,6 @@
             "logo": "https://i.imgur.com/vZdNp5S.png",
             "group": "Kids",
             "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "KinoKazka (1080p)",
-            "tvg_id": "KinoKazka.es@SD",
-            "logo": "https://i.imgur.com/y6SWpsX.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/167/index.m3u8",
             "headers": {}
         },
         {
@@ -1948,7 +1948,7 @@
             "tvg_id": "Multimuzyka.ru@SD",
             "logo": "https://i.imgur.com/SYt6BZP.png",
             "group": "Kids",
-            "url": "http://stream.mcquack.net/82/index.m3u8",
+            "url": "http://31.148.48.15/Multimuzika/index.m3u8",
             "headers": {}
         },
         {
@@ -2044,7 +2044,7 @@
             "tvg_id": "NickJr.ru@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
             "group": "Kids",
-            "url": "http://stream.mcquack.net/220/index.m3u8",
+            "url": "https://stream8.cinerama.uz/1501/playlist.m3u8",
             "headers": {}
         },
         {
@@ -2237,14 +2237,6 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/6/60/Nickelodeon_Splat_2023.png/revision/latest?cb=20241009234318",
             "group": "Kids",
             "url": "http://91.235.165.117:8001/play/a05z/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nickelodeon (Russia) (576p)",
-            "tvg_id": "Nickelodeon.ru@SD",
-            "logo": "https://i.imgur.com/w8iE8dV.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/443/index.m3u8",
             "headers": {}
         },
         {
@@ -2504,22 +2496,6 @@
             "headers": {}
         },
         {
-            "name": "Niki Junior (1080p)",
-            "tvg_id": "NikiJunior.ua@SD",
-            "logo": "https://i.imgur.com/DrHsNin.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/262/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Niki Kids (1080p)",
-            "tvg_id": "NikiKids.ua@SD",
-            "logo": "https://i.imgur.com/HH4HZ2J.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/271/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Ninja Kidz TV (1080p)",
             "tvg_id": "NinjaKidzTV.us@SD",
             "logo": "https://i.imgur.com/7EngqUi.png",
@@ -2541,14 +2517,6 @@
             "logo": "https://i.imgur.com/qoVxc13.png",
             "group": "Kids",
             "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "O! (576p)",
-            "tvg_id": "O.ru@SD",
-            "logo": "https://i.imgur.com/pDc665V.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/60/index.m3u8",
             "headers": {}
         },
         {
@@ -2696,11 +2664,11 @@
             "headers": {}
         },
         {
-            "name": "Pixel TV (1080p)",
+            "name": "Pixel TV (720p)",
             "tvg_id": "PixelTV.ua@SD",
             "logo": "https://i.imgur.com/ECro8Ah.png",
             "group": "Kids",
-            "url": "http://stream.mcquack.net/323/index.m3u8",
+            "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8",
             "headers": {}
         },
         {
@@ -2709,14 +2677,6 @@
             "logo": "https://i.imgur.com/MYc8srh.png",
             "group": "Animation;Kids",
             "url": "http://45.70.168.162:1503/play/a02a/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "PLUSPLUS (1080p)",
-            "tvg_id": "PLUSPLUS.ua@SD",
-            "logo": "https://i.imgur.com/9bPhStm.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/339/index.m3u8",
             "headers": {}
         },
         {
@@ -3352,14 +3312,6 @@
             "headers": {}
         },
         {
-            "name": "Tiny Pop +1 (576p)",
-            "tvg_id": "TinyPop.uk@Plus1",
-            "logo": "https://i.imgur.com/zCTf71x.png",
-            "group": "Kids",
-            "url": "http://92.114.85.72:8000/play/a08p",
-            "headers": {}
-        },
-        {
             "name": "TNT Kids TV (288p)",
             "tvg_id": "TNTKidsTV.ba@SD",
             "logo": "https://i.imgur.com/irTDbpn.png",
@@ -3397,6 +3349,14 @@
             "logo": "https://i.imgur.com/3yXRbQy.png",
             "group": "Animation;Kids",
             "url": "http://170.83.16.50/TOONCAST/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Tooncast Brasil (480p)",
+            "tvg_id": "TooncastBrasil.br@SD",
+            "logo": "https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058",
+            "group": "Kids",
+            "url": "https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8",
             "headers": {}
         },
         {
@@ -3645,14 +3605,6 @@
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",
             "group": "Kids",
             "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Zoom (Israel) (576p)",
-            "tvg_id": "Zoom.il@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/he/thumb/f/fb/%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg/1920px-%D7%A1%D7%9E%D7%9C%D7%99%D7%9C_%D7%A2%D7%A8%D7%95%D7%A5_ZOOM_2022.svg.png",
-            "group": "Kids",
-            "url": "http://stream.mcquack.net/377/index.m3u8",
             "headers": {}
         },
         {

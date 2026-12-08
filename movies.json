@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 767,
-    "last_update": "2026-12-08 10:09:49 AM",
+    "channels_amount": 739,
+    "last_update": "2026-12-08 10:26:21 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -21,14 +21,6 @@
             "logo": "https://images.pluto.tv/channels/62ba60f059624e000781c436/colorLogoPNG.png",
             "group": "Movies",
             "url": "https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "4ever Cinema (1080p)",
-            "tvg_id": "4everCinema.ua@SD",
-            "logo": "https://i.imgur.com/vFOgVbG.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/258/index.m3u8",
             "headers": {}
         },
         {
@@ -272,11 +264,11 @@
             "headers": {}
         },
         {
-            "name": "Amedia Hit (1080p)",
+            "name": "Amedia Hit (720p)",
             "tvg_id": "AmediaHit.ru@SD",
             "logo": "https://i.imgur.com/a8ZBGBw.png",
             "group": "Movies;Series",
-            "url": "http://stream.mcquack.net/162/index.m3u8",
+            "url": "http://31.148.48.15/Amedia_HIT_HD/index.m3u8",
             "headers": {}
         },
         {
@@ -469,14 +461,6 @@
             "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/vesterny/picon.png",
             "group": "Movies",
             "url": "https://live.antenna-tv.com/vesterny/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Armenia Premium (720p)",
-            "tvg_id": "ArmeniaPremium.am@SD",
-            "logo": "",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/123/index.m3u8",
             "headers": {}
         },
         {
@@ -792,14 +776,6 @@
             "headers": {}
         },
         {
-            "name": "Blokbaster HD (1080p)",
-            "tvg_id": "Blokbaster.ru@HD",
-            "logo": "https://i.imgur.com/KcOi4Os.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/364/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Bollygold (1080p)",
             "tvg_id": "Bollygold.in@HD",
             "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png",
@@ -829,14 +805,6 @@
             "logo": "https://i.imgur.com/scDKOLS.png",
             "group": "Movies",
             "url": "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Bolt (1080p)",
-            "tvg_id": "Bolt.ua@SD",
-            "logo": "https://i.imgur.com/YdIHXOR.png",
-            "group": "Movies;Series",
-            "url": "http://stream.mcquack.net/73/index.m3u8",
             "headers": {}
         },
         {
@@ -1716,7 +1684,7 @@
             "tvg_id": "DomkinoPremium.ru@HD",
             "logo": "https://i.imgur.com/rJpQtvK.png",
             "group": "Movies",
-            "url": "http://stream.mcquack.net/108/index.m3u8",
+            "url": "https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -1725,14 +1693,6 @@
             "logo": "https://i.imgur.com/ZH5LuXU.png",
             "group": "Movies",
             "url": "https://stream8.cinerama.uz/1273/tracks-v1a1/mono.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Dorama HD (1080p)",
-            "tvg_id": "Dorama.ru@HD",
-            "logo": "https://i.imgur.com/ZH5LuXU.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/412/index.m3u8",
             "headers": {}
         },
         {
@@ -1784,14 +1744,6 @@
             "headers": {}
         },
         {
-            "name": "Enter-Film (1080p)",
-            "tvg_id": "EnterFilm.ua@SD",
-            "logo": "https://i.imgur.com/wQbiGs6.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/322/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Epic Bhojpuri (576p)",
             "tvg_id": "EpicBhojpuri.in@SD",
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540",
@@ -1829,14 +1781,6 @@
             "logo": "https://i.imgur.com/8LPtPf6.png",
             "group": "Movies",
             "url": "http://176.118.197.101/Evrokino/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Evrokino HD (1080p)",
-            "tvg_id": "Evrokino.ru@HD",
-            "logo": "https://i.imgur.com/8LPtPf6.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/385/index.m3u8",
             "headers": {}
         },
         {
@@ -2616,14 +2560,6 @@
             "headers": {}
         },
         {
-            "name": "Hit HD (1080p)",
-            "tvg_id": "Hit.ru@HD",
-            "logo": "https://i.imgur.com/jl3MNPe.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/363/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Hollywood (1080p)",
             "tvg_id": "Hollywood.ru@SD",
             "logo": "https://i.imgur.com/1j7cT2I.png",
@@ -2840,35 +2776,11 @@
             "headers": {}
         },
         {
-            "name": "Kineko HD (1080p)",
-            "tvg_id": "Kineko.ru@HD",
-            "logo": "https://i.imgur.com/Otfvlmf.png",
-            "group": "Movies",
-            "url": "http://s7.merlive.am/kineko/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Kino 1 (Russia) [Not 24/7]",
+            "name": "Kino 1 [Not 24/7]",
             "tvg_id": "Kino1.ru@International",
             "logo": "https://i.imgur.com/zsCPLs4.png",
             "group": "Movies",
             "url": "http://kino-1.catcast.tv/content/38617/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Kino 1 (Ukraine) (1080p)",
-            "tvg_id": "Kino1.ua@SD",
-            "logo": "https://i.imgur.com/FWVxBWI.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/395/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Kino 2 (1080p)",
-            "tvg_id": "Kino2.ua@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/uk/3/35/KINO_2_UA.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/465/index.m3u8",
             "headers": {}
         },
         {
@@ -2928,14 +2840,6 @@
             "headers": {}
         },
         {
-            "name": "Kinoliving (1080p)",
-            "tvg_id": "Kinoliving.ua@SD",
-            "logo": "https://i.imgur.com/9XJcmBY.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/445/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Kinoman (576p)",
             "tvg_id": "Kinoman.ru@SD",
             "logo": "https://i.imgur.com/38yMv7L.png",
@@ -2952,14 +2856,6 @@
             "headers": {}
         },
         {
-            "name": "Kinomix HD (1080p)",
-            "tvg_id": "Kinomix.ru@HD",
-            "logo": "https://i.imgur.com/D4q2XUT.png",
-            "group": "Movies",
-            "url": "http://s7.merlive.am/Kinomix/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Kinopokaz (1080p)",
             "tvg_id": "Kinopokaz.ru@SD",
             "logo": "https://i.imgur.com/nNjMyAq.png",
@@ -2972,7 +2868,7 @@
             "tvg_id": "Kinopremyera.ru@HD",
             "logo": "https://i.imgur.com/s0UYT8T.png",
             "group": "Movies",
-            "url": "http://s7.merlive.am/Kinopremera/index.m3u8",
+            "url": "https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -2988,7 +2884,7 @@
             "tvg_id": "Kinosemja.ru@SD",
             "logo": "https://i.imgur.com/4BF5VeK.png",
             "group": "Movies",
-            "url": "http://s7.merlive.am/Kinosemya/index.m3u8",
+            "url": "https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -2996,7 +2892,7 @@
             "tvg_id": "Kinoseriya.ru@SD",
             "logo": "https://i.imgur.com/iao7zLZ.png",
             "group": "Movies",
-            "url": "http://s7.merlive.am/Kinoseria/index.m3u8",
+            "url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -3016,19 +2912,11 @@
             "headers": {}
         },
         {
-            "name": "Kinouzhas (1080p)",
+            "name": "Kinouzhas (576p)",
             "tvg_id": "Kinouzhas.ru@SD",
             "logo": "https://i.imgur.com/mAcAAQF.png",
             "group": "Movies",
-            "url": "http://s7.merlive.am/Kinoujas/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Kinowood (1080p)",
-            "tvg_id": "Kinowood.ua@SD",
-            "logo": "https://i.imgur.com/PQcXNBI.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/446/index.m3u8",
+            "url": "https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -3484,7 +3372,7 @@
             "tvg_id": "Muzhskoekino.ru@SD",
             "logo": "https://i.imgur.com/8RN3tQC.png",
             "group": "Movies",
-            "url": "http://stream.mcquack.net/107/index.m3u8",
+            "url": "https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -3557,38 +3445,6 @@
             "logo": "https://i.imgur.com/HYgxPVQ.png",
             "group": "Movies",
             "url": "https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nashe HD (576p)",
-            "tvg_id": "Nashe.ru@HD",
-            "logo": "https://i.imgur.com/KO8dhi9.png",
-            "group": "Movies;Series",
-            "url": "http://stream.mcquack.net/217/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nashe Lubimoe Kino (576p)",
-            "tvg_id": "NasheLubimoeKino.ru@SD",
-            "logo": "https://i.imgur.com/iKPfM5K.png",
-            "group": "Movies",
-            "url": "http://s7.merlive.am/lubimoekino/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nashe Lubimoe Kino Ukraine (1080p)",
-            "tvg_id": "NasheLubimoeKinoUkraine.ua@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/%D0%9D%D0%B0%D1%88%D0%B5_%D0%A3%D0%BB%D1%8E%D0%B1%D0%BB%D0%B5%D0%BD%D0%B5_%D0%9A%D1%96%D0%BD%D0%BE.webp",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/456/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nashe muzhskoe HD (1080p)",
-            "tvg_id": "Nashemuzhskoe.ru@HD",
-            "logo": "https://i.imgur.com/QRWKpmb.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/362/index.m3u8",
             "headers": {}
         },
         {
@@ -3728,14 +3584,6 @@
             "headers": {}
         },
         {
-            "name": "Ostrosyuzhetnoye HD (1080p)",
-            "tvg_id": "Ostrosyuzhetnoye.ru@HD",
-            "logo": "https://i.imgur.com/NwQ7GBy.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/214/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "OuterSphere (1080p)",
             "tvg_id": "OuterSphere.us@SD",
             "logo": "https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png",
@@ -3757,6 +3605,14 @@
             "logo": "https://i.imgur.com/sj5h9bl.png",
             "group": "Movies",
             "url": "https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Paramount Network (Netherlands)",
+            "tvg_id": "ParamountNetwork.nl@SD",
+            "logo": "https://i.imgur.com/I0JJySN.png",
+            "group": "Movies;Series",
+            "url": "http://195.184.91.188:8080/play/14/index.m3u8",
             "headers": {}
         },
         {
@@ -4832,14 +4688,6 @@
             "headers": {}
         },
         {
-            "name": "Premialnoe HD (1080p)",
-            "tvg_id": "Premialnoe.ru@HD",
-            "logo": "https://i.imgur.com/ck4aLBP.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/421/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Primired (1080p) [Not 24/7]",
             "tvg_id": "Primired.ar@HD",
             "logo": "https://primired.vercel.app/imgs/primired-logo.png",
@@ -5020,7 +4868,7 @@
             "tvg_id": "RusskiyBestseller.ru@SD",
             "logo": "https://i.imgur.com/w0ZE9QJ.png",
             "group": "Movies",
-            "url": "http://stream.mcquack.net/208/index.m3u8",
+            "url": "http://31.148.48.15/Russkiy_Bestseller/index.m3u8",
             "headers": {}
         },
         {
@@ -5028,7 +4876,7 @@
             "tvg_id": "RusskiyDetektiv.ru@SD",
             "logo": "https://i.imgur.com/H3qhN8S.png",
             "group": "Movies",
-            "url": "http://stream.mcquack.net/204/index.m3u8",
+            "url": "http://31.148.48.15/Russkiy_Detektiv/index.m3u8",
             "headers": {}
         },
         {
@@ -5076,7 +4924,7 @@
             "tvg_id": "ServusTV.at@SD",
             "logo": "https://i.imgur.com/6W637Gn.png",
             "group": "Movies",
-            "url": "https://s6.hopslan.com/servuz1/index.m3u8",
+            "url": "https://wer.hopslan.com/servuz1/index.m3u8",
             "headers": {}
         },
         {
@@ -5093,22 +4941,6 @@
             "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540",
             "group": "Movies",
             "url": "https://cdn.pishow.tv/ott/live/337/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Shokiruyushchee HD (1080p)",
-            "tvg_id": "Shokiruyushchee.ru@HD",
-            "logo": "https://i.imgur.com/UG63hZ0.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/75/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Shot TV (576p)",
-            "tvg_id": "ShotTV.ru@SD",
-            "logo": "https://i.imgur.com/MLSG7tA.png",
-            "group": "Movies",
-            "url": "http://s7.merlive.am/SHOTTV/index.m3u8",
             "headers": {}
         },
         {
@@ -5352,14 +5184,6 @@
             "headers": {}
         },
         {
-            "name": "Star Channel (Slovenia)",
-            "tvg_id": "StarChannel.si@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
-            "group": "Movies",
-            "url": "http://92.36.202.5:10001/play/a01s",
-            "headers": {}
-        },
-        {
             "name": "Star Channel Latin America (1080p)",
             "tvg_id": "StarChannelLatinAmerica.us@Panregional",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",
@@ -5376,11 +5200,11 @@
             "headers": {}
         },
         {
-            "name": "Star Cinema (576p)",
+            "name": "Star Cinema",
             "tvg_id": "StarCinema.ru@SD",
             "logo": "https://i.imgur.com/5sis895.png",
             "group": "Movies",
-            "url": "http://s7.merlive.am/starsinema/index.m3u8",
+            "url": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
             "headers": {}
         },
         {
@@ -5400,19 +5224,11 @@
             "headers": {}
         },
         {
-            "name": "Star Movies (Portugal)",
+            "name": "Star Movies",
             "tvg_id": "StarMovies.pt@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Star_Movies_2023.svg/960px-Star_Movies_2023.svg.png",
             "group": "Movies",
             "url": "http://znty.dyndns.org:5010/hls/foxm.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Star Movies (Slovenia)",
-            "tvg_id": "StarMovies.si@SD",
-            "logo": "https://i.imgur.com/JcoAgDF.png",
-            "group": "Movies",
-            "url": "http://92.36.202.5:10001/play/a01o",
             "headers": {}
         },
         {
@@ -5720,22 +5536,6 @@
             "headers": {}
         },
         {
-            "name": "TV 21 International (576p)",
-            "tvg_id": "TV21International.ru@SD",
-            "logo": "https://ibb.co/BH6CZx3K",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/152/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "TV1000",
-            "tvg_id": "TV1000.bg@SD",
-            "logo": "https://i.imgur.com/GHNsctR.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/100/tracks-v1a1/mono.ts.m3u8?ads=1&filter.tracks=v1a1",
-            "headers": {}
-        },
-        {
             "name": "TV1000 Russian Kino Global",
             "tvg_id": "TV1000RussianKinoGlobal.ru@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png/1280px-TV1000_%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE_2014.png",
@@ -5948,7 +5748,7 @@
             "tvg_id": "vijuTV1000.ru@SD",
             "logo": "https://i.imgur.com/ZMsyjSr.png",
             "group": "Movies",
-            "url": "http://stream.mcquack.net/110/index.m3u8",
+            "url": "https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -5965,22 +5765,6 @@
             "logo": "https://i.imgur.com/Meak2y4.png",
             "group": "Movies",
             "url": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "viju+ Megahit HD (1080p)",
-            "tvg_id": "vijuPlusMegahit.ru@HD",
-            "logo": "https://i.imgur.com/oIQNddV.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/200/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "viju+ Premiere HD (1080p)",
-            "tvg_id": "vijuPlusPremiere.ru@HD",
-            "logo": "https://i.imgur.com/klRvhR5.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/202/index.m3u8",
             "headers": {}
         },
         {
@@ -6101,14 +5885,6 @@
             "logo": "https://i.imgur.com/FcaTUym.png",
             "group": "Movies",
             "url": "https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Yes Movies Action (1080p)",
-            "tvg_id": "YesMoviesAction.il@SD",
-            "logo": "https://i.imgur.com/Bgz7p5F.png",
-            "group": "Movies",
-            "url": "http://stream.mcquack.net/380/index.m3u8",
             "headers": {}
         },
         {

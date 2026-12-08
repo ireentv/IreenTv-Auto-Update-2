@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 920,
-    "last_update": "2026-12-08 10:09:49 AM",
+    "channels_amount": 901,
+    "last_update": "2026-12-08 10:26:21 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -29,14 +29,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png",
             "group": "Entertainment",
             "url": "http://176.118.197.101/2x2/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "4ever Theater (1080p)",
-            "tvg_id": "4everTheater.ua@SD",
-            "logo": "https://i.imgur.com/kfngtev.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/259/index.m3u8",
             "headers": {}
         },
         {
@@ -184,11 +176,19 @@
             "headers": {}
         },
         {
-            "name": ".black (576p)",
-            "tvg_id": "black.ru@SD",
-            "logo": "https://i.imgur.com/Q4A6ci4.png",
+            "name": "¡OPA! (720p)",
+            "tvg_id": "OPA.cr@SD",
+            "logo": "https://i.imgur.com/300c1ZH.png",
             "group": "Entertainment",
-            "url": "http://stream.mcquack.net/263/index.m3u8",
+            "url": "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "+MaisUm (720p)",
+            "tvg_id": "PlusMaisUm.br@HD",
+            "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+            "group": "Entertainment;General;Movies;Music",
+            "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
             "headers": {}
         },
         {
@@ -205,22 +205,6 @@
             "logo": "https://i.imgur.com/GET9Qut.png",
             "group": "Entertainment",
             "url": "http://178.134.1.158:8081/red/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "¡OPA! (720p)",
-            "tvg_id": "OPA.cr@SD",
-            "logo": "https://i.imgur.com/300c1ZH.png",
-            "group": "Entertainment",
-            "url": "https://5f1af61612fb5.streamlock.net/genteopa/videogenteopa_720p/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "+MaisUm (720p)",
-            "tvg_id": "PlusMaisUm.br@HD",
-            "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
-            "group": "Entertainment;General;Movies;Music",
-            "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
             "headers": {}
         },
         {
@@ -733,6 +717,14 @@
             "logo": "https://trinicricket.com/logo",
             "group": "Entertainment",
             "url": "https://trinicricket.com/hls/0/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "ATM Rozrywka (1080p)",
+            "tvg_id": "ATMRozrywka.pl@HD",
+            "logo": "https://i.ibb.co/gFHkLXfh/IMG-606df70d-9cf1-4a79-8e7c-a769b81af9ed.jpg",
+            "group": "Entertainment",
+            "url": "https://183.giatvcdn.com/giatvplayout7/giatv-211353/playlist.m3u8",
             "headers": {}
         },
         {
@@ -1784,6 +1776,14 @@
             "headers": {}
         },
         {
+            "name": "Dejate de Historias TV",
+            "tvg_id": "DejatedeHistoriasTV.es@SD",
+            "logo": "https://i.imgur.com/Vortgm7.png",
+            "group": "Entertainment",
+            "url": "https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Del Rey TV (1080p)",
             "tvg_id": "DelReyTV.py@SD",
             "logo": "https://i.imgur.com/Zjxvg9u.jpeg",
@@ -1896,14 +1896,6 @@
             "headers": {}
         },
         {
-            "name": "Discovery Channel (Russia) (1080p)",
-            "tvg_id": "DiscoveryChannel.ru@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/177/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Discovery Channel (United States) (1080p)",
             "tvg_id": "DiscoveryChannel.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
@@ -1957,14 +1949,6 @@
             "logo": "https://i.imgur.com/yNFmUkE.png",
             "group": "Entertainment",
             "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Diva SD (576i)",
-            "tvg_id": "Diva.ro@SD",
-            "logo": "https://i.imgur.com/bgBZgW0.png",
-            "group": "Entertainment",
-            "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/diva/usergenm48Qhxrnd.m3u8",
             "headers": {}
         },
         {
@@ -2397,14 +2381,6 @@
             "logo": "https://i.imgur.com/hSDN9YQ.png",
             "group": "Entertainment",
             "url": "http://92.114.85.87:8015/play/a00a/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Fox (Russia) (576p)",
-            "tvg_id": "Fox.ru@SD",
-            "logo": "https://i.imgur.com/nr1Y67Z.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/182/index.m3u8",
             "headers": {}
         },
         {
@@ -2880,14 +2856,6 @@
             "headers": {}
         },
         {
-            "name": "Hola! TV Latin America (1080p)",
-            "tvg_id": "HolaTVLatinAmerica.us@SD",
-            "logo": "https://i.imgur.com/i0Qexxd.png",
-            "group": "Entertainment",
-            "url": "http://15.204.246.24:8080/HOLATVHD/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "HollyWire (720p)",
             "tvg_id": "HollyWire.us@SD",
             "logo": "https://i.imgur.com/oVNjFoj.png",
@@ -2960,27 +2928,19 @@
             "headers": {}
         },
         {
+            "name": "Hunan Entertainment Channel",
+            "tvg_id": "HunanEntertainmentChannel.cn@SD",
+            "logo": "https://www.tvchinese.net/uploads/tv/hnyl.jpg",
+            "group": "Entertainment",
+            "url": "http://192.151.150.154/live/hnyl.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Hya TV (1080p)",
             "tvg_id": "HyaTV.eg@SD",
             "logo": "https://i.imgur.com/XjBIi0e.png",
             "group": "Entertainment",
             "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187",
-            "headers": {}
-        },
-        {
-            "name": "ICTV2 (1080p)",
-            "tvg_id": "ICTV2.ua@SD",
-            "logo": "https://i.imgur.com/J4zlRGv.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/368/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "ICTV (Ukraine) (1080p)",
-            "tvg_id": "ICTV.ua@SD",
-            "logo": "https://i.imgur.com/97W1NOW.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/158/index.m3u8",
             "headers": {}
         },
         {
@@ -3232,19 +3192,11 @@
             "headers": {}
         },
         {
-            "name": "K1 (1080p)",
-            "tvg_id": "K1.ua@SD",
-            "logo": "https://i.imgur.com/uuRGpEn.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/270/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "K2 (1080p)",
+            "name": "K2 (720p)",
             "tvg_id": "K2.ua@SD",
             "logo": "https://i.imgur.com/NMhydr5.png",
             "group": "Entertainment",
-            "url": "http://stream.mcquack.net/324/index.m3u8",
+            "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/k2-abr/playlist.m3u8",
             "headers": {}
         },
         {
@@ -3696,7 +3648,7 @@
             "headers": {}
         },
         {
-            "name": "M2 (Hungary) (1080p)",
+            "name": "M2 (1080p)",
             "tvg_id": "M2.hu@SD",
             "logo": "https://i.imgur.com/B0nYT0l.png",
             "group": "Entertainment",
@@ -3901,14 +3853,6 @@
             "logo": "https://i.imgur.com/unE2LGz.jpg",
             "group": "Entertainment",
             "url": "https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Mason TV (1080p)",
-            "tvg_id": "MasonTV.ua@SD",
-            "logo": "https://i.imgur.com/lySRePP.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/346/index.m3u8",
             "headers": {}
         },
         {
@@ -4744,14 +4688,6 @@
             "headers": {}
         },
         {
-            "name": "Novyi Channel (1080p)",
-            "tvg_id": "NovyiChannel.ua@SD",
-            "logo": "https://i.imgur.com/Dnfhdsm.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/157/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "NOW (720p)",
             "tvg_id": "NOW.tr@SD",
             "logo": "https://i.imgur.com/5EYjWK7.png",
@@ -4893,14 +4829,6 @@
             "logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/One_Paschima.png",
             "group": "Entertainment",
             "url": "https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "OTSE (1080p)",
-            "tvg_id": "OTSE.ua@SD",
-            "logo": "https://i.imgur.com/SeRNJIS.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/329/index.m3u8",
             "headers": {}
         },
         {
@@ -5061,14 +4989,6 @@
             "logo": "https://i.imgur.com/MsIx7Ax.png",
             "group": "Entertainment",
             "url": "https://3ab76e42.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1Blb3BsZUFyZUF3ZXNvbWVfSExT/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Peretz International (576p)",
-            "tvg_id": "PeretzInternational.ru@SD",
-            "logo": "https://i.imgur.com/Y84p1y6.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/121/index.m3u8",
             "headers": {}
         },
         {
@@ -5440,14 +5360,6 @@
             "headers": {}
         },
         {
-            "name": "Quiz TV (1080p)",
-            "tvg_id": "QuizTV.ua@SD",
-            "logo": "https://i.imgur.com/I0ZE0M4.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/397/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "r8Dio TV",
             "tvg_id": "r8DioTV.se@DK",
             "logo": "https://images.pluto.tv/channels/698ddf5a8c21a5f2d64c14a8/colorLogoPNG_1774610552478.png",
@@ -5549,22 +5461,6 @@
             "logo": "https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png",
             "group": "Entertainment;General",
             "url": "https://streaming.tvnepal.com:19360/raynewsdaily/480p.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "RAZ 1 (1080p)",
-            "tvg_id": "RAZ1.ua@SD",
-            "logo": "https://s2.vcdn.biz/static/f/7607683721/image.jpg/pt/c192x192x4",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/463/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "RAZ 2 (1080p)",
-            "tvg_id": "RAZ2.ua@SD",
-            "logo": "https://s7.vcdn.biz/static/f/7607698621/image.jpg/pt/c192x192x4",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/464/index.m3u8",
             "headers": {}
         },
         {
@@ -6136,14 +6032,6 @@
             "headers": {}
         },
         {
-            "name": "Subbota! HD (1080p)",
-            "tvg_id": "Subbota.ru@HD",
-            "logo": "https://i.imgur.com/nsk8PpB.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/269/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Subin TV (1080p)",
             "tvg_id": "SubinTV.in@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/subintvtamil.png",
@@ -6528,14 +6416,6 @@
             "headers": {}
         },
         {
-            "name": "TNT International (480p)",
-            "tvg_id": "TNTInternational.ru@Europe",
-            "logo": "https://i.imgur.com/l0RGbRI.png",
-            "group": "Entertainment",
-            "url": "http://91.228.35.249:8001/1:0:1:6a7:3138:13e:820000:0:0:0:",
-            "headers": {}
-        },
-        {
             "name": "TNT International SD (480p)",
             "tvg_id": "TNTInternational.ru@SD",
             "logo": "https://i.imgur.com/l0RGbRI.png",
@@ -6589,14 +6469,6 @@
             "logo": "https://gia.tv/streams/pptv/208343.jpg",
             "group": "Entertainment",
             "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "TV3 Life (1080p)",
-            "tvg_id": "TV3Life.lv@SD",
-            "logo": "https://i.imgur.com/Tm8hj45.png",
-            "group": "Entertainment;Lifestyle",
-            "url": "http://stream.mcquack.net/373/index.m3u8",
             "headers": {}
         },
         {
@@ -6773,14 +6645,6 @@
             "logo": "https://i.imgur.com/JLAvq8O.png",
             "group": "Entertainment",
             "url": "http://178.124.179.122:8080/TB-3/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "TV-3 HD (1080p)",
-            "tvg_id": "TV3.ru@HD",
-            "logo": "https://i.imgur.com/JLAvq8O.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/136/index.m3u8",
             "headers": {}
         },
         {
@@ -7056,14 +6920,6 @@
             "headers": {}
         },
         {
-            "name": "Voprosy i Otvety (576p)",
-            "tvg_id": "VoprosyiOtvety.ru@SD",
-            "logo": "https://i.imgur.com/yjETxk1.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/76/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Voz Di Bonaire TV (720p)",
             "tvg_id": "VozDiBonaireTV.bq@SD",
             "logo": "https://i.imgur.com/WOokQmj.png",
@@ -7192,14 +7048,6 @@
             "headers": {}
         },
         {
-            "name": "You TV",
-            "tvg_id": "YouTV.vn@SD",
-            "logo": "https://i.imgur.com/H8is0Qt.png",
-            "group": "Entertainment;Family",
-            "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31",
-            "headers": {}
-        },
-        {
             "name": "Young Hollywood (720p)",
             "tvg_id": "YoungHollywood.us@SD",
             "logo": "https://i.imgur.com/X27MGHd.png",
@@ -7221,6 +7069,14 @@
             "logo": "https://i.imgur.com/IXC8PXf.png",
             "group": "Entertainment",
             "url": "https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "YouTV",
+            "tvg_id": "YouTV.vn@SD",
+            "logo": "https://i.imgur.com/H8is0Qt.png",
+            "group": "Entertainment;Family",
+            "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31",
             "headers": {}
         },
         {
@@ -7349,14 +7205,6 @@
             "logo": "https://i.imgur.com/GewcpHv.png",
             "group": "Entertainment",
             "url": "https://tv1.mediacp.eu:3131/live/dilxbgxylive.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Zoom (Ukraine) (1080p)",
-            "tvg_id": "Zoom.ua@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5c/ZoomUA_%282025%29.png",
-            "group": "Entertainment",
-            "url": "http://stream.mcquack.net/327/index.m3u8",
             "headers": {}
         },
         {
