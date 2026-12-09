@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 739,
-    "last_update": "2026-12-09 08:23:41 AM",
+    "channels_amount": 740,
+    "last_update": "2026-12-09 10:13:56 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -588,7 +588,7 @@
             "tvg_id": "AXNBlack.us@Romania",
             "logo": "https://i.imgur.com/Peo1QiZ.png",
             "group": "Movies",
-            "url": "https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/axyblack/usergenrxi6s93hs2.m3u8",
+            "url": "http://92.83.151.161:8808/play/a053/index.m3u8",
             "headers": {}
         },
         {
@@ -624,11 +624,11 @@
             "headers": {}
         },
         {
-            "name": "AXN CEE Romania HD (576i)",
+            "name": "AXN CEE Romania HD (1080i)",
             "tvg_id": "AXNCEE.es@RomaniaHD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
             "group": "Movies",
-            "url": "https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/axy/usergend3h5jkc9rnd.m3u8",
+            "url": "http://92.83.151.161:8808/play/a049/index.m3u8",
             "headers": {}
         },
         {
@@ -4813,6 +4813,14 @@
             "logo": "https://images.pluto.tv/channels/65660223635c3c00086c2578/colorLogoPNG.png",
             "group": "Movies;Series",
             "url": "https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Riah TV (720p)",
+            "tvg_id": "RiahTV.us@HD",
+            "logo": "https://riahstudio.github.io/riah-tv/logo-512.png",
+            "group": "Classic;Comedy;Movies",
+            "url": "https://tv.riahstudio.com/live.m3u8",
             "headers": {}
         },
         {

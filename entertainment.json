@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 901,
-    "last_update": "2026-12-09 08:23:41 AM",
+    "channels_amount": 902,
+    "last_update": "2026-12-09 10:13:56 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -189,14 +189,6 @@
             "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
             "group": "Entertainment;General;Movies;Music",
             "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8",
-            "headers": {}
-        },
-        {
-            "name": ".red (576p)",
-            "tvg_id": "red.ru@SD",
-            "logo": "https://i.imgur.com/GET9Qut.png",
-            "group": "Entertainment",
-            "url": "http://5.188.159.128:8070/RED/index.m3u8",
             "headers": {}
         },
         {
@@ -1392,6 +1384,14 @@
             "headers": {}
         },
         {
+            "name": "Celeb TV UK (1080p)",
+            "tvg_id": "CelebTVUK.uk@HD",
+            "logo": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+            "group": "Entertainment;Music",
+            "url": "https://tv.phil.rocks/live/stream.m3u8",
+            "headers": {}
+        },
+        {
             "name": "CG Entertainment (720p)",
             "tvg_id": "CGEntertainment.it@SD",
             "logo": "https://i.imgur.com/XeWzy7e.png",
@@ -1949,6 +1949,14 @@
             "logo": "https://i.imgur.com/yNFmUkE.png",
             "group": "Entertainment",
             "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Diva (1080i)",
+            "tvg_id": "Diva.ro@HD",
+            "logo": "https://i.imgur.com/bgBZgW0.png",
+            "group": "Entertainment",
+            "url": "http://92.83.151.161:8808/play/a052/index.m3u8",
             "headers": {}
         },
         {
@@ -3848,6 +3856,14 @@
             "headers": {}
         },
         {
+            "name": "Mas Network Television (720p)",
+            "tvg_id": "MasNetworkTelevision.ve@SD",
+            "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+            "group": "Entertainment;Music",
+            "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Mas Talk (1080p)",
             "tvg_id": "MasTalk.ve@SD",
             "logo": "https://i.imgur.com/unE2LGz.jpg",
@@ -3989,14 +4005,6 @@
             "logo": "https://i.imgur.com/wAw2XJJ.png",
             "group": "Entertainment",
             "url": "https://edge.enhdtv.com/8220/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Mel Radio TV (360p)",
-            "tvg_id": "MelRadioTV.ec@SD",
-            "logo": "https://i.imgur.com/uu8Clh2.png",
-            "group": "Entertainment",
-            "url": "https://eu1.servers10.com:8081/8334/index.m3u8",
             "headers": {}
         },
         {

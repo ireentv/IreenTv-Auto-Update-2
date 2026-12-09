@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 242,
-    "last_update": "2026-12-09 08:23:41 AM",
+    "channels_amount": 243,
+    "last_update": "2026-12-09 10:13:56 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1045,6 +1045,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary",
             "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "National Geographic (Romania) HD (1080i)",
+            "tvg_id": "NationalGeographic.ro@HD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+            "group": "Documentary",
+            "url": "http://92.83.151.161:8808/play/a042/index.m3u8",
             "headers": {}
         },
         {

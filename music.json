@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 778,
-    "last_update": "2026-12-09 08:23:41 AM",
+    "channels_amount": 782,
+    "last_update": "2026-12-09 10:13:56 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -660,7 +660,7 @@
             "tvg_id": "BRIDGEClassic.ru@SD",
             "logo": "https://i.imgur.com/JJTQq81.png",
             "group": "Classic;Music",
-            "url": "http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8",
+            "url": "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -684,7 +684,7 @@
             "tvg_id": "BRIDGEHits.ru@SD",
             "logo": "https://i.imgur.com/sIW9oR4.png",
             "group": "Music",
-            "url": "http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8",
+            "url": "http://31.148.48.15/Bridge_TV_Dance/index.m3u8",
             "headers": {}
         },
         {
@@ -821,6 +821,14 @@
             "logo": "https://i.imgur.com/hutdRfk.png",
             "group": "General;Lifestyle;Music;News",
             "url": "https://eu1.servers10.com:8081/ceacom/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Celeb TV UK (1080p)",
+            "tvg_id": "CelebTVUK.uk@HD",
+            "logo": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+            "group": "Entertainment;Music",
+            "url": "https://tv.phil.rocks/live/stream.m3u8",
             "headers": {}
         },
         {
@@ -1264,6 +1272,14 @@
             "headers": {}
         },
         {
+            "name": "Ecua Stereo Radio TV (720p)",
+            "tvg_id": "EcuaStereoRadioTV.ec@SD",
+            "logo": "https://i.imgur.com/tnFZY5O.png",
+            "group": "Music",
+            "url": "https://video.misistemareseller.com:3027/live/ecuastereotvlive.m3u8",
+            "headers": {}
+        },
+        {
             "name": "EcuaMundo Radio TV (720p) [Not 24/7]",
             "tvg_id": "EcuaMundoRadioTV.ec@SD",
             "logo": "https://i.imgur.com/EMe5oWn.jpg",
@@ -1277,14 +1293,6 @@
             "logo": "https://www.9090.fm/images/logo.png",
             "group": "Music",
             "url": "https://9090video.mobtada.com/hls/stream.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "El Sol Network TV (1080p)",
-            "tvg_id": "ElSolNetworkTV.ec@SD",
-            "logo": "https://i.imgur.com/TIH3zlP.png",
-            "group": "Music",
-            "url": "https://tv.wracanal10.com:3025/live/elsoltvlive.m3u8",
             "headers": {}
         },
         {
@@ -2501,6 +2509,14 @@
             "logo": "https://i.imgur.com/TJ4gWQM.png",
             "group": "Music",
             "url": "https://vivo.solumedia.com:19360/masfm/masfm.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Mas Network Television (720p)",
+            "tvg_id": "MasNetworkTelevision.ve@SD",
+            "logo": "https://i.ytimg.com/vi/5-UGW5zoc48/hqdefault.jpg",
+            "group": "Entertainment;Music",
+            "url": "https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8",
             "headers": {}
         },
         {
@@ -4024,6 +4040,14 @@
             "headers": {}
         },
         {
+            "name": "Radio Online EC (720p)",
+            "tvg_id": "RadioOnlineEC.ec@SD",
+            "logo": "https://i.imgur.com/mZUtvkW.png",
+            "group": "Music",
+            "url": "https://video.compuwebecuador.com:3672/live/onlineeclive.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Radio Piter Pan TV (720p) [Not 24/7]",
             "tvg_id": "RadioPiterPanTV.it@SD",
             "logo": "https://i.imgur.com/hbqVWV4.png",
@@ -4053,6 +4077,14 @@
             "logo": "https://i.imgur.com/L9KCdTX.png",
             "group": "Music",
             "url": "https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Radio Rocafuerte TV (1080p)",
+            "tvg_id": "RadioRocafuerteTV.ec@SD",
+            "logo": "https://i.imgur.com/GPoIN7H.png",
+            "group": "Music",
+            "url": "https://online.hechosecuador.com:5443/WebRTCApp/streams/Rocafuerte.m3u8",
             "headers": {}
         },
         {
