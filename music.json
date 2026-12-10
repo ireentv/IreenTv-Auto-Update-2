@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 782,
-    "last_update": "2026-12-10 12:40:56 PM",
+    "channels_amount": 777,
+    "last_update": "2026-12-11 05:53:53 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -493,14 +493,6 @@
             "logo": "https://i.imgur.com/lW3WIBD.png",
             "group": "Kids;Music",
             "url": "http://178.134.1.158:8081/babytime/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Balcan Music TV (1080i)",
-            "tvg_id": "BalcanMusicTV.ro@HD",
-            "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d4/Balcan_Music_TV.svg/revision/latest?cb=20220815201215",
-            "group": "Music",
-            "url": "https://rundle.tv/proxy5.php?src=https://arwen1.panaka001.cfd/balkmus/usergenko4x0g.m3u8",
             "headers": {}
         },
         {
@@ -1572,15 +1564,7 @@
             "tvg_id": "FONMusic.ru@SD",
             "logo": "https://i.imgur.com/tXABQDE.png",
             "group": "Music",
-            "url": "https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "FTV (Uzbekistan) (576p)",
-            "tvg_id": "FTV.uz@SD",
-            "logo": "https://i.imgur.com/7lpISyN.jpg",
-            "group": "Music",
-            "url": "https://stream8.cinerama.uz/1018/playlist.m3u8",
+            "url": "http://185.121.1.163:8083/THTMusic/index.m3u8",
             "headers": {}
         },
         {
@@ -2796,7 +2780,7 @@
             "tvg_id": "MolahitsTV.es@SD",
             "logo": "https://i.imgur.com/FYcLtqT.png",
             "group": "Music",
-            "url": "http://ventdelnord.tv:8080/mola/directe.m3u8",
+            "url": "https://ventdelnord.tv:8080/mola/directe.m3u8",
             "headers": {}
         },
         {
@@ -3064,19 +3048,11 @@
             "headers": {}
         },
         {
-            "name": "Muz TV Uzbekistan (1080p)",
-            "tvg_id": "MuzTVUzbekistan.uz@SD",
-            "logo": "https://s8.vcdn.biz/static/f/6010782281/image.jpg",
-            "group": "Music",
-            "url": "https://stream8.cinerama.uz/1063/tracks-v1a1/mono.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Muz-TV (1080p)",
+            "name": "Muz-TV (576p)",
             "tvg_id": "MuzTV.ru@SD",
             "logo": "https://i.imgur.com/BtqrHmz.png",
             "group": "Music",
-            "url": "https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8",
+            "url": "http://31.148.5.241/kanal_20/index.m3u8",
             "headers": {}
         },
         {
@@ -3120,11 +3096,11 @@
             "headers": {}
         },
         {
-            "name": "Muzyka Pervogo (1080p)",
+            "name": "Muzyka Pervogo (576p)",
             "tvg_id": "MuzykaPervogo.ru@SD",
             "logo": "https://i.imgur.com/U0vKj3P.png",
             "group": "Music",
-            "url": "https://stream8.cinerama.uz/1201/tracks-v1a1/mono.m3u8",
+            "url": "http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8",
             "headers": {}
         },
         {
@@ -3360,14 +3336,6 @@
             "headers": {}
         },
         {
-            "name": "Onda 15 TV (224p)",
-            "tvg_id": "Onda15TV.es@SD",
-            "logo": "https://i.imgur.com/mUrZz9O.png",
-            "group": "Music;News",
-            "url": "https://cloudvideo.servers10.com:8081/8034/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Onda Valencia TV (720p)",
             "tvg_id": "OndaValenciaTV.es@SD",
             "logo": "https://i.imgur.com/6HxLUQd.png",
@@ -3541,14 +3509,6 @@
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png",
             "group": "Music",
             "url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Pequeradio (720p) [Not 24/7]",
-            "tvg_id": "Pequeradio.es@SD",
-            "logo": "https://i.imgur.com/BNqZwxS.png",
-            "group": "Music",
-            "url": "https://canadaremar2.todostreaming.es/live/peque-pequetv.m3u8",
             "headers": {}
         },
         {
@@ -4565,6 +4525,14 @@
             "logo": "https://i.imgur.com/3IhYd7G.jpg",
             "group": "Music",
             "url": "https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Salsa Latina FM (720p)",
+            "tvg_id": "SalsaLatinaFM.co@SD",
+            "logo": "https://i.imgur.com/uDJPCju.png",
+            "group": "Music",
+            "url": "https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8",
             "headers": {}
         },
         {
@@ -6229,14 +6197,6 @@
             "logo": "https://i.imgur.com/8wbTnNW.png",
             "group": "Music",
             "url": "https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Zo'r TV (576p)",
-            "tvg_id": "ZorTV.uz@SD",
-            "logo": "https://i.imgur.com/NuzyhVM.png",
-            "group": "Entertainment;Music",
-            "url": "https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8",
             "headers": {}
         },
         {
