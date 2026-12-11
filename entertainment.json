@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 892,
-    "last_update": "2026-12-11 05:53:53 AM",
+    "channels_amount": 893,
+    "last_update": "2026-12-11 08:29:44 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1189,14 +1189,6 @@
             "logo": "https://i.imgur.com/bq29sfG.png",
             "group": "Entertainment",
             "url": "https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true",
-            "headers": {}
-        },
-        {
-            "name": "Canal 14 Codazzi (720p) [Not 24/7]",
-            "tvg_id": "Canal14Codazzi.co@SD",
-            "logo": "https://i.imgur.com/wNSUMhJ.png",
-            "group": "Entertainment",
-            "url": "https://eu1.servers10.com:8081/8056/index.m3u8",
             "headers": {}
         },
         {
@@ -2456,6 +2448,14 @@
             "headers": {}
         },
         {
+            "name": "FXX (1080p)",
+            "tvg_id": "FXX.us@East",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
+            "group": "Entertainment",
+            "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0",
+            "headers": {}
+        },
+        {
             "name": "GalaxiATeVe (360p)",
             "tvg_id": "GalaxiATeVe.do@SD",
             "logo": "https://grupomediosdelnorte.com/iptv/galaxia.png",
@@ -3424,14 +3424,6 @@
             "headers": {}
         },
         {
-            "name": "La Une (1080p)",
-            "tvg_id": "LaUne.be@SD",
-            "logo": "https://i.imgur.com/jMwZp7z.png",
-            "group": "Entertainment",
-            "url": "http://41.205.93.154/LA-UNE/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "LAMIL35 TV (720p)",
             "tvg_id": "LAMIL35TV.ar@SD",
             "logo": "https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg",
@@ -3645,6 +3637,14 @@
             "logo": "https://i.imgur.com/7GVp3fW.png",
             "group": "Entertainment",
             "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "M6 International",
+            "tvg_id": "M6International.fr@SD",
+            "logo": "https://i.imgur.com/67KIo8a.png",
+            "group": "Entertainment",
+            "url": "https://allinonereborn2.online/xc/index.php?id=356133",
             "headers": {}
         },
         {
@@ -3949,6 +3949,14 @@
             "logo": "https://i.imgur.com/wAw2XJJ.png",
             "group": "Entertainment",
             "url": "https://edge.enhdtv.com/8220/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Mel Radio TV (720p)",
+            "tvg_id": "MelRadioTV.ec@SD",
+            "logo": "https://i.imgur.com/uu8Clh2.png",
+            "group": "Entertainment",
+            "url": "https://mediacp.zonaradio.net/hls/meltv/meltv.m3u8",
             "headers": {}
         },
         {
@@ -5664,6 +5672,14 @@
             "headers": {}
         },
         {
+            "name": "SciFi",
+            "tvg_id": "SciFi.fr@HD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
+            "group": "Entertainment",
+            "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Shabakeh 7",
             "tvg_id": "Shabakeh7.us@SD",
             "logo": "https://i.imgur.com/oHmh5Jb.png",
@@ -6669,14 +6685,6 @@
             "logo": "https://i.imgur.com/KDZvt0Q.png",
             "group": "Entertainment",
             "url": "https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?e=2066519758&s=9cPc1rCGu6M932eqrifRhQ&scheme=https",
-            "headers": {}
-        },
-        {
-            "name": "Ultra Casanare TV (1080p) [Not 24/7]",
-            "tvg_id": "UltraCasanareTV.co@SD",
-            "logo": "https://i.imgur.com/1voWgLI.png",
-            "group": "Entertainment",
-            "url": "https://eu1.servers10.com:8081/8072/index.m3u8",
             "headers": {}
         },
         {

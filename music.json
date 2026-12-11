@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 777,
-    "last_update": "2026-12-11 05:53:53 AM",
+    "channels_amount": 780,
+    "last_update": "2026-12-11 08:29:44 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1272,19 +1272,19 @@
             "headers": {}
         },
         {
-            "name": "EcuaMundo Radio TV (720p) [Not 24/7]",
-            "tvg_id": "EcuaMundoRadioTV.ec@SD",
-            "logo": "https://i.imgur.com/EMe5oWn.jpg",
-            "group": "Music",
-            "url": "https://pacific.direcnode.com:3353/live/ecuamundotvlive.m3u8",
-            "headers": {}
-        },
-        {
             "name": "El Radio 9090 FM (480p)",
             "tvg_id": "ElRadio9090FM.eg@SD",
             "logo": "https://www.9090.fm/images/logo.png",
             "group": "Music",
             "url": "https://9090video.mobtada.com/hls/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "El Sol Network TV",
+            "tvg_id": "ElSolNetworkTV.ec@SD",
+            "logo": "https://i.imgur.com/TIH3zlP.png",
+            "group": "Music",
+            "url": "https://streamtv.wnetwork.app/elsolnetworktv.m3u8",
             "headers": {}
         },
         {
@@ -1440,14 +1440,6 @@
             "headers": {}
         },
         {
-            "name": "Fiesta TV",
-            "tvg_id": "FiestaTV.co@SD",
-            "logo": "https://i.imgur.com/42wImV2.png",
-            "group": "Music",
-            "url": "https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Finest TV (288p) [Not 24/7]",
             "tvg_id": "FinestTV.de@SD",
             "logo": "https://i.imgur.com/1uoP10V.png",
@@ -1600,7 +1592,7 @@
             "headers": {}
         },
         {
-            "name": "Galaxy TV (720p) [Not 24/7]",
+            "name": "Galaxy TV (Uganda) (720p) [Not 24/7]",
             "tvg_id": "GalaxyTV.ug@SD",
             "logo": "https://i.imgur.com/P5OABe5.png",
             "group": "Music",
@@ -2184,14 +2176,6 @@
             "headers": {}
         },
         {
-            "name": "La Hermandad Salsera (1080p) [Not 24/7]",
-            "tvg_id": "LaHermandadSalsera.co@SD",
-            "logo": "https://i.imgur.com/7Wlt6bc.png",
-            "group": "Music",
-            "url": "https://streamlov.alsolnet.com/hermandadsalsera/live/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "La Kalle (1080p)",
             "tvg_id": "LaKalle.co@SD",
             "logo": "https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",
@@ -2629,6 +2613,30 @@
             "logo": "https://i.imgur.com/J8omcNz.png",
             "group": "Music",
             "url": "https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Memorias del Corazon (1080p)",
+            "tvg_id": "MemoriasdelCorazon.co@SD",
+            "logo": "https://i.imgur.com/sVLDzzM.png",
+            "group": "Music",
+            "url": "http://190.60.41.52:25000/play/a051/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Memorias TV Classic (1080p)",
+            "tvg_id": "MemoriasTVClassic.co@SD",
+            "logo": "https://i.imgur.com/tLTQLnv.png",
+            "group": "Music",
+            "url": "http://190.60.41.52:25000/play/a050/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Memorias TV Tropical (1080p)",
+            "tvg_id": "MemoriasTVTropical.co@SD",
+            "logo": "https://i.imgur.com/Y9GFDcV.png",
+            "group": "Music",
+            "url": "http://190.60.41.52:25000/play/a055/index.m3u8",
             "headers": {}
         },
         {
@@ -3720,6 +3728,14 @@
             "headers": {}
         },
         {
+            "name": "Punto Rojo Radio (1080p)",
+            "tvg_id": "PuntoRojoRadio.ec@SD",
+            "logo": "https://i.imgur.com/x98pulH.png",
+            "group": "Music",
+            "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Q-Music (1080p)",
             "tvg_id": "QMusic.be@SD",
             "logo": "https://i.imgur.com/VX5e9Xt.png",
@@ -3781,6 +3797,14 @@
             "logo": "https://i.imgur.com/u8OhwI1.png",
             "group": "Music",
             "url": "https://live.creacast.com/radio21/smil:radio21.smil/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Radio Alegria 98.5 FM",
+            "tvg_id": "RadioAlegria985FM.ec@SD",
+            "logo": "https://i.imgur.com/N00aS3x.png",
+            "group": "Music",
+            "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
             "headers": {}
         },
         {
@@ -3981,14 +4005,6 @@
             "logo": "https://i.imgur.com/ZFHWst4.png",
             "group": "Music",
             "url": "https://radiolive.trm.md:8001/hls_rmm/muzical.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Radio Monumental TV (720p) [Not 24/7]",
-            "tvg_id": "RadioMonumentalTV.ec@SD",
-            "logo": "https://i.imgur.com/a97MaV2.png",
-            "group": "Music",
-            "url": "https://cloud37.ecuatel.com/monumentaltv/live/manifest.m3u8",
             "headers": {}
         },
         {
@@ -4221,6 +4237,14 @@
             "logo": "https://i.imgur.com/3AXjotA.jpg",
             "group": "Music",
             "url": "http://158.172.217.18:8000/play/a01k/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Radionica (720p)",
+            "tvg_id": "Radionica.co@SD",
+            "logo": "https://i.imgur.com/fMThEZ2.png",
+            "group": "Music",
+            "url": "https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8",
             "headers": {}
         },
         {

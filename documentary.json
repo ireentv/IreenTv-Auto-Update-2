@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 237,
-    "last_update": "2026-12-11 05:53:53 AM",
+    "channels_amount": 238,
+    "last_update": "2026-12-11 08:29:44 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -701,6 +701,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/960px-History_%282021%29.svg.png",
             "group": "Documentary",
             "url": "http://dtv.vol.net.ua/History_HD/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Horizons Wild (1080p)",
+            "tvg_id": "HorizonsWild.us@SD",
+            "logo": "https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png",
+            "group": "Documentary",
+            "url": "http://190.60.41.52:25000/play/a05m/index.m3u8",
             "headers": {}
         },
         {
