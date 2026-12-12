@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 780,
-    "last_update": "2026-12-12 01:31:41 PM",
+    "channels_amount": 775,
+    "last_update": "2026-12-13 05:53:20 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -760,14 +760,6 @@
             "headers": {}
         },
         {
-            "name": "Cadena Elite (720p) [Not 24/7]",
-            "tvg_id": "CadenaElite.es@SD",
-            "logo": "https://i.imgur.com/3yeGDTP.png",
-            "group": "Music",
-            "url": "https://cloudvideo.servers10.com:8081/8004/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "California Music Channel (1080p)",
             "tvg_id": "CaliforniaMusicChannel.us@SD",
             "logo": "https://i.imgur.com/FyNot5W.png",
@@ -818,7 +810,7 @@
         {
             "name": "Celeb TV UK (1080p)",
             "tvg_id": "CelebTVUK.uk@HD",
-            "logo": "https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png",
+            "logo": "https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png",
             "group": "Entertainment;Music",
             "url": "https://tv.phil.rocks/live/stream.m3u8",
             "headers": {}
@@ -1477,14 +1469,6 @@
             "logo": "https://i.imgur.com/54CO2u9.png",
             "group": "Music",
             "url": "https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "FM Mundo (1080p)",
-            "tvg_id": "FMMundo.ec@SD",
-            "logo": "https://i.imgur.com/1nNnYQO.png",
-            "group": "Music",
-            "url": "https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8",
             "headers": {}
         },
         {
@@ -2173,14 +2157,6 @@
             "logo": "https://i.imgur.com/90luGab.png",
             "group": "Music",
             "url": "https://oracle.streaminghd.cl/8126/8126/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "La Kalle (1080p)",
-            "tvg_id": "LaKalle.co@SD",
-            "logo": "https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",
-            "group": "Music",
-            "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8",
             "headers": {}
         },
         {
@@ -3728,14 +3704,6 @@
             "headers": {}
         },
         {
-            "name": "Punto Rojo Radio (1080p)",
-            "tvg_id": "PuntoRojoRadio.ec@SD",
-            "logo": "https://i.imgur.com/x98pulH.png",
-            "group": "Music",
-            "url": "https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Q-Music (1080p)",
             "tvg_id": "QMusic.be@SD",
             "logo": "https://i.imgur.com/VX5e9Xt.png",
@@ -3805,14 +3773,6 @@
             "logo": "https://i.imgur.com/N00aS3x.png",
             "group": "Music",
             "url": "https://video.compuwebecuador.com:3844/stream/play.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Radio Bonita 106.7 (720p)",
-            "tvg_id": "RadioBonita1067.ec@SD",
-            "logo": "https://i.imgur.com/IvZtqyz.png",
-            "group": "Music",
-            "url": "https://cloudvideo.servers10.com:8081/8154/index.m3u8",
             "headers": {}
         },
         {
@@ -3925,14 +3885,6 @@
             "logo": "https://cdn.m3u.cl/logo/1313_Radio_Edelweiss.png",
             "group": "Music",
             "url": "https://stmv5.voxtvhd.com.br/edelweisstv/edelweisstv/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Radio Fantastica 98.9 FM (1080p)",
-            "tvg_id": "RadioFantastica989FM.ec@SD",
-            "logo": "https://i.imgur.com/mpcIbrH.jpg",
-            "group": "Music",
-            "url": "http://190.107.232.9:8082/livestream/stream.m3u8",
             "headers": {}
         },
         {
@@ -5245,6 +5197,14 @@
             "logo": "https://static.wikia.nocookie.net/logopedia/images/f/f4/TikTok_Radio.svg",
             "group": "Music",
             "url": "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992529",
+            "headers": {}
+        },
+        {
+            "name": "Tito TV (720p)",
+            "tvg_id": "TitoTV.es@HD",
+            "logo": "https://tvomix.com/Logos/Titotv.png",
+            "group": "Music",
+            "url": "https://cloud.tvomix.com/TITOTV/index.m3u8",
             "headers": {}
         },
         {

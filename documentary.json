@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 238,
-    "last_update": "2026-12-12 01:31:41 PM",
+    "last_update": "2026-12-13 05:53:20 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1152,19 +1152,19 @@
             "headers": {}
         },
         {
-            "name": "NatureTime (1080p)",
-            "tvg_id": "NatureTime.ca@SD",
-            "logo": "https://i.imgur.com/72JmyjM.png",
-            "group": "Documentary",
-            "url": "https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "NatureTime AU (1080p)",
             "tvg_id": "NatureTime.ca@AU",
             "logo": "https://i.imgur.com/72JmyjM.png",
             "group": "Documentary",
             "url": "https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "NatureTime BR (720p)",
+            "tvg_id": "NatureTime.ca@BR",
+            "logo": "https://i.imgur.com/72JmyjM.png",
+            "group": "Documentary",
+            "url": "https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8",
             "headers": {}
         },
         {
