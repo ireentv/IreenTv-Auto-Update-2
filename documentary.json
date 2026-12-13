@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 238,
-    "last_update": "2026-12-13 05:53:20 AM",
+    "channels_amount": 235,
+    "last_update": "2026-12-13 06:45:19 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -85,14 +85,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary",
             "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Animal Planet Latin America (1080p)",
-            "tvg_id": "AnimalPlanetLatinAmerica.us@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-            "group": "Documentary",
-            "url": "http://190.128.214.97:64333/play/a01n/index.m3u8",
             "headers": {}
         },
         {
@@ -984,14 +976,6 @@
             "headers": {}
         },
         {
-            "name": "National Geographic (Denmark)",
-            "tvg_id": "NationalGeographic.dk@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-            "group": "Documentary",
-            "url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150",
-            "headers": {}
-        },
-        {
             "name": "National Geographic (Finland) (720p) [Geo-blocked]",
             "tvg_id": "NationalGeographic.fi@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
@@ -1797,14 +1781,6 @@
             "logo": "https://i.imgur.com/DyT5pKB.png",
             "group": "Documentary",
             "url": "http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Viasat Explore (Hungary)",
-            "tvg_id": "ViasatExplore.hu@SD",
-            "logo": "https://i.imgur.com/DyT5pKB.png",
-            "group": "Documentary",
-            "url": "http://205.237.104.26:8080/stream/345/index.m3u8",
             "headers": {}
         },
         {

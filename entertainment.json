@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 892,
-    "last_update": "2026-12-13 05:53:20 AM",
+    "channels_amount": 897,
+    "last_update": "2026-12-13 06:45:19 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -157,6 +157,14 @@
             "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHiYfIB01K44LIBG81aEGAmDuIWw8MA0f2w&s",
             "group": "Entertainment",
             "url": "https://30a-tv.com/feeds/masters/30atv.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "60 Days In by A&E (1080p)",
+            "tvg_id": "60DaysInbyAE.us@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
+            "group": "Entertainment",
+            "url": "https://jmp2.uk/stvp-USBD42000073E",
             "headers": {}
         },
         {
@@ -1696,6 +1704,14 @@
             "headers": {}
         },
         {
+            "name": "Daily Drama Channel",
+            "tvg_id": "DailyDramaChannel.il@SD",
+            "logo": "https://i.imgur.com/KwiMqHN.png",
+            "group": "Entertainment",
+            "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Dangal 2 (720p)",
             "tvg_id": "Dangal2.in@SD",
             "logo": "https://i.imgur.com/BEr1r7L.png",
@@ -2229,6 +2245,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/ETV%2B_logo.png",
             "group": "Entertainment",
             "url": "https://sb.err.ee/live/etvpluss.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "EuroStar (1080p)",
+            "tvg_id": "EuroStar.tr@SD",
+            "logo": "https://i.imgur.com/kb165Ot.png",
+            "group": "Entertainment",
+            "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
             "headers": {}
         },
         {
@@ -3632,14 +3656,6 @@
             "headers": {}
         },
         {
-            "name": "M6 International",
-            "tvg_id": "M6International.fr@SD",
-            "logo": "https://i.imgur.com/67KIo8a.png",
-            "group": "Entertainment",
-            "url": "https://allinonereborn2.online/xc/index.php?id=356133",
-            "headers": {}
-        },
-        {
             "name": "M Entertainment Channel (720p)",
             "tvg_id": "MEntertainmentChannel.mm@SD",
             "logo": "https://i.imgur.com/6PcdTZ2.png",
@@ -4024,11 +4040,11 @@
             "headers": {}
         },
         {
-            "name": "MiTV (1080p)",
+            "name": "MiTV (720p)",
             "tvg_id": "MiTV.py@SD",
             "logo": "https://i.imgur.com/sgrEt9z.png",
             "group": "Entertainment",
-            "url": "http://190.128.214.97:64333/play/a02w/index.m3u8",
+            "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
             "headers": {}
         },
         {
@@ -4776,6 +4792,14 @@
             "headers": {}
         },
         {
+            "name": "One TV (Algeria) (1080p)",
+            "tvg_id": "OneTV.dz@SD",
+            "logo": "https://i.imgur.com/wluVKm3.png",
+            "group": "Entertainment",
+            "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "OTV (Estonia)",
             "tvg_id": "OTV.ee@SD",
             "logo": "https://web02.antik.sk/assets/img/channels/5c4e6aadc3255df82fedf3221570cdb5.svg",
@@ -5304,6 +5328,14 @@
             "headers": {}
         },
         {
+            "name": "Quantum (1080p)",
+            "tvg_id": "Quantum.sv@HD",
+            "logo": "https://www.image2url.com/r2/default/images/1796944600461-bd62768e-ac39-4056-8227-c399aafa916d.png",
+            "group": "Animation;Entertainment;General;Series",
+            "url": "https://cdn.kift.live/live/quantumtvla/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "r8Dio TV",
             "tvg_id": "r8DioTV.se@DK",
             "logo": "https://images.pluto.tv/channels/698ddf5a8c21a5f2d64c14a8/colorLogoPNG_1774610552478.png",
@@ -5325,6 +5357,14 @@
             "logo": "https://i.imgur.com/cdpbkSo.png",
             "group": "Entertainment;Music",
             "url": "https://eu1.servers10.com:8081/8116/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Radio La Nueva 97.7 FM Tulcan (1080p)",
+            "tvg_id": "RadioLaNueva977FMTulcan.ec@SD",
+            "logo": "https://i.imgur.com/19FN4Lp.png",
+            "group": "Entertainment",
+            "url": "https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8",
             "headers": {}
         },
         {
