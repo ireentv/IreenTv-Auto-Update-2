@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 740,
-    "last_update": "2026-12-14 10:16:39 AM",
+    "channels_amount": 744,
+    "last_update": "2026-12-15 04:10:44 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -725,6 +725,38 @@
             "logo": "https://images.pluto.tv/channels/69d7ebff029c431826bd328e/colorLogoPNG_1776982986391.png",
             "group": "Movies;Series",
             "url": "https://jmp2.uk/plu-69d7ebff029c431826bd328e.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "beIN Movies 1 Premiere (720p)",
+            "tvg_id": "beINMovies1Premiere.qa@SD",
+            "logo": "https://i.imgur.com/SmAq8yM.png",
+            "group": "Movies",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "beIN Movies 2 Action (720p)",
+            "tvg_id": "beINMovies2Action.qa@SD",
+            "logo": "https://i.imgur.com/jMGd93V.png",
+            "group": "Movies",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "beIN Movies 3 Drama (720p)",
+            "tvg_id": "beINMovies3Drama.qa@SD",
+            "logo": "https://i.imgur.com/STmIWSa.png",
+            "group": "Movies",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "beIN Movies 4 Family (720p)",
+            "tvg_id": "beINMovies4Family.qa@SD",
+            "logo": "https://i.imgur.com/CjFA3mj.png",
+            "group": "Movies",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8",
             "headers": {}
         },
         {

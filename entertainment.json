@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 897,
-    "last_update": "2026-12-14 10:16:39 AM",
+    "channels_amount": 899,
+    "last_update": "2026-12-15 04:10:44 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -3488,6 +3488,14 @@
             "headers": {}
         },
         {
+            "name": "LibelulaChile TV (720p)",
+            "tvg_id": "LibelulaChileTV.cl@HD",
+            "logo": "https://libelulachile.cl/logoTV.png",
+            "group": "Entertainment;Music",
+            "url": "https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Lietuvos Rytas TV (1080p)",
             "tvg_id": "LietuvosRytasTV.lt@SD",
             "logo": "https://i.imgur.com/5wpxVI0.png",
@@ -3925,6 +3933,14 @@
             "logo": "https://i.imgur.com/4FXiyjn.png",
             "group": "Entertainment",
             "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "MBC+ Variety (1080p)",
+            "tvg_id": "MBCPlusVariety.ae@SD",
+            "logo": "https://i.imgur.com/SfA0YaR.png",
+            "group": "Entertainment",
+            "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
             "headers": {}
         },
         {

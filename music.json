@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 781,
-    "last_update": "2026-12-14 10:16:39 AM",
+    "channels_amount": 782,
+    "last_update": "2026-12-15 04:10:44 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -2253,6 +2253,14 @@
             "logo": "https://i.imgur.com/Pt4F9Xz.png",
             "group": "Music",
             "url": "https://stmvideo2.livecastv.com/lax953/lax953/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "LibelulaChile TV (720p)",
+            "tvg_id": "LibelulaChileTV.cl@HD",
+            "logo": "https://libelulachile.cl/logoTV.png",
+            "group": "Entertainment;Music",
+            "url": "https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8",
             "headers": {}
         },
         {
