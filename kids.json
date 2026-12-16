@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 453,
-    "last_update": "2026-12-15 10:34:44 PM",
+    "channels_amount": 455,
+    "last_update": "2026-12-16 01:55:57 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -656,11 +656,11 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Network Latin America Brazil",
+            "name": "Cartoon Network Latin America Brazil (720p)",
             "tvg_id": "CartoonNetworkLatinAmerica.us@Brazil",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
-            "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8",
+            "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
             "headers": {}
         },
         {
@@ -757,6 +757,22 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
             "group": "Animation;Kids",
             "url": "http://45.173.12.70:8000/play/a0hh",
+            "headers": {}
+        },
+        {
+            "name": "Cartoonito Latin America Brazil (720p)",
+            "tvg_id": "CartoonitoLatinAmerica.us@Brazil",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+            "group": "Animation;Kids",
+            "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Cartoonito MENA (720p)",
+            "tvg_id": "CartoonitoMENA.uk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+            "group": "Animation;Kids",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -944,11 +960,11 @@
             "headers": {}
         },
         {
-            "name": "Discovery Kids Latin America Brazil (720p) [Geo-blocked]",
+            "name": "Discovery Kids Latin America Brazil (720p)",
             "tvg_id": "DiscoveryKidsLatinAmerica.us@Brazil",
             "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
             "group": "Kids",
-            "url": "http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8",
+            "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
             "headers": {}
         },
         {
@@ -1037,14 +1053,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
             "group": "Kids",
             "url": "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Disney Channel (United States) (720p)",
-            "tvg_id": "DisneyChannel.us@East",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
-            "group": "Kids",
-            "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
             "headers": {}
         },
         {
@@ -1200,7 +1208,7 @@
             "headers": {}
         },
         {
-            "name": "Disney XD (United States) (1080p)",
+            "name": "Disney XD (United States) (720p)",
             "tvg_id": "DisneyXD.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
             "group": "Kids",
@@ -3072,11 +3080,11 @@
             "headers": {}
         },
         {
-            "name": "Smurf TV (480p)",
+            "name": "Smurf TV (1080p)",
             "tvg_id": "SmurfTV.us@SD",
             "logo": "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg",
             "group": "Kids",
-            "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065",
+            "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8",
             "headers": {}
         },
         {
@@ -3541,6 +3549,14 @@
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
             "group": "Entertainment;Kids",
             "url": "https://fta.ektv.in/live/688/master.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Upin & Ipin Channel (360p)",
+            "tvg_id": "UpinIpinChannel.my@HD",
+            "logo": "https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800",
+            "group": "Kids",
+            "url": "https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8",
             "headers": {}
         },
         {

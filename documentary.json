@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 235,
-    "last_update": "2026-12-15 10:34:44 PM",
+    "channels_amount": 240,
+    "last_update": "2026-12-16 01:55:57 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -157,6 +157,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
             "group": "Documentary",
             "url": "http://88.212.7.14/live/bbce_hun/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "BBC Earth Middle East (720p)",
+            "tvg_id": "BBCEarth.uk@MiddleEast",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+            "group": "Documentary",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -752,6 +760,14 @@
             "headers": {}
         },
         {
+            "name": "Investigation Discovery (Brazil) (720p)",
+            "tvg_id": "InvestigationDiscovery.br@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+            "group": "Documentary",
+            "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Investigation Discovery (France)",
             "tvg_id": "InvestigationDiscovery.fr@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
@@ -781,6 +797,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
             "group": "Documentary",
             "url": "http://212.5.144.156:8080/id/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Investigation Discovery Europe (720p)",
+            "tvg_id": "InvestigationDiscoveryEurope.us@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
+            "group": "Documentary",
+            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
             "headers": {}
         },
         {
@@ -1056,6 +1080,14 @@
             "headers": {}
         },
         {
+            "name": "National Geographic Middle East (540p)",
+            "tvg_id": "NationalGeographicMiddleEast.uk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+            "group": "Documentary",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "National Geographic Wild (Bulgaria)",
             "tvg_id": "NationalGeographicWild.bg@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
@@ -1133,6 +1165,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
             "group": "Documentary",
             "url": "http://dtv.vol.net.ua/Nat-Geo-Wild_HD/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "National Geographic Wild Middle East (720p)",
+            "tvg_id": "NationalGeographicWildMiddleEast.uk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+            "group": "Documentary",
+            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
             "headers": {}
         },
         {

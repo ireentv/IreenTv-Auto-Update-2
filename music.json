@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 782,
-    "last_update": "2026-12-15 10:34:44 PM",
+    "channels_amount": 784,
+    "last_update": "2026-12-16 01:55:57 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1792,6 +1792,14 @@
             "headers": {}
         },
         {
+            "name": "Hype Radio TV (1080p)",
+            "tvg_id": "HypeRadioTV.cw@SD",
+            "logo": "https://i.imgur.com/yYAW34T.png",
+            "group": "Music",
+            "url": "https://stream.hyperadio.nl/tv/master.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Hype Visual Radio (1080p)",
             "tvg_id": "HypeVisualRadio.nl@SD",
             "logo": "https://cdn.onlineradiobox.com/img/fblogo/1/97371.v21.png",
@@ -3517,6 +3525,14 @@
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png",
             "group": "Music",
             "url": "https://cdn.pishow.tv/ott/live/1383/master.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Pequeradio (1080p)",
+            "tvg_id": "Pequeradio.es@SD",
+            "logo": "https://i.imgur.com/BNqZwxS.png",
+            "group": "Music",
+            "url": "https://vps-9f1e2662.vps.ovh.net/hls/antenitatv.m3u8",
             "headers": {}
         },
         {
