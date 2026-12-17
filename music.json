@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 784,
-    "last_update": "2026-12-17 06:48:58 AM",
+    "channels_amount": 782,
+    "last_update": "2026-12-17 12:59:16 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1592,30 +1592,6 @@
             "headers": {}
         },
         {
-            "name": "GEM 24B",
-            "tvg_id": "GEM24B.tr@SD",
-            "logo": "https://i.imgur.com/8LgdPst.png",
-            "group": "Music",
-            "url": "https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202",
-            "headers": {}
-        },
-        {
-            "name": "GEM Mifa",
-            "tvg_id": "GEMMifa.tr@SD",
-            "logo": "https://i.imgur.com/qlI7o7V.png",
-            "group": "Music",
-            "url": "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202",
-            "headers": {}
-        },
-        {
-            "name": "GEM Mifa +",
-            "tvg_id": "GEMMifaPlus.tr@SD",
-            "logo": "https://i.imgur.com/8FIAqR5.png",
-            "group": "Music",
-            "url": "https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202",
-            "headers": {}
-        },
-        {
             "name": "Genial TV (720p)",
             "tvg_id": "GenialTV.cl@SD",
             "logo": "https://i.imgur.com/uBC8e96.png",
@@ -2108,7 +2084,7 @@
             "tvg_id": "KralPopTV.tr@SD",
             "logo": "https://i.imgur.com/ch365lh.png",
             "group": "Music",
-            "url": "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8",
+            "url": "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web",
             "headers": {}
         },
         {
@@ -3973,6 +3949,14 @@
             "logo": "https://i.imgur.com/chPfoOs.png",
             "group": "Music",
             "url": "https://www.idealfm104-7.com/hls/0/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Radio Italia TV (576p)",
+            "tvg_id": "RadioItaliaTV.it@SD",
+            "logo": "https://i.imgur.com/XqNhQp6.png",
+            "group": "Music",
+            "url": "https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8",
             "headers": {}
         },
         {

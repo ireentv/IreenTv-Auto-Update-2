@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 244,
-    "last_update": "2026-12-17 06:48:58 AM",
+    "channels_amount": 241,
+    "last_update": "2026-12-17 12:59:16 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -85,6 +85,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary",
             "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Animal Planet (United Kingdom) (720p)",
+            "tvg_id": "AnimalPlanet.uk@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+            "group": "Documentary",
+            "url": "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8",
             "headers": {}
         },
         {
@@ -536,27 +544,11 @@
             "headers": {}
         },
         {
-            "name": "GEM Nature",
-            "tvg_id": "GEMNature.tr@SD",
-            "logo": "https://i.imgur.com/ENvOMDQ.png",
-            "group": "Documentary",
-            "url": "https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202",
-            "headers": {}
-        },
-        {
             "name": "Get.factual (720p)",
             "tvg_id": "Getfactual.us@UK",
             "logo": "https://i.imgur.com/4oVcjLd.png",
             "group": "Documentary",
             "url": "https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "GZT (1080p)",
-            "tvg_id": "GZT.tr@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png",
-            "group": "Documentary;Series",
-            "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
             "headers": {}
         },
         {
@@ -1165,14 +1157,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
             "group": "Documentary",
             "url": "http://178.76.68.60:7442/50/mpegts",
-            "headers": {}
-        },
-        {
-            "name": "National Geographic Wild (Turkiye) (1080p) [Geo-blocked]",
-            "tvg_id": "NationalGeographicWild.tr@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-            "group": "Documentary",
-            "url": "https://saran-live.ercdn.net/natgeowild/index.m3u8",
             "headers": {}
         },
         {
@@ -1877,14 +1861,6 @@
             "logo": "https://i.imgur.com/wRP9XA7.png",
             "group": "Documentary",
             "url": "http://193.33.39.108:9007/play/a00p",
-            "headers": {}
-        },
-        {
-            "name": "Viasat History (Turkiye) (720p)",
-            "tvg_id": "ViasatHistory.tr@SD",
-            "logo": "https://i.imgur.com/wRP9XA7.png",
-            "group": "Documentary",
-            "url": "https://nord.ayakkabiparti.lol/viasathistory/index.m3u8",
             "headers": {}
         },
         {
