@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 906,
-    "last_update": "2026-12-18 05:27:52 AM",
+    "channels_amount": 911,
+    "last_update": "2026-12-18 10:47:28 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -96,14 +96,6 @@
             "headers": {}
         },
         {
-            "name": "13E (720p)",
-            "tvg_id": "13E.cl@SD",
-            "logo": "https://i.imgur.com/utI1tJV.png",
-            "group": "Entertainment",
-            "url": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
-            "headers": {}
-        },
-        {
             "name": "13eme Rue (1080p)",
             "tvg_id": "13emeRue.fr@SD",
             "logo": "https://i.imgur.com/k0DCMTL.png",
@@ -128,11 +120,11 @@
             "headers": {}
         },
         {
-            "name": "20 [Geo-blocked]",
+            "name": "20 (1080p) [Geo-blocked]",
             "tvg_id": "20.it@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/20_Mediaset_2018.svg/960px-20_Mediaset_2018.svg.png",
             "group": "Entertainment",
-            "url": "https://live3-mediaset-it.akamaized.net/Content/hls_h0_clr_vos/live/channel(lb)/index.m3u8",
+            "url": "https://live02-seg.msf.cdn.mediaset.net/live/ch-lb/lb-clr.isml/index.m3u8",
             "headers": {}
         },
         {
@@ -416,6 +408,14 @@
             "headers": {}
         },
         {
+            "name": "Alrai TV (1080p)",
+            "tvg_id": "AlraiTV.kw@SD",
+            "logo": "https://i.imgur.com/ZohZFuq.png",
+            "group": "Entertainment",
+            "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Alright! TV (1080p)",
             "tvg_id": "AlrightTV.in@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/alrght.png",
@@ -552,19 +552,19 @@
             "headers": {}
         },
         {
-            "name": "Antena 21 (480p)",
+            "name": "Antena 21 (720p)",
             "tvg_id": "Antena21.do@SD",
             "logo": "https://i.imgur.com/QE0XWLh.png",
             "group": "Entertainment",
-            "url": "https://alba-do-antena7-c21.stream.mediatiquestream.com/index.m3u8",
+            "url": "https://cdn4.wind.do/streams/antena21/antena21_master.m3u8",
             "headers": {}
         },
         {
-            "name": "Antena 21 HD (720p) [Not 24/7]",
+            "name": "Antena 21 HD (1080p)",
             "tvg_id": "Antena21.do@HD",
             "logo": "https://i.imgur.com/QE0XWLh.png",
             "group": "Entertainment",
-            "url": "https://hls.tvabierta.net/hls/021.m3u8",
+            "url": "https://ddycmnicl95kp.cloudfront.net/live/g0j7tkd8z6ih/master.m3u8",
             "headers": {}
         },
         {
@@ -1120,6 +1120,14 @@
             "headers": {}
         },
         {
+            "name": "Bravo (720p)",
+            "tvg_id": "Bravo.us@East",
+            "logo": "https://i.imgur.com/JmTIRLF.png",
+            "group": "Entertainment;Lifestyle",
+            "url": "http://41.205.93.154/BRAVO/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "BTV (Uganda) (480p)",
             "tvg_id": "BTV.ug@SD",
             "logo": "https://i.imgur.com/rcHZ1al.png",
@@ -1552,14 +1560,6 @@
             "headers": {}
         },
         {
-            "name": "Claro Vision TV (720p)",
-            "tvg_id": "ClaroVisionTV.do@SD",
-            "logo": "https://i.imgur.com/MpTgJMJ.png",
-            "group": "Entertainment",
-            "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8",
-            "headers": {}
-        },
-        {
             "name": "COCO TV (1080p) [Not 24/7]",
             "tvg_id": "COCOTV.do@SD",
             "logo": "https://i.imgur.com/CnAc7jU.png",
@@ -1925,6 +1925,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
             "group": "Entertainment",
             "url": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262",
+            "headers": {}
+        },
+        {
+            "name": "Discovery Family Middle East (720p)",
+            "tvg_id": "DiscoveryFamilyMiddleEast.us@SD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057",
+            "group": "Entertainment",
+            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8",
             "headers": {}
         },
         {
@@ -2413,6 +2421,22 @@
             "logo": "https://i.imgur.com/KbmXdjm.png",
             "group": "Entertainment",
             "url": "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "FreeTV Comedy 2",
+            "tvg_id": "FreeTVComedy2.il@SD",
+            "logo": "https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp",
+            "group": "Entertainment",
+            "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "FreeTV Comedy",
+            "tvg_id": "FreeTVComedy.il@SD",
+            "logo": "https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp",
+            "group": "Entertainment",
+            "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8",
             "headers": {}
         },
         {
@@ -2944,11 +2968,11 @@
             "headers": {}
         },
         {
-            "name": "Hya TV (1080p)",
+            "name": "Hya TV (576p)",
             "tvg_id": "HyaTV.eg@SD",
             "logo": "https://i.imgur.com/XjBIi0e.png",
             "group": "Entertainment",
-            "url": "https://freem3u.xyz/api/live/play.m3u8?vid=187",
+            "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8",
             "headers": {}
         },
         {
@@ -3029,6 +3053,14 @@
             "logo": "https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg",
             "group": "Entertainment",
             "url": "https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "ION Mystery (1080p)",
+            "tvg_id": "IONMystery.us@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/960px-ION_Mystery_logo.svg.png",
+            "group": "Entertainment",
+            "url": "https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSU9OTXlzdGVyeV9ITFM/playlist.m3u8",
             "headers": {}
         },
         {
@@ -4085,6 +4117,14 @@
             "logo": "https://i.imgur.com/sgrEt9z.png",
             "group": "Entertainment",
             "url": "https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "MIXIA TV (720p)",
+            "tvg_id": "MIXIATV.es@HD",
+            "logo": "https://www.mixiatv.com/_cdn/brand/mixiatv-app-icon-1024.png",
+            "group": "Entertainment;General",
+            "url": "https://51-170-59-73.sslip.io/tv/mixiatv.m3u8",
             "headers": {}
         },
         {
@@ -6416,11 +6456,11 @@
             "headers": {}
         },
         {
-            "name": "TL+ Santa Ana (720p) [Not 24/7]",
+            "name": "TL+ Santa Ana (1080p) [Not 24/7]",
             "tvg_id": "TLPlusSantaAna.sv@HD",
             "logo": "https://www.image2url.com/r2/default/images/1795924796022-1a18d099-da37-471c-b2ab-0f6da5e1a222.png",
             "group": "Animation;Entertainment;Family;General;Series",
-            "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8",
+            "url": "https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8",
             "headers": {}
         },
         {

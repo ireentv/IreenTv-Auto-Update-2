@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 782,
-    "last_update": "2026-12-18 05:27:52 AM",
+    "channels_amount": 781,
+    "last_update": "2026-12-18 10:47:28 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -2192,14 +2192,6 @@
             "headers": {}
         },
         {
-            "name": "La Voz del Tropico (480p) [Geo-blocked]",
-            "tvg_id": "LaVozdelTropico.do@SD",
-            "logo": "https://i.imgur.com/DKDFpHt.png",
-            "group": "Music",
-            "url": "https://ss2.tvrdomi.com:1936/lavozdeltropico/lavozdeltropico/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "La-X (720p)",
             "tvg_id": "LaX.pr@SD",
             "logo": "https://i.imgur.com/i2GnQTq.png",
@@ -2765,14 +2757,6 @@
             "logo": "https://i.imgur.com/FYcLtqT.png",
             "group": "Music",
             "url": "https://ventdelnord.tv:8080/mola/directe.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Montones TV (720p) [Not 24/7]",
-            "tvg_id": "MontonesTV.do@HD",
-            "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
-            "group": "Music",
-            "url": "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8",
             "headers": {}
         },
         {
@@ -3376,7 +3360,7 @@
             "headers": {}
         },
         {
-            "name": "Optiradio FM (480i) [Not 24/7]",
+            "name": "Optiradio FM SD (480i) [Not 24/7]",
             "tvg_id": "OptiradioFM.ve@SD",
             "logo": "https://optiradiofm.oplustv.com/optiradio%20fm%20logo%20mas%20grande%20.png",
             "group": "Music",
@@ -4981,6 +4965,14 @@
             "logo": "https://i.imgur.com/dU1KC3f.png",
             "group": "Music",
             "url": "https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Stingray Stargaze (1080p)",
+            "tvg_id": "StingrayStargaze.ca@HD",
+            "logo": "https://www.stingray.com/wp-content/uploads/2026/01/stargaze_logo_200x98.png",
+            "group": "Music",
+            "url": "https://aka-live1050.delivery.roku.com/e315a33c-9101-4e32-b6ee-34fdc2988e17/t2-origin/out/v1/live.m3u8",
             "headers": {}
         },
         {

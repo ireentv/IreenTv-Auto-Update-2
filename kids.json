@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 460,
-    "last_update": "2026-12-18 05:27:52 AM",
+    "last_update": "2026-12-18 10:47:28 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -104,14 +104,6 @@
             "headers": {}
         },
         {
-            "name": "ADO TV (720p)",
-            "tvg_id": "ADOTV.bj@SD",
-            "logo": "https://i.imgur.com/pxFamLr.png",
-            "group": "Kids;Sports",
-            "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Afarin Baxcha (1080p)",
             "tvg_id": "AfarinBaxcha.iq@SD",
             "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png",
@@ -157,6 +149,14 @@
             "logo": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png",
             "group": "Kids",
             "url": "https://live.antenna-tv.com/detskoe/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Arutz HaKochavim",
+            "tvg_id": "ArutzHaKochavim.il@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png",
+            "group": "Kids",
+            "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8",
             "headers": {}
         },
         {
@@ -316,7 +316,7 @@
             "tvg_id": "BeninTVJunior.bj@SD",
             "logo": "https://i.imgur.com/bWxjtuJ.png",
             "group": "Kids",
-            "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
+            "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
             "headers": {}
         },
         {
@@ -456,11 +456,11 @@
             "headers": {}
         },
         {
-            "name": "BRTV Kaku Childrens Channel",
+            "name": "BRTV Kaku Childrens Channel (1080p)",
             "tvg_id": "BRTVKakuChildrensChannel.cn@SD",
             "logo": "https://i.imgur.com/t8X4wPZ.png",
             "group": "Kids",
-            "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
+            "url": "http://221.120.140.115:8000/play/a01f",
             "headers": {}
         },
         {
@@ -872,11 +872,11 @@
             "headers": {}
         },
         {
-            "name": "Chinola TV (480p)",
+            "name": "Chinola TV (1080p) [Not 24/7]",
             "tvg_id": "ChinolaTV.do@SD",
             "logo": "https://i.imgur.com/ybud4dI.png",
             "group": "Kids",
-            "url": "https://tv.wracanal10.com:3300/live/chinolatvlive.m3u8",
+            "url": "https://streamtv.wnetwork.app/chinolatv.m3u8",
             "headers": {}
         },
         {
@@ -1100,7 +1100,7 @@
             "tvg_id": "DisneyChannelLatinAmerica.ar@Panregional",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
             "group": "Animation;Kids",
-            "url": "http://15.204.246.24:8080/DisneyHD/index.m3u8",
+            "url": "http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8",
             "headers": {}
         },
         {
@@ -1132,7 +1132,7 @@
             "tvg_id": "DisneyChannelLatinAmerica.ar@PanregionalHD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
             "group": "Animation;Kids",
-            "url": "http://45.134.141.161:2200/ARG/Disney_Channel/index.m3u8",
+            "url": "http://138.59.227.20:8000/play/a06w/index.m3u8",
             "headers": {}
         },
         {
@@ -1418,7 +1418,7 @@
         {
             "name": "FunBox (1080p)",
             "tvg_id": "FunBox.cl@SD",
-            "logo": "https://i.imgur.com/9MXM6jD.png",
+            "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfA8c7azvObSS8VcFnd-xuHh3mcXezXPqgz5R0BFtxuZhYQ8Kovg5DMsY&s=10",
             "group": "Kids",
             "url": "http://186.148.196.100:8000/play/a00d",
             "headers": {}
