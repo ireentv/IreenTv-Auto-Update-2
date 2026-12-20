@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 240,
-    "last_update": "2026-12-20 06:44:15 AM",
+    "channels_amount": 244,
+    "last_update": "2026-12-20 11:59:04 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -184,14 +184,6 @@
             "headers": {}
         },
         {
-            "name": "BBC Earth Turkiye",
-            "tvg_id": "BBCEarth.uk@Turkiye",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
-            "group": "Documentary",
-            "url": "https://nord.ayakkabiparti.lol/bbc/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "BBC Earth US (1080p)",
             "tvg_id": "BBCEarth.uk@US",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
@@ -237,6 +229,14 @@
             "logo": "https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info",
             "group": "Documentary;News",
             "url": "https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Canal+ Docs (720p)",
+            "tvg_id": "CanalPlusDocs.fr@SD",
+            "logo": "https://i.imgur.com/WFXhE8f.png",
+            "group": "Documentary",
+            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -616,11 +616,11 @@
             "headers": {}
         },
         {
-            "name": "History (Poland) (576i)",
-            "tvg_id": "History.pl@SD",
+            "name": "History (Mexico) (720p)",
+            "tvg_id": "History.mx@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
             "group": "Documentary",
-            "url": "http://92.114.85.87:8015/play/a00c/index.m3u8",
+            "url": "https://streaming.onnethn.com/HISTORY_HD/playlist.m3u8",
             "headers": {}
         },
         {
@@ -856,6 +856,46 @@
             "headers": {}
         },
         {
+            "name": "Love Nature (720p)",
+            "tvg_id": "LoveNature.ca@SD",
+            "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+            "group": "Documentary",
+            "url": "https://jmp2.uk/plu-66df8a29b25d2b0008fc5fe0.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Love Nature 4K (2160p) [Geo-blocked]",
+            "tvg_id": "LoveNature.ca@4K",
+            "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+            "group": "Documentary",
+            "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Love Nature 4K Czechia",
+            "tvg_id": "LoveNature.ca@4KCzechia",
+            "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+            "group": "Documentary",
+            "url": "http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Love Nature Czechia",
+            "tvg_id": "LoveNature.ca@Czechia",
+            "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+            "group": "Documentary",
+            "url": "http://88.212.15.50/live/test_lovenature/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Love Nature HD (1080p)",
+            "tvg_id": "LoveNature.ca@HD",
+            "logo": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png",
+            "group": "Documentary",
+            "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Love Pets (1080p)",
             "tvg_id": "LovePets.ca@US",
             "logo": "https://lovepetstv.com/wp-content/uploads/2022/12/LovePets_Logo_SecondaryColor.png",
@@ -1016,14 +1056,6 @@
             "headers": {}
         },
         {
-            "name": "National Geographic (Poland) (576i)",
-            "tvg_id": "NationalGeographic.pl@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-            "group": "Documentary",
-            "url": "http://92.114.85.87:8006/play/a00a/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "National Geographic (Romania) (576i)",
             "tvg_id": "NationalGeographic.ro@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
@@ -1045,6 +1077,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary",
             "url": "http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "National Geographic (Sweden) (1080p)",
+            "tvg_id": "NationalGeographic.se@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+            "group": "Documentary",
+            "url": "http://edge02.cdn.omxx.net/live/se/se/nat_geo/nat_geo/index.m3u8",
             "headers": {}
         },
         {
@@ -1093,14 +1133,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
             "group": "Documentary",
             "url": "http://88.212.7.14/live/ngw_hun/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "National Geographic Wild (Poland) (576i)",
-            "tvg_id": "NationalGeographicWild.pl@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-            "group": "Documentary",
-            "url": "http://92.114.85.87:8010/play/a005/index.m3u8",
             "headers": {}
         },
         {
@@ -1245,6 +1277,14 @@
             "logo": "",
             "group": "Documentary",
             "url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Planete+ Canada",
+            "tvg_id": "PlanetePlusCanada.ca@SD",
+            "logo": "https://i.imgur.com/xmwKS1g.png",
+            "group": "Documentary",
+            "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
             "headers": {}
         },
         {
@@ -1592,27 +1632,11 @@
             "headers": {}
         },
         {
-            "name": "Polsat Viasat Explore",
-            "tvg_id": "PolsatViasatExplore.pl@SD",
-            "logo": "https://i.imgur.com/gDlqO9h.png",
-            "group": "Documentary",
-            "url": "http://92.114.85.87:8014/play/a00g/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Polsat Viasat History (1080p)",
             "tvg_id": "PolsatViasatHistory.pl@SD",
             "logo": "https://i.imgur.com/X16UGUf.png",
             "group": "Documentary",
             "url": "http://185.227.34.179:8080/polsat-viasat-history-hd/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Polsat Viasat Nature",
-            "tvg_id": "PolsatViasatNature.pl@SD",
-            "logo": "https://i.imgur.com/TUcM0oS.png",
-            "group": "Documentary",
-            "url": "http://92.114.85.87:8016/play/a004/index.m3u8",
             "headers": {}
         },
         {
@@ -1781,6 +1805,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/TRT_Belgesel_logo_%282019-%29.svg/960px-TRT_Belgesel_logo_%282019-%29.svg.png",
             "group": "Documentary",
             "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "TV4 Fakta (1080p)",
+            "tvg_id": "TV4Fakta.se@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ef/TV4_Fakta_Logo_2023.svg",
+            "group": "Documentary",
+            "url": "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_fakta/index.m3u8",
             "headers": {}
         },
         {
