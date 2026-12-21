@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 921,
-    "last_update": "2026-12-21 07:01:45 AM",
+    "channels_amount": 933,
+    "last_update": "2026-12-21 02:38:28 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -448,6 +448,14 @@
             "headers": {}
         },
         {
+            "name": "AMC Break (540p)",
+            "tvg_id": "AMCBreak.es@SD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
+            "group": "Entertainment",
+            "url": "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "AMC en Espanol (1080p)",
             "tvg_id": "AMCenEspanol.us@SD",
             "logo": "https://i.imgur.com/L1h6W5Q.png",
@@ -784,7 +792,7 @@
             "headers": {}
         },
         {
-            "name": "AXN White (United States) CzechRepublic",
+            "name": "AXN White (United States) Czech Republic",
             "tvg_id": "AXNWhite.us@CzechRepublic",
             "logo": "https://i.imgur.com/47IKxmt.png",
             "group": "Entertainment",
@@ -949,6 +957,14 @@
             "logo": "https://images.pluto.tv/channels/6310cbee5a8ad300070fdb7c/colorLogoPNG.png",
             "group": "Entertainment",
             "url": "https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "BET (United States) (720p)",
+            "tvg_id": "BET.us@East",
+            "logo": "https://i.imgur.com/copIbc9.png",
+            "group": "Entertainment",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -1117,6 +1133,14 @@
             "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
             "group": "Animation;Entertainment",
             "url": "https://hls.botflix.tv/tv/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Bounce (720p)",
+            "tvg_id": "Bounce.us@SD",
+            "logo": "https://m.media-amazon.com/images/I/718bHckb8eL.png",
+            "group": "Entertainment",
+            "url": "http://23.237.104.106:8080/USA_BOUNCE/index.m3u8",
             "headers": {}
         },
         {
@@ -2528,6 +2552,14 @@
             "headers": {}
         },
         {
+            "name": "FX (United States) (720p)",
+            "tvg_id": "FX.us@East",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+            "group": "Entertainment",
+            "url": "http://23.237.104.27:8080/USA_FX/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "FX Latin America (1080p)",
             "tvg_id": "FXLatinAmerica.us@Panregional",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
@@ -2544,11 +2576,11 @@
             "headers": {}
         },
         {
-            "name": "FXX (1080p)",
+            "name": "FXX (720p)",
             "tvg_id": "FXX.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
             "group": "Entertainment",
-            "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0",
+            "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8",
             "headers": {}
         },
         {
@@ -3496,6 +3528,14 @@
             "headers": {}
         },
         {
+            "name": "La Sexta (1080p)",
+            "tvg_id": "LaSexta.es@SD",
+            "logo": "https://i.imgur.com/aKV5voq.png",
+            "group": "Entertainment",
+            "url": "http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "La Tele (1080p)",
             "tvg_id": "LaTele.pe@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/LaTele_Per%C3%BA_2018_Logo.png/960px-LaTele_Per%C3%BA_2018_Logo.png",
@@ -3960,6 +4000,14 @@
             "headers": {}
         },
         {
+            "name": "MBC Action (1080p)",
+            "tvg_id": "MBCAction.ae@SD",
+            "logo": "https://i.imgur.com/OWZAghw.png",
+            "group": "Entertainment",
+            "url": "http://185.9.2.18/chid_378/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "MBC America (1080p)",
             "tvg_id": "MBCAmerica.us@SD",
             "logo": "https://i.imgur.com/RRc23ra.png",
@@ -4269,6 +4317,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
             "group": "Entertainment",
             "url": "http://23.237.104.106:8080/USA_MTV/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "MTV Ava (720p)",
+            "tvg_id": "MTVAva.fi@HD",
+            "logo": "https://i.imgur.com/WxNCiAk.png",
+            "group": "Entertainment",
+            "url": "https://live-fi.tvkaista.net/ava/live.m3u8",
             "headers": {}
         },
         {
@@ -4629,6 +4685,14 @@
             "logo": "https://i.imgur.com/bS5JtYX.jpeg",
             "group": "Entertainment",
             "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Neox (720p)",
+            "tvg_id": "Neox.es@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png",
+            "group": "Entertainment",
+            "url": "http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -6112,6 +6176,14 @@
             "headers": {}
         },
         {
+            "name": "STAR RADIO SHOW TV (1080p)",
+            "tvg_id": "STARRADIOSHOWTV.us@HD",
+            "logo": "https://cbox.im/i/kE0Bz.png",
+            "group": "Entertainment;Music",
+            "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Star Vijay UK (396p)",
             "tvg_id": "StarVijay.in@UK",
             "logo": "https://i.imgur.com/dZtJHAe.png",
@@ -6304,6 +6376,14 @@
             "headers": {}
         },
         {
+            "name": "Tele Maroc (1080p)",
+            "tvg_id": "TeleMaroc.ma@SD",
+            "logo": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
+            "group": "Culture;Entertainment;News",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "TeleMas (720p) [Not 24/7]",
             "tvg_id": "TeleMas.cr@SD",
             "logo": "https://i.imgur.com/5Rc8mA5.png",
@@ -6461,6 +6541,22 @@
             "logo": "https://i.imgur.com/LuE8Wl4.png",
             "group": "Entertainment",
             "url": "https://jmp2.uk/plu-64c220e15dc1660008a79c96.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "TheGrio TV (720p)",
+            "tvg_id": "TheGrioTV.us@SD",
+            "logo": "https://i.imgur.com/8nqbi9b.png",
+            "group": "Entertainment",
+            "url": "https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "TheGrio TV FAST (1080p)",
+            "tvg_id": "TheGrioTV.us@FAST",
+            "logo": "https://i.imgur.com/8nqbi9b.png",
+            "group": "Entertainment",
+            "url": "https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8",
             "headers": {}
         },
         {

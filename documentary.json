@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 244,
-    "last_update": "2026-12-21 07:01:45 AM",
+    "channels_amount": 246,
+    "last_update": "2026-12-21 02:38:28 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -64,11 +64,11 @@
             "headers": {}
         },
         {
-            "name": "American Heroes Channel (720p)",
+            "name": "American Heroes Channel (1080p)",
             "tvg_id": "AmericanHeroesChannel.us@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
             "group": "Documentary",
-            "url": "http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -728,6 +728,14 @@
             "headers": {}
         },
         {
+            "name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
+            "tvg_id": "IndiaTVAapKiAdalat.in@HD",
+            "logo": "https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA",
+            "group": "Documentary;News",
+            "url": "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Ink Master",
             "tvg_id": "InkMaster.us@SD",
             "logo": "https://images.pluto.tv/channels/655f2d713944b60008bc7e90/colorLogoPNG.png",
@@ -1264,6 +1272,14 @@
             "headers": {}
         },
         {
+            "name": "Oxygen True Crime (720p)",
+            "tvg_id": "OxygenTrueCrime.us@East",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png",
+            "group": "Documentary",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Persiana Docs",
             "tvg_id": "PersianaDocs.fr@HD",
             "logo": "",
@@ -1644,7 +1660,7 @@
             "tvg_id": "Reelz.us@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png",
             "group": "Documentary",
-            "url": "https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8",
             "headers": {}
         },
         {

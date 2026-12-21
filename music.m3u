@@ -4,8 +4,8 @@
 # Developer       : MD ANAMUL HOQUE
 # Telegram Channel: https://t.me/ireentv
 # Website         : https://anamul.pages.dev
-# Total Channels  : 773
-# Last Updated    : 2026-12-21 07:01:45 AM
+# Total Channels  : 775
+# Last Updated    : 2026-12-21 02:38:28 PM
 # =====================================================
 
 #EXTINF:-1 tvg-name="IreenTV Promo" tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla" ,IreenTV Promo
@@ -345,7 +345,7 @@ http://46.149.222.219:18002/eskatvextrahd
 #EXTINF:-1 tvg-name="ETV Beats (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Music" ,ETV Beats (1080p)
 https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV Music (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Music" ,ETV Music (1080p)
-https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="Euro Indie Music Chart TV (360p)" tvg-logo="https://i.imgur.com/lF0iofX.png" group-title="Music" ,Euro Indie Music Chart TV (360p)
 http://178.33.224.197:1935/euroindiemusic/euroindiemusic/playlist.m3u8
 #EXTINF:-1 tvg-name="Europa Plus TV (1080p)" tvg-logo="https://i.imgur.com/GLc4qrc.png" group-title="Music" ,Europa Plus TV (1080p)
@@ -500,8 +500,8 @@ https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
 #EXTINF:-1 tvg-name="JRTV Jarviradio (720p)" tvg-logo="https://jarviradio.fi/jrtv2/wp-content/uploads/2022/01/jrtv1.jpg" group-title="Music" ,JRTV Jarviradio (720p)
 https://streamer.radiotaajuus.fi/memfs/47f113bf-04ea-493b-a9d4-52945fd9db31.m3u8
-#EXTINF:-1 tvg-name="Juice TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="Music" ,Juice TV (1080p) [Not 24/7]
-https://juicex.nz/hls/mystream.m3u8
+#EXTINF:-1 tvg-name="Juice TV (1080p)" tvg-logo="https://i.imgur.com/WaaaW0w.png" group-title="Music" ,Juice TV (1080p)
+https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8
 #EXTINF:-1 tvg-name="K100 (1080p)" tvg-logo="https://i.imgur.com/tv60ogG.png" group-title="Music" ,K100 (1080p)
 https://k100streymi.mbl.is/beint/k100/index.m3u8
 #EXTINF:-1 tvg-name="KandelaTV (480p)" tvg-logo="https://i.imgur.com/cCFxyIp.jpg" group-title="Music" ,KandelaTV (480p)
@@ -633,7 +633,7 @@ https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/ind
 #EXTINF:-1 tvg-name="MBC Loud" tvg-logo="https://i.imgur.com/mptwwLs.png" group-title="Music" ,MBC Loud
 https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
 #EXTINF:-1 tvg-name="MBC Mood (1080p)" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="Music" ,MBC Mood (1080p)
-https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8
 #EXTINF:-1 tvg-name="MCM Pop" tvg-logo="https://i.imgur.com/j31lBL7.png" group-title="Music" ,MCM Pop
 http://176.65.153.78:8201/play/a070/index.m3u8
 #EXTINF:-1 tvg-name="MCM Top (France) (576p)" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Music" ,MCM Top (France) (576p)
@@ -666,10 +666,8 @@ https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 https://eu1.servers10.com:8081/8214/index.m3u8
 #EXTINF:-1 tvg-name="Metropolitana del Cuzco" tvg-logo="https://i.imgur.com/0B04qgM.png" group-title="Music" ,Metropolitana del Cuzco
 https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
-#EXTINF:-1 tvg-name="Mezzo" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="Music" ,Mezzo
-http://92.180.26.103/stream/62/index.m3u8
-#EXTINF:-1 tvg-name="Mezzo Live" tvg-logo="https://i.imgur.com/H9ytKPN.png" group-title="Music" ,Mezzo Live
-http://45.84.187.172:3001/udp/239.10.10.76:5000
+#EXTINF:-1 tvg-name="Mezzo (1080p)" tvg-logo="https://i.imgur.com/auNdGeW.png" group-title="Music" ,Mezzo (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 tvg-name="mfm (1080p)" tvg-logo="https://www.mtv.com.lb/images/header/mfm-logo.svg" group-title="Music" ,mfm (1080p)
 https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 #EXTINF:-1 tvg-name="Mh 1 Music (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s143539_ld_h15_aa.png?lock=720x540" group-title="Music" ,Mh 1 Music (720p)
@@ -986,6 +984,8 @@ https://streamlov.alsolnet.com/radiofxnet/live/playlist.m3u8
 https://peer2.tdiradio.com/static/streaming-playlists/hls/bab99862-ec1c-474f-9a02-4f8c8677d565/0.m3u8
 #EXTINF:-1 tvg-name="Radio Ideal (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/chPfoOs.png" group-title="Music" ,Radio Ideal (720p) [Not 24/7]
 https://www.idealfm104-7.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-name="Radio Italia Trend TV (720p)" tvg-logo="https://i.imgur.com/HNrKqGM.png" group-title="Music" ,Radio Italia Trend TV (720p)
+https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-name="Radio Italia TV (576p)" tvg-logo="https://i.imgur.com/XqNhQp6.png" group-title="Music" ,Radio Italia TV (576p)
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 tvg-name="Radio JND (1080p)" tvg-logo="https://i.imgur.com/nyVlZeL.png" group-title="Music" ,Radio JND (1080p)
@@ -1086,6 +1086,8 @@ https://webtv.topwebhost.gr:3302/stream/play.m3u8
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 #EXTINF:-1 tvg-name="Retromusica Television (720p)" tvg-logo="https://cdn.m3u.cl/logo/1765_Retromusica_Television.png" group-title="Music" ,Retromusica Television (720p)
 https://vdochile.com:3864/stream/play.m3u8
+#EXTINF:-1 tvg-name="Revolt (720p)" tvg-logo="https://i.imgur.com/eaYnGpH.png" group-title="Music" ,Revolt (720p)
+http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 tvg-name="Rewind TV (1080p)" tvg-logo="https://i.imgur.com/OG0RC2e.png" group-title="Music" ,Rewind TV (1080p)
 https://tls-cl.cdnz.cl/rewindtv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Reyali (614p)" tvg-logo="https://i.imgur.com/YmFjnsF.png" group-title="Music" ,Reyali (614p)
@@ -1194,8 +1196,12 @@ https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
 https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
 #EXTINF:-1 tvg-name="Star Plus Televizija (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/01yz22a.png" group-title="Music" ,Star Plus Televizija (1080p) [Not 24/7]
 https://live.muzickatv.mk/live/StarMusic2.m3u8
+#EXTINF:-1 tvg-name="STAR RADIO SHOW TV (1080p)" tvg-logo="https://cbox.im/i/kE0Bz.png" group-title="Entertainment;Music" ,STAR RADIO SHOW TV (1080p)
+https://novacasthd.com/hls/straradioshowtv/index.m3u8
 #EXTINF:-1 tvg-name="Steelbird Music (720p) [Not 24/7]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png" group-title="Music" ,Steelbird Music (720p) [Not 24/7]
 https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
+#EXTINF:-1 tvg-name="Stingray Alternative (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" ,Stingray Alternative (1080p)
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Cityscapes (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZlXPCl4ze9lr2DnadYazKxuyyEEWmgO1O1Q&s" group-title="Music" ,Stingray Cityscapes (1080p)
 https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-name="Stingray Classic Rock (1080p)" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Music" ,Stingray Classic Rock (1080p)
@@ -1236,8 +1242,6 @@ https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u
 https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Remember the 80s" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Music" ,Stingray Remember the 80s
 https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8
-#EXTINF:-1 tvg-name="Stingray Rock Alternative (1080p)" tvg-logo="https://i.imgur.com/mt8ulVX.png" group-title="Music" ,Stingray Rock Alternative (1080p)
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Romance Latino (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Music" ,Stingray Romance Latino (1080p)
 https://lotus.stingray.com/manifest/ose-202ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Smooth Jazz (1080p)" tvg-logo="https://i.imgur.com/h1DsOzH.png" group-title="Music" ,Stingray Smooth Jazz (1080p)

@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 773,
-    "last_update": "2026-12-21 07:01:45 AM",
+    "channels_amount": 775,
+    "last_update": "2026-12-21 02:38:28 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1348,7 +1348,7 @@
             "tvg_id": "ETVMusic.in@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
             "group": "Music",
-            "url": "https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8",
+            "url": "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8",
             "headers": {}
         },
         {
@@ -1960,11 +1960,11 @@
             "headers": {}
         },
         {
-            "name": "Juice TV (1080p) [Not 24/7]",
+            "name": "Juice TV (1080p)",
             "tvg_id": "JuiceTV.nz@SD",
             "logo": "https://i.imgur.com/WaaaW0w.png",
             "group": "Music",
-            "url": "https://juicex.nz/hls/mystream.m3u8",
+            "url": "https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8",
             "headers": {}
         },
         {
@@ -2492,7 +2492,7 @@
             "tvg_id": "MBCMood.sa@HD",
             "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
             "group": "Music",
-            "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
+            "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
             "headers": {}
         },
         {
@@ -2624,19 +2624,11 @@
             "headers": {}
         },
         {
-            "name": "Mezzo",
+            "name": "Mezzo (1080p)",
             "tvg_id": "Mezzo.fr@SD",
             "logo": "https://i.imgur.com/auNdGeW.png",
             "group": "Music",
-            "url": "http://92.180.26.103/stream/62/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Mezzo Live",
-            "tvg_id": "MezzoLive.fr@SD",
-            "logo": "https://i.imgur.com/H9ytKPN.png",
-            "group": "Music",
-            "url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
             "headers": {}
         },
         {
@@ -3904,6 +3896,14 @@
             "headers": {}
         },
         {
+            "name": "Radio Italia Trend TV (720p)",
+            "tvg_id": "RadioItaliaTrendTV.it@SD",
+            "logo": "https://i.imgur.com/HNrKqGM.png",
+            "group": "Music",
+            "url": "https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Radio Italia TV (576p)",
             "tvg_id": "RadioItaliaTV.it@SD",
             "logo": "https://i.imgur.com/XqNhQp6.png",
@@ -4301,6 +4301,14 @@
             "logo": "https://cdn.m3u.cl/logo/1765_Retromusica_Television.png",
             "group": "Music",
             "url": "https://vdochile.com:3864/stream/play.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Revolt (720p)",
+            "tvg_id": "Revolt.us@SD",
+            "logo": "https://i.imgur.com/eaYnGpH.png",
+            "group": "Music",
+            "url": "http://23.237.104.106:8080/USA_REVOLT/index.m3u8",
             "headers": {}
         },
         {
@@ -4736,11 +4744,27 @@
             "headers": {}
         },
         {
+            "name": "STAR RADIO SHOW TV (1080p)",
+            "tvg_id": "STARRADIOSHOWTV.us@HD",
+            "logo": "https://cbox.im/i/kE0Bz.png",
+            "group": "Entertainment;Music",
+            "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Steelbird Music (720p) [Not 24/7]",
             "tvg_id": "SteelbirdMusic.in@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png",
             "group": "Music",
             "url": "https://cdn2.in/SteelbirdMusicTVhls/live.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Stingray Alternative (1080p)",
+            "tvg_id": "StingrayAlternative.ca@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
+            "group": "Music",
+            "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
             "headers": {}
         },
         {
@@ -4901,14 +4925,6 @@
             "logo": "https://i.imgur.com/duwc8E8.png",
             "group": "Music",
             "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Stingray Rock Alternative (1080p)",
-            "tvg_id": "StingrayRockAlternative.ca@SD",
-            "logo": "https://i.imgur.com/mt8ulVX.png",
-            "group": "Music",
-            "url": "https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8",
             "headers": {}
         },
         {
