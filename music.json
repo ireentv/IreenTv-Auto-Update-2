@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 775,
-    "last_update": "2026-12-22 07:14:59 AM",
+    "last_update": "2026-12-22 02:39:24 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1312,19 +1312,19 @@
             "headers": {}
         },
         {
-            "name": "Eska Rock TV (1080p)",
+            "name": "Eska Rock TV (720p)",
             "tvg_id": "EskaRockTV.pl@SD",
             "logo": "https://i.imgur.com/o0Fg19Q.png",
             "group": "Music",
-            "url": "http://46.149.222.219:18002/eskarocktv",
+            "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_rock_tv/index.m3u8",
             "headers": {}
         },
         {
-            "name": "Eska TV (1080p)",
+            "name": "Eska TV (720p)",
             "tvg_id": "EskaTV.pl@SD",
             "logo": "https://i.imgur.com/N0eH0Cg.png",
             "group": "Music",
-            "url": "http://46.149.222.219:18002/eskatvhd",
+            "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv/index.m3u8",
             "headers": {}
         },
         {
@@ -1332,7 +1332,7 @@
             "tvg_id": "EskaTVExtra.pl@SD",
             "logo": "https://i.imgur.com/pZAFshQ.png",
             "group": "Music",
-            "url": "http://46.149.222.219:18002/eskatvextrahd",
+            "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/eska_tv_extra/index.m3u8",
             "headers": {}
         },
         {
@@ -1744,11 +1744,11 @@
             "headers": {}
         },
         {
-            "name": "HTV (720p)",
+            "name": "HTV (1080p)",
             "tvg_id": "HTV.us@SD",
             "logo": "https://i.imgur.com/NlKFNHS.png",
             "group": "Music",
-            "url": "http://45.171.64.30:6060/play/a012/index.m3u8",
+            "url": "http://190.121.140.222:8081/HTV/index.m3u8",
             "headers": {}
         },
         {
@@ -2504,11 +2504,11 @@
             "headers": {}
         },
         {
-            "name": "MCM Top (France) (576p)",
+            "name": "MCM Top (France) (1080p)",
             "tvg_id": "MCMTop.fr@SD",
             "logo": "https://i.imgur.com/EVtWQLd.png",
             "group": "Music",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
             "headers": {}
         },
         {

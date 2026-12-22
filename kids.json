@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 462,
-    "last_update": "2026-12-22 07:14:59 AM",
+    "last_update": "2026-12-22 02:39:24 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -36,7 +36,7 @@
             "tvg_id": "4KidsTV.dz@SD",
             "logo": "https://i.imgur.com/507piHp.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
             "headers": {}
         },
         {
@@ -292,7 +292,7 @@
             "tvg_id": "BangBang.al@SD",
             "logo": "https://i.imgur.com/lpS2PpS.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/al/al/unit/bang_bang/index.m3u8",
             "headers": {}
         },
         {
@@ -900,7 +900,7 @@
             "tvg_id": "Cufo.al@SD",
             "logo": "https://i.imgur.com/GbBHtwD.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8",
             "headers": {}
         },
         {
@@ -1056,11 +1056,11 @@
             "headers": {}
         },
         {
-            "name": "Disney Channel (United States) (1080p)",
+            "name": "Disney Channel (United States) (720p)",
             "tvg_id": "DisneyChannel.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8",
             "headers": {}
         },
         {
@@ -1200,11 +1200,11 @@
             "headers": {}
         },
         {
-            "name": "Disney Junior (United States) (576p) [Geo-blocked]",
+            "name": "Disney Junior (United States) (720p)",
             "tvg_id": "DisneyJunior.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
             "group": "Kids",
-            "url": "http://212.5.144.156/disneyjr/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8",
             "headers": {}
         },
         {
@@ -1228,7 +1228,7 @@
             "tvg_id": "DisneyXD.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8",
             "headers": {}
         },
         {
@@ -1253,6 +1253,14 @@
             "logo": "https://images.pluto.tv/channels/65a67c494a10d800085cab06/colorLogoPNG.png",
             "group": "Kids",
             "url": "https://jmp2.uk/plu-65a67c494a10d800085cab06.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Duck TV",
+            "tvg_id": "DuckTV.ro@SD",
+            "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Duck_TV.svg/revision/latest?cb=20191212111607",
+            "group": "Kids",
+            "url": "http://91.235.165.117:8002/play/a014/index.m3u8",
             "headers": {}
         },
         {
@@ -2288,14 +2296,6 @@
             "headers": {}
         },
         {
-            "name": "Nickelodeon (United States) (1080p)",
-            "tvg_id": "Nickelodeon.us@East",
-            "logo": "https://i.imgur.com/E84jnP8.png",
-            "group": "Kids",
-            "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Nickelodeon Arabia (1080i)",
             "tvg_id": "NickelodeonArabia.ae@SD",
             "logo": "https://i.imgur.com/E84jnP8.png",
@@ -3304,11 +3304,11 @@
             "headers": {}
         },
         {
-            "name": "Teletoon+",
+            "name": "Teletoon+ (1080p)",
             "tvg_id": "TeletoonPlus.fr@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
             "group": "Animation;Kids",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
             "headers": {}
         },
         {
@@ -3344,11 +3344,11 @@
             "headers": {}
         },
         {
-            "name": "TiJi (France)",
+            "name": "TiJi (France) (1080p)",
             "tvg_id": "TiJi.fr@SD",
             "logo": "https://i.imgur.com/ZjsfAGb.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tiji/index.m3u8",
             "headers": {}
         },
         {
@@ -3464,11 +3464,11 @@
             "headers": {}
         },
         {
-            "name": "Tring Tring (720p)",
+            "name": "Tring Tring (1080p)",
             "tvg_id": "TringTring.al@SD",
             "logo": "https://i.imgur.com/VrXyMt5.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/al/al/unit/tring_tring/index.m3u8",
             "headers": {}
         },
         {

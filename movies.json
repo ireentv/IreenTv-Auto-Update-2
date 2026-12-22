@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 789,
-    "last_update": "2026-12-22 07:14:59 AM",
+    "last_update": "2026-12-22 02:39:24 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -968,11 +968,11 @@
             "headers": {}
         },
         {
-            "name": "Canal+ Box Office (720p)",
+            "name": "Canal+ Box Office (1080p)",
             "tvg_id": "CanalPlusBoxOffice.fr@French",
             "logo": "https://i.imgur.com/RPZFpcH.png",
             "group": "Movies",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
             "headers": {}
         },
         {
@@ -1276,15 +1276,15 @@
             "tvg_id": "CinePlusEmotion.fr@SD",
             "logo": "https://i.imgur.com/upYjPvc.jpeg",
             "group": "Movies",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
             "headers": {}
         },
         {
-            "name": "Cine+ Frisson (720p)",
+            "name": "Cine+ Frisson (1080p)",
             "tvg_id": "CinePlusFrisson.fr@SD",
             "logo": "https://i.imgur.com/MwFtbnR.jpeg",
             "group": "Movies",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -1368,9 +1368,9 @@
             "headers": {}
         },
         {
-            "name": "Cinema One (720p)",
-            "tvg_id": "CinemaOne.ph@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png",
+            "name": "Cinema One Global (720p)",
+            "tvg_id": "CinemaOneGlobal.ph@SD",
+            "logo": "https://i.imgur.com/zN8mfDR.png",
             "group": "Movies",
             "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8",
             "headers": {}
@@ -5716,7 +5716,7 @@
             "tvg_id": "TCM.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
             "group": "Classic;Movies",
-            "url": "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8",
             "headers": {}
         },
         {
@@ -5728,11 +5728,11 @@
             "headers": {}
         },
         {
-            "name": "TCM Cinema (720p)",
+            "name": "TCM Cinema (1080p)",
             "tvg_id": "TCMCinema.fr@SD",
             "logo": "https://i.imgur.com/fT4XxM6.png",
             "group": "Movies",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8",
             "headers": {}
         },
         {
@@ -5740,7 +5740,7 @@
             "tvg_id": "TCMMiddleEast.us@SD",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600",
             "group": "Movies",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8",
             "headers": {}
         },
         {

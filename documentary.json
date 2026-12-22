@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 246,
-    "last_update": "2026-12-22 07:14:59 AM",
+    "last_update": "2026-12-22 02:39:24 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -232,11 +232,11 @@
             "headers": {}
         },
         {
-            "name": "Canal+ Docs (720p)",
+            "name": "Canal+ Docs (1080p)",
             "tvg_id": "CanalPlusDocs.fr@SD",
             "logo": "https://i.imgur.com/WFXhE8f.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/canala_docs_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -792,11 +792,11 @@
             "headers": {}
         },
         {
-            "name": "Investigation Discovery Europe (720p)",
+            "name": "Investigation Discovery Europe (1080p)",
             "tvg_id": "InvestigationDiscoveryEurope.us@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8",
             "headers": {}
         },
         {
