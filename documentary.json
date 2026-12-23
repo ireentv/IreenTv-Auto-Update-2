@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 246,
-    "last_update": "2026-12-23 08:01:33 AM",
+    "channels_amount": 239,
+    "last_update": "2026-12-23 03:44:03 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -28,7 +28,7 @@
             "tvg_id": "365daysTV.ru@SD",
             "logo": "https://i.imgur.com/NfnAiTR.png",
             "group": "Documentary",
-            "url": "https://fs.uplink.kz/365_dney/mono.m3u8?token=onlinetv",
+            "url": "http://31.148.48.15/365_dney/index.m3u8",
             "headers": {}
         },
         {
@@ -72,14 +72,6 @@
             "headers": {}
         },
         {
-            "name": "Animal Planet (Brazil) HD (720p)",
-            "tvg_id": "AnimalPlanet.br@HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
-            "group": "Documentary",
-            "url": "https://streaming.sattvgo.com.br/ANIMAL_PLANET_HD/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Animal Planet (United Kingdom) (720p)",
             "tvg_id": "AnimalPlanet.uk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
@@ -100,7 +92,7 @@
             "tvg_id": "AnimalPlanetEurope.uk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -108,7 +100,7 @@
             "tvg_id": "AnimalPlanetLatinAmerica.us@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
             "group": "Documentary",
-            "url": "https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8",
+            "url": "http://200.50.155.180:8010/play/animal/index.m3u8",
             "headers": {}
         },
         {
@@ -180,7 +172,7 @@
             "tvg_id": "BBCEarth.uk@MiddleEast",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -192,11 +184,11 @@
             "headers": {}
         },
         {
-            "name": "BBC Four",
+            "name": "BBC Four (720p) [Not 24/7]",
             "tvg_id": "BBCFour.uk@UK",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",
             "group": "Culture;Documentary",
-            "url": "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd",
+            "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8",
             "headers": {}
         },
         {
@@ -445,14 +437,6 @@
             "logo": "https://i.imgur.com/x57klfS.png",
             "group": "Documentary",
             "url": "https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Docurama (1080p)",
-            "tvg_id": "Docurama.us@SD",
-            "logo": "https://i.imgur.com/2248nxX.png",
-            "group": "Documentary",
-            "url": "https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
             "headers": {}
         },
         {
@@ -760,14 +744,6 @@
             "headers": {}
         },
         {
-            "name": "Investigation Discovery (Brazil) (720p)",
-            "tvg_id": "InvestigationDiscovery.br@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
-            "group": "Documentary",
-            "url": "https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Investigation Discovery (France)",
             "tvg_id": "InvestigationDiscovery.fr@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",
@@ -828,7 +804,7 @@
             "tvg_id": "Istoriya.ru@SD",
             "logo": "https://i.imgur.com/eEjPail.png",
             "group": "Documentary",
-            "url": "https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv",
+            "url": "http://31.148.48.15/Istoriya/index.m3u8",
             "headers": {}
         },
         {
@@ -1116,7 +1092,7 @@
             "tvg_id": "NationalGeographicMiddleEast.uk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -1160,14 +1136,6 @@
             "headers": {}
         },
         {
-            "name": "National Geographic Wild (Russia) (576p)",
-            "tvg_id": "NationalGeographicWild.ru@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
-            "group": "Documentary",
-            "url": "https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv",
-            "headers": {}
-        },
-        {
             "name": "National Geographic Wild (Russia) HD",
             "tvg_id": "NationalGeographicWild.ru@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
@@ -1196,7 +1164,7 @@
             "tvg_id": "NationalGeographicWildMiddleEast.uk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -1268,7 +1236,7 @@
             "tvg_id": "OSNMezze.ae@SD",
             "logo": "https://i.imgur.com/BGypWYj.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8",
             "headers": {}
         },
         {
@@ -1716,7 +1684,7 @@
             "tvg_id": "SkyDocumentaries.it@SD",
             "logo": "https://i.imgur.com/bCJZZo6.png",
             "group": "Documentary",
-            "url": "http://edge01.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8",
             "headers": {}
         },
         {
@@ -1848,14 +1816,6 @@
             "headers": {}
         },
         {
-            "name": "Urban Docs (720p)",
-            "tvg_id": "UrbanDocs.br@SD",
-            "logo": "https://i.imgur.com/hOSHO1T.png",
-            "group": "Documentary",
-            "url": "https://streaming.sattvgo.com.br/URBAN_DOCS/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Viasat Explore (Bulgaria) (1080p)",
             "tvg_id": "ViasatExplore.bg@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/7/71/Viasat_Explore_2026.svg",
@@ -1928,27 +1888,11 @@
             "headers": {}
         },
         {
-            "name": "viju Explore (576p)",
-            "tvg_id": "vijuExplore.ru@SD",
-            "logo": "https://i.imgur.com/EGIpLPu.png",
-            "group": "Documentary",
-            "url": "https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv",
-            "headers": {}
-        },
-        {
             "name": "viju History (576p)",
             "tvg_id": "vijuHistory.ru@SD",
             "logo": "https://i.imgur.com/FqWkeXb.png",
             "group": "Documentary",
             "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "viju Nature (576p)",
-            "tvg_id": "vijuNature.ru@SD",
-            "logo": "https://i.imgur.com/8BPZ18l.png",
-            "group": "Documentary",
-            "url": "https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {

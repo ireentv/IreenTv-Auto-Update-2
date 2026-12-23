@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 932,
-    "last_update": "2026-12-23 08:01:33 AM",
+    "channels_amount": 926,
+    "last_update": "2026-12-23 03:44:03 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -412,7 +412,7 @@
             "tvg_id": "AlraiTV.kw@SD",
             "logo": "https://i.imgur.com/ZohZFuq.png",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8",
             "headers": {}
         },
         {
@@ -1292,7 +1292,7 @@
             "tvg_id": "Canale5.it@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/960px-Canale_5_-_2018_logo.svg.png",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8",
             "headers": {}
         },
         {
@@ -1944,14 +1944,6 @@
             "headers": {}
         },
         {
-            "name": "Discovery Channel Latin America Brazil (720p)",
-            "tvg_id": "DiscoveryChannelLatinAmerica.us@Brazil",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-            "group": "Entertainment",
-            "url": "https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Discovery Channel Latin America South",
             "tvg_id": "DiscoveryChannelLatinAmerica.us@South",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
@@ -1992,11 +1984,11 @@
             "headers": {}
         },
         {
-            "name": "Discovery World Brazil (720p)",
+            "name": "Discovery World Brazil (720p) [Geo-blocked]",
             "tvg_id": "DiscoveryWorld.us@Brazil",
             "logo": "https://i.imgur.com/yNFmUkE.png",
             "group": "Entertainment",
-            "url": "https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8",
+            "url": "http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8",
             "headers": {}
         },
         {
@@ -2061,14 +2053,6 @@
             "logo": "https://i.imgur.com/TWFDkap.png",
             "group": "Entertainment",
             "url": "http://23.237.104.106:8080/USA_E/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "E! Keeping Up (1080p)",
-            "tvg_id": "EKeepingUp.us@SD",
-            "logo": "https://i.imgur.com/9F7VYDM.png",
-            "group": "Entertainment",
-            "url": "https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8",
             "headers": {}
         },
         {
@@ -2152,11 +2136,11 @@
             "headers": {}
         },
         {
-            "name": "Electric Now (720p)",
+            "name": "Electric Now (1080p) [Geo-blocked]",
             "tvg_id": "ElectricNow.us@SD",
             "logo": "https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png",
             "group": "Entertainment",
-            "url": "https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8",
+            "url": "https://pb-aexv6wqzkg929.akamaized.net/ElectricNOW.m3u8",
             "headers": {}
         },
         {
@@ -2404,7 +2388,7 @@
             "tvg_id": "Fann.ae@SD",
             "logo": "https://i.imgur.com/bQWhS0W.png",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8",
             "headers": {}
         },
         {
@@ -2464,14 +2448,6 @@
             "headers": {}
         },
         {
-            "name": "Freebie TV (720p) [Not 24/7]",
-            "tvg_id": "FreebieTV.us@SD",
-            "logo": "https://i.imgur.com/KbmXdjm.png",
-            "group": "Entertainment",
-            "url": "https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8",
-            "headers": {}
-        },
-        {
             "name": "FreeTV Comedy 2",
             "tvg_id": "FreeTVComedy2.il@SD",
             "logo": "https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp",
@@ -2493,14 +2469,6 @@
             "logo": "https://i.imgur.com/UfmlXxe.png",
             "group": "Entertainment",
             "url": "http://31.148.5.241/kanal_16/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Friday! International Kazakhstan (576p)",
-            "tvg_id": "FridayInternational.ru@Kazakhstan",
-            "logo": "https://i.imgur.com/N2z3EZC.png",
-            "group": "Entertainment",
-            "url": "https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -3068,7 +3036,7 @@
             "tvg_id": "India.ru@SD",
             "logo": "https://i.imgur.com/xDVcDOc.png",
             "group": "Entertainment",
-            "url": "https://fs.uplink.kz/india/mono.m3u8?token=onlinetv",
+            "url": "http://31.148.48.15/Zee_TV_Russia/index.m3u8",
             "headers": {}
         },
         {
@@ -3124,7 +3092,7 @@
             "tvg_id": "IONTV.us@East",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png",
             "group": "Entertainment",
-            "url": "https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8",
             "headers": {}
         },
         {
@@ -3156,7 +3124,7 @@
             "tvg_id": "Italia2.it@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Logo_Italia2.svg/960px-Logo_Italia2.svg.png",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8",
             "headers": {}
         },
         {
@@ -3332,7 +3300,7 @@
             "tvg_id": "Kanal5.se@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8",
             "headers": {}
         },
         {
@@ -3356,7 +3324,7 @@
             "tvg_id": "Kanal9.se@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8",
             "headers": {}
         },
         {
@@ -3549,6 +3517,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tele_Tuya_Logo_%282026%29.png",
             "group": "Entertainment",
             "url": "http://181.78.8.199:8000/play/a0fs/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "La Une (1080p)",
+            "tvg_id": "LaUne.be@SD",
+            "logo": "https://i.imgur.com/jMwZp7z.png",
+            "group": "Entertainment",
+            "url": "http://41.205.93.154/LA-UNE/index.m3u8",
             "headers": {}
         },
         {
@@ -4044,7 +4020,7 @@
             "tvg_id": "MBCPlusVariety.ae@SD",
             "logo": "https://i.imgur.com/SfA0YaR.png",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8",
             "headers": {}
         },
         {
@@ -4956,7 +4932,7 @@
             "tvg_id": "OSNYahala.ae@SD",
             "logo": "https://i.imgur.com/FHyYEDC.png",
             "group": "Entertainment",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8",
             "headers": {}
         },
         {
@@ -5077,14 +5053,6 @@
             "logo": "https://i.imgur.com/VGnbWjO.png",
             "group": "Entertainment",
             "url": "http://15.204.246.24:8080/PasionesHD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Pasiones Latin America HD (1080p)",
-            "tvg_id": "PasionesLatinAmerica.us@HD",
-            "logo": "https://i.imgur.com/VGnbWjO.png",
-            "group": "Entertainment",
-            "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
             "headers": {}
         },
         {
@@ -5349,14 +5317,6 @@
             "logo": "https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540",
             "group": "Entertainment",
             "url": "https://cdn.pishow.tv/ott/live/1241/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Popstar! TV (1080p) [Not 24/7]",
-            "tvg_id": "PopstarTV.us@SD",
-            "logo": "https://i.imgur.com/d4xEiXX.png",
-            "group": "Entertainment",
-            "url": "https://linear-10.frequency.stream/dist/plex/10/hls/master/playlist.m3u8",
             "headers": {}
         },
         {
@@ -6024,14 +5984,6 @@
             "headers": {}
         },
         {
-            "name": "Sony Channel Andes HD (1080p)",
-            "tvg_id": "SonyChannelAndes.us@HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
-            "group": "Entertainment",
-            "url": "https://cdnbarinas.tvzamora.com/sony/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Sony Entertainment Television HD (1080p)",
             "tvg_id": "SonyEntertainmentTelevision.in@HD",
             "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
@@ -6608,14 +6560,6 @@
             "headers": {}
         },
         {
-            "name": "TNT4 International (576p)",
-            "tvg_id": "TNT4International.ru@SD",
-            "logo": "https://i.imgur.com/gBokU5i.png",
-            "group": "Entertainment",
-            "url": "https://fs.uplink.kz/tnt4/mono.m3u8?token=onlinetv",
-            "headers": {}
-        },
-        {
             "name": "TNT (Russia) (576p)",
             "tvg_id": "TNT.ru@SD",
             "logo": "https://i.imgur.com/T4A6rEI.png",
@@ -6648,11 +6592,11 @@
             "headers": {}
         },
         {
-            "name": "TNT Latin America Brazil (720p)",
+            "name": "TNT Latin America Brazil (720p) [Geo-blocked]",
             "tvg_id": "TNTLatinAmerica.us@Brazil",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
             "group": "Entertainment",
-            "url": "https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8",
+            "url": "http://15.204.246.24:8080/TNTHD/index.m3u8",
             "headers": {}
         },
         {
@@ -6668,7 +6612,7 @@
             "tvg_id": "TNTLatinAmerica.us@Pacific",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
             "group": "Entertainment",
-            "url": "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8",
+            "url": "http://38.250.174.39:8199/play/a03b/index.m3u8",
             "headers": {}
         },
         {
@@ -7357,6 +7301,14 @@
             "logo": "",
             "group": "Entertainment",
             "url": "https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Zee Alwan (1080p)",
+            "tvg_id": "ZeeAlwan.ae@SD",
+            "logo": "https://i.imgur.com/OLuCox7.png",
+            "group": "Entertainment;Series",
+            "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
             "headers": {}
         },
         {

@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 462,
-    "last_update": "2026-12-23 08:01:33 AM",
+    "channels_amount": 452,
+    "last_update": "2026-12-23 03:44:03 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -252,7 +252,7 @@
             "tvg_id": "BabyTV.uk@MENA",
             "logo": "https://i.imgur.com/4BDJ5FT.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8",
             "headers": {}
         },
         {
@@ -261,14 +261,6 @@
             "logo": "https://i.imgur.com/4BDJ5FT.png",
             "group": "Kids",
             "url": "https://saran-live.ercdn.net/babytv/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Balapan (576p)",
-            "tvg_id": "Balapan.kz@SD",
-            "logo": "https://vote.rtrk.kz/img/balapan-logo.png",
-            "group": "Kids",
-            "url": "https://fs.uplink.kz/balapan/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {
@@ -300,7 +292,7 @@
             "tvg_id": "Baraem.qa@SD",
             "logo": "https://i.imgur.com/7woV4Cz.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8",
             "headers": {}
         },
         {
@@ -512,14 +504,6 @@
             "headers": {}
         },
         {
-            "name": "Carousel International (576p)",
-            "tvg_id": "CarouselInternational.ru@SD",
-            "logo": "https://i.imgur.com/DnlngRZ.png",
-            "group": "Kids",
-            "url": "https://fs.uplink.kz/karusel/mono.m3u8?token=onlinetv",
-            "headers": {}
-        },
-        {
             "name": "Cartoon Cartoons (720p)",
             "tvg_id": "CartoonCartoons.us@SD",
             "logo": "https://cartooncartoons.thatsoretro.com/logo",
@@ -528,15 +512,7 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Classics (Poland)",
-            "tvg_id": "CartoonClassics.pl@FAST",
-            "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/3227c06e-333b-4b1b-b657-3e3ab99ebd06-width200-quality90.jpeg",
-            "group": "Animation;Kids",
-            "url": "https://daiconnect.com/live/hls/tvup/rk-cartoonclassics/578f4b7eb725168349ec0af81b21d388/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Cartoon Classics (Russia)",
+            "name": "Cartoon Classics",
             "tvg_id": "CartoonClassics.ru@SD",
             "logo": "https://sales.planbkino.tv//b/c/471.png",
             "group": "Kids",
@@ -668,7 +644,7 @@
             "tvg_id": "CartoonNetworkLatinAmerica.us@Brazil",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
-            "url": "https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8",
+            "url": "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8",
             "headers": {}
         },
         {
@@ -688,11 +664,11 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Network Latin America South Pacific (1080p)",
+            "name": "Cartoon Network Latin America South Pacific (576p)",
             "tvg_id": "CartoonNetworkLatinAmerica.us@SouthPacific",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
-            "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
+            "url": "http://45.167.1.138:8000/play/a00w",
             "headers": {}
         },
         {
@@ -700,7 +676,7 @@
             "tvg_id": "CartoonNetworkMENA.uk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
             "headers": {}
         },
         {
@@ -764,7 +740,7 @@
             "tvg_id": "CartoonitoLatinAmerica.us@Brazil",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
             "group": "Animation;Kids",
-            "url": "https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8",
+            "url": "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8",
             "headers": {}
         },
         {
@@ -780,7 +756,7 @@
             "tvg_id": "CartoonitoMENA.uk@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
             "group": "Animation;Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -789,14 +765,6 @@
             "logo": "https://i.imgur.com/tk8G4CU.png",
             "group": "Kids",
             "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd",
-            "headers": {}
-        },
-        {
-            "name": "CBBC HD",
-            "tvg_id": "CBBC.uk@HD",
-            "logo": "https://i.imgur.com/tk8G4CU.png",
-            "group": "Kids",
-            "url": "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd",
             "headers": {}
         },
         {
@@ -813,14 +781,6 @@
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png",
             "group": "Kids",
             "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd",
-            "headers": {}
-        },
-        {
-            "name": "CBeebies (United Kingdom) HD",
-            "tvg_id": "CBeebies.uk@HD",
-            "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CBEEBIES/images/LOGO_HD/image.png",
-            "group": "Kids",
-            "url": "https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd",
             "headers": {}
         },
         {
@@ -972,7 +932,7 @@
             "tvg_id": "DiscoveryKidsLatinAmerica.us@Brazil",
             "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",
             "group": "Kids",
-            "url": "https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8",
+            "url": "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8",
             "headers": {}
         },
         {
@@ -1288,14 +1248,6 @@
             "headers": {}
         },
         {
-            "name": "DumDum (720p)",
-            "tvg_id": "DumDum.br@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
-            "group": "Kids",
-            "url": "http://186.219.52.187/zoomoo/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Duronto TV (720p)",
             "tvg_id": "DurontoTV.bd@SD",
             "logo": "https://i.imgur.com/gXsddRK.png",
@@ -1556,7 +1508,7 @@
             "tvg_id": "IRIBOmid.ir@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/IRIB_Omid.svg/500px-IRIB_Omid.svg.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
             "headers": {}
         },
         {
@@ -1580,7 +1532,7 @@
             "tvg_id": "JeemTV.qa@SD",
             "logo": "https://i.imgur.com/dvCrNQ8.png",
             "group": "Animation;Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8",
             "headers": {}
         },
         {
@@ -1620,7 +1572,7 @@
             "tvg_id": "K2.it@SD",
             "logo": "https://i.imgur.com/T1E8rFF.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8",
             "headers": {}
         },
         {
@@ -1629,14 +1581,6 @@
             "logo": "https://i.imgur.com/1luzP3T.png",
             "group": "Kids",
             "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Ketchup TV (720p)",
-            "tvg_id": "KetchupTV.us@SD",
-            "logo": "https://i.imgur.com/XRGioQX.png",
-            "group": "Kids",
-            "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171",
             "headers": {}
         },
         {
@@ -1812,7 +1756,7 @@
             "tvg_id": "MBC3.ae@SD",
             "logo": "https://i.imgur.com/PVt8OPN.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
             "headers": {}
         },
         {
@@ -1968,14 +1912,6 @@
             "headers": {}
         },
         {
-            "name": "Mult International (576p)",
-            "tvg_id": "Mult.ru@International",
-            "logo": "https://i.imgur.com/xi351Fx.png",
-            "group": "Kids",
-            "url": "https://fs.uplink.kz/mult/mono.m3u8?token=onlinetv",
-            "headers": {}
-        },
-        {
             "name": "Mult i muzyka (576p)",
             "tvg_id": "Multimuzyka.ru@SD",
             "logo": "https://i.imgur.com/SYt6BZP.png",
@@ -1988,7 +1924,7 @@
             "tvg_id": "Multilandia.ru@SD",
             "logo": "https://i.imgur.com/ccwijY0.png",
             "group": "Kids",
-            "url": "https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv",
+            "url": "http://31.148.48.15/Multilandiya/index.m3u8",
             "headers": {}
         },
         {
@@ -2236,7 +2172,7 @@
             "tvg_id": "Nickelodeon.it@SD",
             "logo": "https://i.imgur.com/E84jnP8.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8",
             "headers": {}
         },
         {
@@ -2276,7 +2212,7 @@
             "tvg_id": "Nickelodeon.es@HD",
             "logo": "https://i.imgur.com/E84jnP8.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
             "headers": {}
         },
         {
@@ -2293,6 +2229,14 @@
             "logo": "https://i.imgur.com/E84jnP8.png",
             "group": "Kids",
             "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Nickelodeon (United States) (1080p) [Not 24/7]",
+            "tvg_id": "Nickelodeon.us@East",
+            "logo": "https://i.imgur.com/E84jnP8.png",
+            "group": "Kids",
+            "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8",
             "headers": {}
         },
         {
@@ -2525,14 +2469,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
             "group": "Kids",
             "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Nicktoons Scandinavia (1080p)",
-            "tvg_id": "NicktoonsScandinavia.nl@SD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png",
-            "group": "Kids",
-            "url": "http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8",
             "headers": {}
         },
         {
@@ -3004,7 +2940,7 @@
             "tvg_id": "RaiYoyo.it@SD",
             "logo": "https://i.imgur.com/9gCxiDy.png",
             "group": "Kids",
-            "url": "http://edge01.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8",
             "headers": {}
         },
         {
@@ -3420,7 +3356,7 @@
             "tvg_id": "ToonGoggles.us@SD",
             "logo": "https://i.imgur.com/JMnxswq.png",
             "group": "Kids",
-            "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8",
+            "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37",
             "headers": {}
         },
         {
@@ -3605,22 +3541,6 @@
             "logo": "https://videocdn.bamboo-cloud.com/p/11261/sp/1126100/thumbnail/entry_id/0_bfi3ryy4/version/100002/width/800",
             "group": "Kids",
             "url": "https://ta-sg1.vidinfra.com/ta-sg1/68569c4d-0568-4933-83b2-f3b3bc32fe45/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Urban Kids (720p)",
-            "tvg_id": "UrbanKids.br@SD",
-            "logo": "https://i.imgur.com/bDIeiIH.png",
-            "group": "Kids",
-            "url": "https://streaming.sattvgo.com.br/URBAN_KIDS/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "V gostyakh u skazki (576p)",
-            "tvg_id": "Vgostyakhuskazki.ru@SD",
-            "logo": "https://i.imgur.com/jNJkLHl.png",
-            "group": "Kids",
-            "url": "https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv",
             "headers": {}
         },
         {

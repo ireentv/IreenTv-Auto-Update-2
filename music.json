@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 775,
-    "last_update": "2026-12-23 08:01:33 AM",
+    "channels_amount": 773,
+    "last_update": "2026-12-23 03:44:03 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -644,7 +644,7 @@
             "tvg_id": "BRIDGEClassic.ru@SD",
             "logo": "https://i.imgur.com/JJTQq81.png",
             "group": "Classic;Music",
-            "url": "https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv",
+            "url": "http://31.148.48.15/Bridge_TV_Classic/index.m3u8",
             "headers": {}
         },
         {
@@ -896,14 +896,6 @@
             "headers": {}
         },
         {
-            "name": "Clubbing TV France",
-            "tvg_id": "ClubbingTV.us@France",
-            "logo": "https://i.imgur.com/MyiA92q.png",
-            "group": "Music",
-            "url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Clubbing TV UK (720p)",
             "tvg_id": "ClubbingTV.us@UK",
             "logo": "https://i.imgur.com/MyiA92q.png",
@@ -928,11 +920,11 @@
             "headers": {}
         },
         {
-            "name": "CMT (720p)",
+            "name": "CMT (1080p)",
             "tvg_id": "CMT.us@East",
             "logo": "https://i.imgur.com/S7DOpdY.png",
             "group": "Music",
-            "url": "http://23.237.104.106:8080/USA_CMT/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8",
             "headers": {}
         },
         {
@@ -1469,14 +1461,6 @@
             "logo": "https://i.imgur.com/1UokOyN.png",
             "group": "Music",
             "url": "https://v2.tustreaming.cl/fmplus/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "FMTV [Not 24/7]",
-            "tvg_id": "FMTV.uk@SD",
-            "logo": "https://i.imgur.com/vPxvbVv.png",
-            "group": "Music",
-            "url": "https://s2.tvdatta.com:3307/hybrid/play.m3u8",
             "headers": {}
         },
         {
@@ -2492,7 +2476,7 @@
             "tvg_id": "MBCMood.sa@HD",
             "logo": "https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png",
             "group": "Music",
-            "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-wanasah/13e82ea6232fa647c43b26e8a41f173d/index.m3u8",
+            "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
             "headers": {}
         },
         {
@@ -4608,11 +4592,11 @@
             "headers": {}
         },
         {
-            "name": "ShowVen TV (720p)",
+            "name": "ShowVen TV (480p)",
             "tvg_id": "ShowVenTV.ve@SD",
             "logo": "https://i.imgur.com/AJIN8Dc.png",
             "group": "Culture;Music",
-            "url": "https://cdnbarinas.tvzamora.com/showven/index.m3u8",
+            "url": "http://200.59.191.177:8000/play/a0lf/index.m3u8",
             "headers": {}
         },
         {
