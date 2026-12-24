@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 767,
-    "last_update": "2026-12-24 09:04:35 AM",
+    "channels_amount": 768,
+    "last_update": "2026-12-24 05:16:08 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -2088,6 +2088,14 @@
             "headers": {}
         },
         {
+            "name": "FILMBOX+ One (1080p)",
+            "tvg_id": "FILMBOXPlusOne.pl@Poland",
+            "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
+            "group": "Movies",
+            "url": "http://edge02.cdn.omxx.net/live/pl/pl/unit/kino_tv_fhd/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "FILMBOX+ One Bulgaria",
             "tvg_id": "FILMBOXPlusOne.pl@Bulgaria",
             "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
@@ -2444,7 +2452,7 @@
             "tvg_id": "HarbinMovieChannel.cn@SD",
             "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
             "group": "Movies",
-            "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+            "url": "http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8",
             "headers": {}
         },
         {

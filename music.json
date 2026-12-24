@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 773,
-    "last_update": "2026-12-24 09:04:35 AM",
+    "channels_amount": 772,
+    "last_update": "2026-12-24 05:16:08 PM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1909,14 +1909,6 @@
             "logo": "https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",
             "group": "Music",
             "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Joe FM (720p) [Not 24/7]",
-            "tvg_id": "JoeFM.be@SD",
-            "logo": "https://i.ibb.co/k9KJWzN/320px-Joe-radio-logo-2016-svg.png",
-            "group": "Music",
-            "url": "https://dpp-streamlive-plain.medialaancdn.be/joe_kijklive/plain/hls_hd.m3u8",
             "headers": {}
         },
         {
@@ -4048,14 +4040,6 @@
             "headers": {}
         },
         {
-            "name": "Radio Romania Resita (576p) [Not 24/7]",
-            "tvg_id": "RadioRomaniaResita.ro@SD",
-            "logo": "https://www.radioresita.ro/wp-content/themes/radioresita/images/custom/logo-main.svg",
-            "group": "General;Music",
-            "url": "https://stream3.srr.ro/RadioResita/live/playlist.m3u8",
-            "headers": {}
-        },
-        {
             "name": "Radio Romania Targu Mures (576p)",
             "tvg_id": "RadioRomaniaTarguMures.ro@SD",
             "logo": "https://myradioonline.ro/public/uploads/radio_img/radio-romania-targu-mures/fb_cover.jpg",
@@ -5941,6 +5925,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/VH1_logonew.svg/960px-VH1_logonew.svg.png",
             "group": "Music",
             "url": "http://23.237.104.106:8080/USA_VH1/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "VH010 Robot Music Television (1080p)",
+            "tvg_id": "VH010RobotMusicTelevision.us@HD",
+            "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+            "group": "Music",
+            "url": "https://hls.botflix.tv/vh010/index.m3u8",
             "headers": {}
         },
         {
