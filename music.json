@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 772,
-    "last_update": "2026-12-25 05:23:16 AM",
+    "last_update": "2026-12-25 11:24:44 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -2320,6 +2320,14 @@
             "headers": {}
         },
         {
+            "name": "Mad TV (406p)",
+            "tvg_id": "MadTV.gr@SD",
+            "logo": "https://i.imgur.com/W3sGgWd.png",
+            "group": "Music",
+            "url": "http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Madras FM TV (1080p)",
             "tvg_id": "MadrasFMTV.gp@SD",
             "logo": "https://i.imgur.com/spGg1CZ.png",
@@ -2637,14 +2645,6 @@
             "logo": "https://i.imgur.com/auW6Ve1.png",
             "group": "Music",
             "url": "http://45.226.205.96:48000/play/a0f8/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Mi Musica Reggaeton (1080p)",
-            "tvg_id": "MiMusicaReggaeton.us@SD",
-            "logo": "https://i.imgur.com/MMb9u4u.png",
-            "group": "Music",
-            "url": "http://181.78.12.119:16123/play/ch53/index.m3u8",
             "headers": {}
         },
         {
@@ -2972,7 +2972,7 @@
             "tvg_id": "MuzTV.ru@SD",
             "logo": "https://i.imgur.com/BtqrHmz.png",
             "group": "Music",
-            "url": "http://31.148.5.241/kanal_20/index.m3u8",
+            "url": "http://46.32.176.50/muztv/index.m3u8",
             "headers": {}
         },
         {
@@ -3501,14 +3501,6 @@
             "logo": "https://i.imgur.com/JWFOYuD.png",
             "group": "Music",
             "url": "http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Pleasant Programming (1080p)",
-            "tvg_id": "PleasantProgramming.us@HD",
-            "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
-            "group": "Music;Relax",
-            "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
             "headers": {}
         },
         {
@@ -4221,14 +4213,6 @@
             "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_TELUGU/images/LOGO_HD/image.png",
             "group": "Music",
             "url": "https://cdn.pishow.tv/ott/live/1213/master.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "Ranchenato TV (1080p)",
-            "tvg_id": "RanchenatoTV.co@SD",
-            "logo": "https://i.imgur.com/TCv5NqN.png",
-            "group": "Music",
-            "url": "http://181.78.12.119:16123/play/ch15/index.m3u8",
             "headers": {}
         },
         {
@@ -5160,6 +5144,14 @@
             "headers": {}
         },
         {
+            "name": "The Indie Beat Television (720p)",
+            "tvg_id": "TheIndieBeatTelevision.us@HD",
+            "logo": "https://tv.theindiebeat.fm/logo",
+            "group": "Animation;Music",
+            "url": "https://tv.theindiebeat.fm/hls/stream.m3u8",
+            "headers": {}
+        },
+        {
             "name": "The Retro Channel (1080p) [Not 24/7]",
             "tvg_id": "TheRetroChannel.pr@HD",
             "logo": "https://i.imgur.com/t3i1HtE.jpg",
@@ -5341,6 +5333,14 @@
             "logo": "https://i.imgur.com/ZHD7Vxy.png",
             "group": "Music",
             "url": "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Trace Christmas",
+            "tvg_id": "TraceChristmas.fr@SD",
+            "logo": "https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png",
+            "group": "Music",
+            "url": "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8",
             "headers": {}
         },
         {

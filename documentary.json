@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 239,
-    "last_update": "2026-12-25 05:23:16 AM",
+    "channels_amount": 237,
+    "last_update": "2026-12-25 11:24:44 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -1048,14 +1048,6 @@
             "headers": {}
         },
         {
-            "name": "National Geographic (Romania) HD (1080i)",
-            "tvg_id": "NationalGeographic.ro@HD",
-            "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
-            "group": "Documentary",
-            "url": "http://92.83.151.161:8808/play/a042/index.m3u8",
-            "headers": {}
-        },
-        {
             "name": "National Geographic (Russia) (1080p)",
             "tvg_id": "NationalGeographic.ru@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
@@ -1885,14 +1877,6 @@
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
             "group": "Documentary",
             "url": "http://23.237.104.106:8080/USA_VICETV/index.m3u8",
-            "headers": {}
-        },
-        {
-            "name": "viju History (576p)",
-            "tvg_id": "vijuHistory.ru@SD",
-            "logo": "https://i.imgur.com/FqWkeXb.png",
-            "group": "Documentary",
-            "url": "http://178.124.179.122:8080/HistoryHD/index.m3u8",
             "headers": {}
         },
         {
