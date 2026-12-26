@@ -4,8 +4,8 @@
 # Developer       : MD ANAMUL HOQUE
 # Telegram Channel: https://t.me/ireentv
 # Website         : https://anamul.pages.dev
-# Total Channels  : 936
-# Last Updated    : 2026-12-26 05:48:12 AM
+# Total Channels  : 937
+# Last Updated    : 2026-12-26 11:21:07 AM
 # =====================================================
 
 #EXTINF:-1 tvg-name="IreenTV Promo" tvg-logo="https://i.ibb.co.com/XkDv6gpS/ireenTV.png" group-title="Bangla" ,IreenTV Promo
@@ -61,7 +61,7 @@ http://178.134.1.158:8081/red/index.m3u8
 #EXTINF:-1 tvg-name="A&E (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Entertainment" ,A&E (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
 #EXTINF:-1 tvg-name="A&E Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Entertainment" ,A&E Latin America (1080p)
-http://138.121.15.230:9002/A&E/index.m3u8
+http://38.250.174.39:8199/play/a012/index.m3u8
 #EXTINF:-1 tvg-name="A&E Latin America Brazil (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png" group-title="Entertainment" ,A&E Latin America Brazil (720p)
 http://79.127.238.228:14551
 #EXTINF:-1 tvg-name="A-Plus TV (576p)" tvg-logo="https://i.imgur.com/uu0UJme.png" group-title="Entertainment" ,A-Plus TV (576p)
@@ -453,7 +453,7 @@ https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8
 #EXTINF:-1 tvg-name="CSI: NY en espanol" tvg-logo="https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoPNG_1731837281479.png" group-title="Entertainment" ,CSI: NY en espanol
 https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8
 #EXTINF:-1 tvg-name="CTi Entertainment" tvg-logo="https://i.imgur.com/FLzDLMv.png" group-title="Entertainment" ,CTi Entertainment
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-name="D3 TV (720p)" tvg-logo="https://i.imgur.com/uFEIBtB.png" group-title="Entertainment" ,D3 TV (720p)
 https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8
 #EXTINF:-1 tvg-name="Daily Drama Channel" tvg-logo="https://i.imgur.com/KwiMqHN.png" group-title="Entertainment" ,Daily Drama Channel
@@ -517,7 +517,7 @@ http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 #EXTINF:-1 tvg-name="Discovery Family Middle East (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Discovery_Family_%E2%80%93_2024_alternate.svg/revision/latest?cb=20241004210057" group-title="Entertainment" ,Discovery Family Middle East (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 #EXTINF:-1 tvg-name="Discovery World (1080p)" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Entertainment" ,Discovery World (1080p)
-http://168.196.127.137:6001/play/a097/index.m3u8
+http://38.250.174.39:8199/play/a01i/index.m3u8
 #EXTINF:-1 tvg-name="Discovery World Brazil (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Entertainment" ,Discovery World Brazil (720p) [Geo-blocked]
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 #EXTINF:-1 tvg-name="Dong Nai TV 2 (1080p)" tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="Entertainment;Sports" ,Dong Nai TV 2 (1080p)
@@ -618,7 +618,7 @@ https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
 http://62.1.176.18:8888/extra/index.m3u8
 #EXTINF:-1 tvg-name="Fakt Marathi (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143038_ld_h15_aa.png?lock=720x540" group-title="Entertainment" ,Fakt Marathi (576p)
 https://fta.ektv.in/live/188/master.m3u8
-#EXTINF:-1 tvg-name="Falak TV" tvg-logo="https://i.imgur.com/2TqlNsI.png" group-title="Entertainment" ,Falak TV
+#EXTINF:-1 tvg-name="Falak TV (480p)" tvg-logo="https://i.imgur.com/2TqlNsI.png" group-title="Entertainment" ,Falak TV (480p)
 https://falak.rst.ae/index.m3u8
 #EXTINF:-1 tvg-name="Familien fra Bryggen" tvg-logo="https://images.pluto.tv/channels/61c19c8c9863900007acaa57/colorLogoPNG.png" group-title="Entertainment" ,Familien fra Bryggen
 https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
@@ -642,7 +642,7 @@ http://103.215.194.93:8282/hls/fortunetv/vmix.m3u8
 http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
 #EXTINF:-1 tvg-name="FreeTV Comedy 2" tvg-logo="https://cms.freetv.tv/uploads/freetvcomedy_6415d26723.webp" group-title="Entertainment" ,FreeTV Comedy 2
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="FreeTV Comedy" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Entertainment" ,FreeTV Comedy
+#EXTINF:-1 tvg-name="FreeTV Comedy (1080p)" tvg-logo="https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp" group-title="Entertainment" ,FreeTV Comedy (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Friday! (576p)" tvg-logo="https://i.imgur.com/UfmlXxe.png" group-title="Entertainment" ,Friday! (576p)
 https://vod.tuva.ru/friday/index.m3u8
@@ -865,12 +865,12 @@ https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8
 #EXTINF:-1 tvg-name="Kanal 9 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg" group-title="Entertainment" ,Kanal 9 (1080p)
 http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
 #EXTINF:-1 tvg-name="Kanal D Drama (1080p)" tvg-logo="https://i.imgur.com/WIeZMKT.png" group-title="Entertainment" ,Kanal D Drama (1080p)
-http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+http://38.250.174.39:8199/play/a03r/index.m3u8
 #EXTINF:-1 tvg-name="Kasargod Vision (576p) [Not 24/7]" tvg-logo="https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg" group-title="Entertainment" ,Kasargod Vision (576p) [Not 24/7]
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
 #EXTINF:-1 tvg-name="KC2 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/PsYPzNc.png" group-title="Entertainment" ,KC2 (720p) [Not 24/7]
 http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
-#EXTINF:-1 tvg-name="KCM" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png" group-title="Entertainment;Movies" ,KCM
+#EXTINF:-1 tvg-name="KCM (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png" group-title="Entertainment;Movies" ,KCM (1080p)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8
 #EXTINF:-1 tvg-name="KCM India (1080p) [Geo-blocked]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png" group-title="Entertainment;Movies" ,KCM India (1080p) [Geo-blocked]
 https://amg02159-amg02159c7-samsung-in-4001.playouts.now.amagi.tv/playlist/amg02159-kcglobal-kcm-samsungin/playlist.m3u8
@@ -969,7 +969,7 @@ http://88.212.7.14/live/m2_hun/index.m3u8
 #EXTINF:-1 tvg-name="M6 HD (1080p)" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="Entertainment" ,M6 HD (1080p)
 http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-name="M6 SD (1080p)" tvg-logo="https://i.imgur.com/7GVp3fW.png" group-title="Entertainment" ,M6 SD (1080p)
-https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8
 #EXTINF:-1 tvg-name="M6 International" tvg-logo="https://i.imgur.com/67KIo8a.png" group-title="Entertainment" ,M6 International
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-name="M Entertainment Channel (720p)" tvg-logo="https://i.imgur.com/6PcdTZ2.png" group-title="Entertainment" ,M Entertainment Channel (720p)
@@ -1235,9 +1235,9 @@ https://backend-server-dot-telearuba-app.appspot.com/media/livestream23/playlist
 #EXTINF:-1 tvg-name="Nos Pais (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/ZUob2uZ.png" group-title="Entertainment" ,Nos Pais (720p) [Not 24/7]
 https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8
 #EXTINF:-1 tvg-name="NOW (720p)" tvg-logo="https://i.imgur.com/5EYjWK7.png" group-title="Entertainment" ,NOW (720p)
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 #EXTINF:-1 tvg-name="now Chinese Drama Channel" tvg-logo="https://i.imgur.com/yNPdhWu.png" group-title="Entertainment" ,now Chinese Drama Channel
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-name="NRK3 (1080i) [Geo-blocked]" tvg-logo="https://i.imgur.com/TNhV2I7.png" group-title="Entertainment" ,NRK3 (1080i) [Geo-blocked]
 https://nrk-live-no.akamaized.net/nrk3/muxed.m3u8
 #EXTINF:-1 tvg-name="NTC TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png" group-title="Entertainment" ,NTC TV (720p)
@@ -1498,7 +1498,7 @@ https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453
 https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 #EXTINF:-1 tvg-name="SBS6 Classics (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/SBS_6_logo_2013.png" group-title="Entertainment" ,SBS6 Classics (1080p) [Geo-blocked]
 https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8
-#EXTINF:-1 tvg-name="SciFi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="Entertainment" ,SciFi
+#EXTINF:-1 tvg-name="SciFi (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg" group-title="Entertainment" ,SciFi (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Shabakeh 7" tvg-logo="https://i.imgur.com/oHmh5Jb.png" group-title="Entertainment" ,Shabakeh 7
 https://sh7hls.wns.live/hls/stream.m3u8
@@ -1510,6 +1510,8 @@ https://airtelapp.shemaroo.com/shemarootv/smil:shemarootvadp.smil/playlist.m3u8
 https://airtelapp.shemaroo.com/shemarooumang/smil:shemarooumangadp.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Show do Milhao (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp" group-title="Entertainment" ,Show do Milhao (1080p) [Geo-blocked]
 https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8
+#EXTINF:-1 tvg-name="Show Plus TV" tvg-logo="https://i.imgur.com/Je2DGSG.jpg" group-title="Entertainment" ,Show Plus TV
+https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-name="Siri Kannada (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143790_ld_h9_aa.png?lock=720x540" group-title="Entertainment" ,Siri Kannada (576p)
 https://mumt03.tangotv.in/Dsly5z3HSIRIKANNADA/index.m3u8
 #EXTINF:-1 tvg-name="Siri Kannada All Time (576p)" tvg-logo="https://i.imgur.com/IR0BrEX.jpeg" group-title="Entertainment" ,Siri Kannada All Time (576p)
@@ -1821,7 +1823,7 @@ https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
 #EXTINF:-1 tvg-name="VRT Channel (720p)" tvg-logo="https://i.imgur.com/crszh3d.png" group-title="Entertainment" ,VRT Channel (720p)
 https://sistemavrt.vrtchannel.tv.br:3473/stream/play.m3u8
 #EXTINF:-1 tvg-name="W9 (1080p)" tvg-logo="https://i.imgur.com/reYeMuE.png" group-title="Entertainment" ,W9 (1080p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8
 #EXTINF:-1 tvg-name="Wayanad Vision Movies (720p)" tvg-logo="https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q" group-title="Entertainment" ,Wayanad Vision Movies (720p)
 https://online.wayanadvision.in/hls/wvmovies.m3u8
 #EXTINF:-1 tvg-name="Wayanad Vision Plus (720p)" tvg-logo="https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg" group-title="Entertainment" ,Wayanad Vision Plus (720p)
@@ -1850,8 +1852,8 @@ https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 https://customer-ujex1meek7koqd9x.cloudflarestream.com/4f0b316cdb0fbb7f8ca93860ed11d38b/manifest/video.m3u8
 #EXTINF:-1 tvg-name="Young Hollywood (720p)" tvg-logo="https://i.imgur.com/X27MGHd.png" group-title="Entertainment" ,Young Hollywood (720p)
 https://younghollywood-rakuten-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="YourTime TV" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="Entertainment" ,YourTime TV
-https://hls.yourtime.live/hls/stream.m3u8
+#EXTINF:-1 tvg-name="YourTime TV (1080p)" tvg-logo="https://i.imgur.com/X38vWJ1.png" group-title="Entertainment" ,YourTime TV (1080p)
+https://live.yourtime.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Youtoo America KVVB-LD (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/IXC8PXf.png" group-title="Entertainment" ,Youtoo America KVVB-LD (1080p) [Not 24/7]
 https://2-fss-2.streamhoster.com/pl_138/amlst:201950-1309230/playlist.m3u8
 #EXTINF:-1 tvg-name="YouTV" tvg-logo="https://i.imgur.com/H8is0Qt.png" group-title="Entertainment;Family" ,YouTV

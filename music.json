@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 772,
-    "last_update": "2026-12-26 05:48:12 AM",
+    "channels_amount": 773,
+    "last_update": "2026-12-26 11:21:07 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -500,7 +500,7 @@
             "tvg_id": "BalleBalle.in@HD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",
             "group": "Music",
-            "url": "https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8",
+            "url": "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8",
             "headers": {}
         },
         {
@@ -636,7 +636,7 @@
             "tvg_id": "BRIDGE.ru@SD",
             "logo": "https://i.imgur.com/qYObfrG.png",
             "group": "Music",
-            "url": "http://178.134.1.158:8081/BRIDGE/index.m3u8",
+            "url": "http://58.147.140.106:8000/play/a0hw/index.m3u8",
             "headers": {}
         },
         {
@@ -2308,7 +2308,7 @@
             "tvg_id": "M6Music.fr@SD",
             "logo": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
             "group": "Music",
-            "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
             "headers": {}
         },
         {
@@ -2600,7 +2600,7 @@
             "headers": {}
         },
         {
-            "name": "Metropolitana del Cuzco",
+            "name": "Metropolitana del Cuzco (768p)",
             "tvg_id": "MetropolitanadelCuzco.pe@SD",
             "logo": "https://i.imgur.com/0B04qgM.png",
             "group": "Music",
@@ -3504,6 +3504,14 @@
             "headers": {}
         },
         {
+            "name": "Pleasant Programming – The Robot Meditation Channel (1080p)",
+            "tvg_id": "PleasantProgrammingTheRobotMeditationChannel.us@HD",
+            "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+            "group": "Music;Relax",
+            "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8",
+            "headers": {}
+        },
+        {
             "name": "Pluto TV Shows por Stingray (720p)",
             "tvg_id": "PlutoTVShowsporStingray.us@BR",
             "logo": "https://images.pluto.tv/channels/604b91e0692f770007d9f33f/colorLogoPNG.png",
@@ -3512,7 +3520,7 @@
             "headers": {}
         },
         {
-            "name": "PMC",
+            "name": "PMC (1080p)",
             "tvg_id": "PMC.ae@SD",
             "logo": "https://i.imgur.com/AbrHI7K.png",
             "group": "Music",
@@ -4344,7 +4352,7 @@
             "headers": {}
         },
         {
-            "name": "Rotana Music",
+            "name": "Rotana Music (540p)",
             "tvg_id": "RotanaMusic.sa@SD",
             "logo": "https://i.imgur.com/2zFQbQi.png",
             "group": "Music",
@@ -5784,11 +5792,11 @@
             "headers": {}
         },
         {
-            "name": "Vantage Music (720p) [Geo-blocked]",
+            "name": "Vantage Music (1080p) [Geo-blocked]",
             "tvg_id": "VantageMusic.ee@HD",
             "logo": "https://vantagetv.ee/vantage_music.png",
             "group": "Music",
-            "url": "https://cdn-backup.lulzy.eu/vmusic_stream/index.m3u8",
+            "url": "https://hls.lulzy.eu/vmusic_1080/index.m3u8",
             "headers": {}
         },
         {
@@ -5804,7 +5812,7 @@
             "tvg_id": "VantageRock.ee@HD",
             "logo": "https://vantagetv.ee/vantage_rock.png",
             "group": "Music",
-            "url": "https://hls.vantagetv.ee/vrock_stream/index.m3u8",
+            "url": "https://hls.lulzy.eu/vrock_1080/index.m3u8",
             "headers": {}
         },
         {
@@ -5952,7 +5960,7 @@
             "headers": {}
         },
         {
-            "name": "Video Tour Channel",
+            "name": "Video Tour Channel (1080p)",
             "tvg_id": "VideoTourChannel.cr@SD",
             "logo": "https://i.imgur.com/zEi8eMC.png",
             "group": "Music",

@@ -3,8 +3,8 @@
     "developer": "MD ANAMUL HOQUE",
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
-    "channels_amount": 936,
-    "last_update": "2026-12-26 05:48:12 AM",
+    "channels_amount": 937,
+    "last_update": "2026-12-26 11:21:07 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -220,7 +220,7 @@
             "tvg_id": "AELatinAmerica.us@Panregional",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
             "group": "Entertainment",
-            "url": "http://138.121.15.230:9002/A&E/index.m3u8",
+            "url": "http://38.250.174.39:8199/play/a012/index.m3u8",
             "headers": {}
         },
         {
@@ -1772,7 +1772,7 @@
             "tvg_id": "CTiEntertainment.tw@SD",
             "logo": "https://i.imgur.com/FLzDLMv.png",
             "group": "Entertainment",
-            "url": "http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule",
+            "url": "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule",
             "headers": {}
         },
         {
@@ -2028,7 +2028,7 @@
             "tvg_id": "DiscoveryWorld.us@LatinAmerica",
             "logo": "https://i.imgur.com/yNFmUkE.png",
             "group": "Entertainment",
-            "url": "http://168.196.127.137:6001/play/a097/index.m3u8",
+            "url": "http://38.250.174.39:8199/play/a01i/index.m3u8",
             "headers": {}
         },
         {
@@ -2416,7 +2416,7 @@
             "headers": {}
         },
         {
-            "name": "Falak TV",
+            "name": "Falak TV (480p)",
             "tvg_id": "FalakTV.pk@SD",
             "logo": "https://i.imgur.com/2TqlNsI.png",
             "group": "Entertainment",
@@ -2512,7 +2512,7 @@
             "headers": {}
         },
         {
-            "name": "FreeTV Comedy",
+            "name": "FreeTV Comedy (1080p)",
             "tvg_id": "FreeTVComedy.il@SD",
             "logo": "https://cms.freetv.tv/uploads/comedy_13a7ab94fb.webp",
             "group": "Entertainment",
@@ -3404,7 +3404,7 @@
             "tvg_id": "KanalDDrama.tr@SD",
             "logo": "https://i.imgur.com/WIeZMKT.png",
             "group": "Entertainment",
-            "url": "http://190.93.224.42/KANAL-D-DRAMA/index.m3u8",
+            "url": "http://38.250.174.39:8199/play/a03r/index.m3u8",
             "headers": {}
         },
         {
@@ -3424,7 +3424,7 @@
             "headers": {}
         },
         {
-            "name": "KCM",
+            "name": "KCM (1080p)",
             "tvg_id": "KCM.sg@SD",
             "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
             "group": "Entertainment;Movies",
@@ -3820,7 +3820,7 @@
             "tvg_id": "M6.fr@SD",
             "logo": "https://i.imgur.com/7GVp3fW.png",
             "group": "Entertainment",
-            "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8",
             "headers": {}
         },
         {
@@ -4876,7 +4876,7 @@
             "tvg_id": "NOW.tr@SD",
             "logo": "https://i.imgur.com/5EYjWK7.png",
             "group": "Entertainment",
-            "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+            "url": "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8",
             "headers": {}
         },
         {
@@ -4884,7 +4884,7 @@
             "tvg_id": "nowChineseDramaChannel.hk@SD",
             "logo": "https://i.imgur.com/yNPdhWu.png",
             "group": "Entertainment",
-            "url": "http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
+            "url": "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama",
             "headers": {}
         },
         {
@@ -5928,7 +5928,7 @@
             "headers": {}
         },
         {
-            "name": "SciFi",
+            "name": "SciFi (720p)",
             "tvg_id": "SciFi.fr@HD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
             "group": "Entertainment",
@@ -5973,6 +5973,14 @@
             "logo": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Show_do_Milh%C3%A3o_Logo_2024.webp",
             "group": "Entertainment",
             "url": "https://d38s7rrdbnh4oy.cloudfront.net/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-Saudades/index.m3u8",
+            "headers": {}
+        },
+        {
+            "name": "Show Plus TV",
+            "tvg_id": "ShowPlusTV.az@SD",
+            "logo": "https://i.imgur.com/Je2DGSG.jpg",
+            "group": "Entertainment",
+            "url": "https://rtmp.showplus.tv/hls/myshow.m3u8",
             "headers": {}
         },
         {
@@ -7220,7 +7228,7 @@
             "tvg_id": "W9.fr@SD",
             "logo": "https://i.imgur.com/reYeMuE.png",
             "group": "Entertainment",
-            "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
             "headers": {}
         },
         {
@@ -7336,11 +7344,11 @@
             "headers": {}
         },
         {
-            "name": "YourTime TV",
+            "name": "YourTime TV (1080p)",
             "tvg_id": "YourTimeTV.ir@SD",
             "logo": "https://i.imgur.com/X38vWJ1.png",
             "group": "Entertainment",
-            "url": "https://hls.yourtime.live/hls/stream.m3u8",
+            "url": "https://live.yourtime.tv/hls/stream.m3u8",
             "headers": {}
         },
         {

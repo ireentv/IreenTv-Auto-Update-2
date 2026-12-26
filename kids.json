@@ -4,7 +4,7 @@
     "telegram": "https://t.me/ireentv",
     "website": "https://anamul.pages.dev",
     "channels_amount": 465,
-    "last_update": "2026-12-26 05:48:12 AM",
+    "last_update": "2026-12-26 11:21:07 AM",
     "channels": [
         {
             "name": "IreenTV Promo",
@@ -256,7 +256,7 @@
             "headers": {}
         },
         {
-            "name": "BabyTV Netherlands",
+            "name": "BabyTV Netherlands (480p)",
             "tvg_id": "BabyTV.uk@Netherlands",
             "logo": "https://i.imgur.com/4BDJ5FT.png",
             "group": "Kids",
@@ -272,11 +272,11 @@
             "headers": {}
         },
         {
-            "name": "BabyTV Turkiye [Geo-blocked]",
+            "name": "BabyTV Turkiye (1080p)",
             "tvg_id": "BabyTV.uk@Turkiye",
             "logo": "https://i.imgur.com/4BDJ5FT.png",
             "group": "Kids",
-            "url": "https://saran-live.ercdn.net/babytv/index.m3u8",
+            "url": "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8",
             "headers": {}
         },
         {
@@ -332,7 +332,7 @@
             "tvg_id": "BeninTVJunior.bj@SD",
             "logo": "https://i.imgur.com/bWxjtuJ.png",
             "group": "Kids",
-            "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+            "url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
             "headers": {}
         },
         {
@@ -624,7 +624,7 @@
             "headers": {}
         },
         {
-            "name": "Cartoon Network CEE",
+            "name": "Cartoon Network CEE (720p)",
             "tvg_id": "CartoonNetworkCEE.uk@Hungary",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
             "group": "Animation;Kids",
@@ -1116,7 +1116,7 @@
             "tvg_id": "DisneyChannelLatinAmerica.ar@Panregional",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
             "group": "Animation;Kids",
-            "url": "http://45.185.163.75:8000/play/a02j/index.m3u8",
+            "url": "http://38.250.174.39:8199/play/a03h/index.m3u8",
             "headers": {}
         },
         {
@@ -1216,7 +1216,7 @@
             "headers": {}
         },
         {
-            "name": "Disney Junior (Bulgaria)",
+            "name": "Disney Junior (Bulgaria) (576p)",
             "tvg_id": "DisneyJunior.bg@SD",
             "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
             "group": "Kids",
@@ -1844,7 +1844,7 @@
             "tvg_id": "MBC3.ae@SD",
             "logo": "https://i.imgur.com/PVt8OPN.png",
             "group": "Kids",
-            "url": "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8",
+            "url": "http://185.9.2.18/chid_376/index.m3u8",
             "headers": {}
         },
         {
@@ -2348,7 +2348,7 @@
             "tvg_id": "NickelodeonAsia.sg@HD",
             "logo": "https://i.imgur.com/E84jnP8.png",
             "group": "Kids",
-            "url": "http://217.131.2.164:9999/stream/test/nickth/master.m3u8",
+            "url": "http://62.210.114.45:4321/stream/nickth/master.m3u8",
             "headers": {}
         },
         {
@@ -2620,7 +2620,7 @@
             "tvg_id": "ONBiBi.vn@SD",
             "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
             "group": "Kids",
-            "url": "https://freem3u.xyz/api/live/play.m3u8?vid=178",
+            "url": "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS",
             "headers": {}
         },
         {
@@ -2756,7 +2756,7 @@
             "tvg_id": "PlimPlim.ar@SD",
             "logo": "https://i.imgur.com/MYc8srh.png",
             "group": "Animation;Kids",
-            "url": "http://45.70.168.162:1503/play/a02a/index.m3u8",
+            "url": "http://38.250.174.39:8199/play/a03l/index.m3u8",
             "headers": {}
         },
         {
@@ -3048,7 +3048,7 @@
             "headers": {}
         },
         {
-            "name": "Reino Infantil",
+            "name": "Reino Infantil (1080p)",
             "tvg_id": "ReinoInfantil.mz@SD",
             "logo": "https://i.imgur.com/oAygpDw.png",
             "group": "Kids",
